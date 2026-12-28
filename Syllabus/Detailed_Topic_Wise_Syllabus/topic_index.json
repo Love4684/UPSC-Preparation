@@ -1,0 +1,8490 @@
+[
+ {
+  "topic_id": "EX-PLAN-01",
+  "title": "Two-stage structure, ranking and tie-break rules",
+  "clause": "OFF-SCH-PLAN",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-PLAN-01.1",
+    "title": "Stages and marks",
+    "microtopics": [
+     "Prelims 400",
+     "Mains written 1750",
+     "Interview 275",
+     "total 2025"
+    ]
+   },
+   {
+    "id": "EX-PLAN-01.2",
+    "title": "Prelims cut-off logic",
+    "microtopics": [
+     "33% in CSAT",
+     "GS-I cut-off set by the Commission"
+    ]
+   },
+   {
+    "id": "EX-PLAN-01.3",
+    "title": "Tie-break principles",
+    "microtopics": [
+     "order of tie-break criteria"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-PRE-01",
+  "title": "Preliminary examination scheme",
+  "clause": "OFF-SCH-PRE",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-PRE-01.1",
+    "title": "Papers, marks and duration",
+    "microtopics": [
+     "two papers",
+     "200 each",
+     "two hours"
+    ]
+   },
+   {
+    "id": "EX-PRE-01.2",
+    "title": "Negative marking",
+    "microtopics": [
+     "one-third of a question's marks deducted for a wrong answer",
+     "multiple answers treated as wrong",
+     "blank no penalty"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-CSAT-01",
+  "title": "CSAT qualifying status (Note 1)",
+  "clause": "OFF-PRE2-N1",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-CSAT-01.1",
+    "title": "Planning for the 33% bar",
+    "microtopics": [
+     "target score with margin given negative marking"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-CSAT-02",
+  "title": "CSAT question format (Note 2)",
+  "clause": "OFF-PRE2-N2",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-CSAT-02.1",
+    "title": "MCQ strategy",
+    "microtopics": [
+     "elimination",
+     "risk and penalty trade-off"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-CSAT-03",
+  "title": "Mandatory appearance in both papers (Note 3)",
+  "clause": "OFF-PRE2-N3",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-CSAT-03.1",
+    "title": "Exam-day discipline",
+    "microtopics": [
+     "attend both papers"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-MAINS-01",
+  "title": "Mains scheme: papers, marks, qualifying-paper conditions and scripts",
+  "clause": "OFF-SCH-MAINS",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-MAINS-01.1",
+    "title": "Marks table",
+    "microtopics": [
+     "papers and totals"
+    ]
+   },
+   {
+    "id": "EX-MAINS-01.2",
+    "title": "Qualifying-paper conditions",
+    "microtopics": [
+     "25% rule",
+     "exemptions",
+     "matriculation standard"
+    ]
+   },
+   {
+    "id": "EX-MAINS-01.3",
+    "title": "Script and language rules",
+    "microtopics": [
+     "script table",
+     "Santhali and Manipuri notes"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-OPT-01",
+  "title": "Optional subjects list and Mains answer-medium notes",
+  "clause": "OFF-SCH-OPT",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-OPT-01.1",
+    "title": "Optional subject choice",
+    "microtopics": [
+     "Anthropology is the candidate's intended optional (to be confirmed at application)"
+    ]
+   },
+   {
+    "id": "EX-OPT-01.2",
+    "title": "Medium and conduct rules",
+    "microtopics": [
+     "language of answers",
+     "technical-term brackets",
+     "do-not-mark rule"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-GEN-01",
+  "title": "General instructions on answer-writing, marking and calculators",
+  "clause": "OFF-SCH-GENINS",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-GEN-01.1",
+    "title": "Presentation rules",
+    "microtopics": [
+     "handwriting",
+     "numerals",
+     "units"
+    ]
+   },
+   {
+    "id": "EX-GEN-01.2",
+    "title": "Marking principles",
+    "microtopics": [
+     "no marks for superficial knowledge",
+     "economy of words"
+    ]
+   },
+   {
+    "id": "EX-GEN-01.3",
+    "title": "Calculator rules",
+    "microtopics": [
+     "permitted in conventional papers only"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-INT-01",
+  "title": "Interview/Personality Test",
+  "clause": "OFF-SCH-INTERVIEW",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-INT-01.1",
+    "title": "Purpose and qualities judged",
+    "microtopics": [
+     "mental alertness",
+     "assimilation",
+     "exposition",
+     "balance",
+     "leadership",
+     "integrity"
+    ]
+   },
+   {
+    "id": "EX-INT-01.2",
+    "title": "Preparation scope",
+    "microtopics": [
+     "background, optional, current affairs",
+     "not planned in this milestone"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-ELG-01",
+  "title": "Nationality conditions",
+  "clause": "OFF-ELG-NAT",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-ELG-01.1",
+    "title": "Candidate's own nationality check",
+    "microtopics": [
+     "to be confirmed by the candidate"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-ELG-02",
+  "title": "Age limits (2026 notice, first clause only)",
+  "clause": "OFF-ELG-AGE",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-ELG-02.1",
+    "title": "Candidate's own age check",
+    "microtopics": [
+     "compute against the 2027 notice's dates"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-ELG-03",
+  "title": "Minimum educational qualification",
+  "clause": "OFF-ELG-EDU",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-ELG-03.1",
+    "title": "Candidate's qualification check",
+    "microtopics": [
+     "B.Tech degree is a graduate degree",
+     "confirm with the notice"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-ELG-04",
+  "title": "Number of attempts",
+  "clause": "OFF-ELG-ATT",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-ELG-04.1",
+    "title": "Attempt planning",
+    "microtopics": [
+     "candidate to confirm own attempt count"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "EX-ELG-05",
+  "title": "Application-time choices (Mains medium, optional, compulsory Indian language)",
+  "clause": "OFF-ELG-NOTE4",
+  "paper": "Exam rules (information only)",
+  "prelims": "None",
+  "mains": "None",
+  "status": "Not started",
+  "file": "00_Exam_Scheme_Reference.md",
+  "subtopics": [
+   {
+    "id": "EX-ELG-05.1",
+    "title": "Decisions to make before applying",
+    "microtopics": [
+     "Mains medium",
+     "optional medium",
+     "Paper-A language",
+     "centre"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-CUR-01",
+  "title": "Current events of national importance",
+  "clause": "OFF-PRE1-01",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-CUR-01.1",
+    "title": "Polity, governance and law in the news",
+    "microtopics": [
+     "Bills and Acts",
+     "constitutional amendments",
+     "judgments and doctrines",
+     "commissions and committees",
+     "electoral developments"
+    ]
+   },
+   {
+    "id": "P1-CUR-01.2",
+    "title": "Economy and finance in the news",
+    "microtopics": [
+     "Budget and Economic Survey",
+     "RBI policy and monetary developments",
+     "GST and tax reform",
+     "trade and industrial policy",
+     "banking and capital-market regulation"
+    ]
+   },
+   {
+    "id": "P1-CUR-01.3",
+    "title": "Social sector and welfare in the news",
+    "microtopics": [
+     "health and education programmes",
+     "social-security schemes",
+     "nutrition and food security",
+     "gender and child welfare",
+     "census and survey releases"
+    ]
+   },
+   {
+    "id": "P1-CUR-01.4",
+    "title": "Science, technology and space in the news",
+    "microtopics": [
+     "ISRO and space missions",
+     "defence technology",
+     "biotechnology and health research",
+     "AI, quantum, semiconductors",
+     "cyber-security developments"
+    ]
+   },
+   {
+    "id": "P1-CUR-01.5",
+    "title": "Environment and ecology in the news",
+    "microtopics": [
+     "protected areas and species",
+     "climate negotiations",
+     "pollution and waste rules",
+     "conservation initiatives",
+     "disasters"
+    ]
+   },
+   {
+    "id": "P1-CUR-01.6",
+    "title": "Culture, history and awards in the news",
+    "microtopics": [
+     "heritage tags and archaeological finds",
+     "festivals and art forms",
+     "commemorations",
+     "national and international awards",
+     "notable personalities and obituaries"
+    ]
+   },
+   {
+    "id": "P1-CUR-01.7",
+    "title": "Reports, indices and rankings",
+    "microtopics": [
+     "issuing body and methodology",
+     "India's position and trend",
+     "static definitions behind each index",
+     "frequently revised annual reports"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-CUR-02",
+  "title": "Current events of international importance",
+  "clause": "OFF-PRE1-01",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-CUR-02.1",
+    "title": "Global groupings and summits",
+    "microtopics": [
+     "UN system events",
+     "G20, BRICS, SCO, Quad",
+     "ASEAN and East Asia events",
+     "Commonwealth, WTO and IMF-World Bank meetings",
+     "outcome documents"
+    ]
+   },
+   {
+    "id": "P1-CUR-02.2",
+    "title": "Bilateral relations and visits",
+    "microtopics": [
+     "neighbourhood",
+     "major powers",
+     "West Asia and Africa",
+     "agreements signed",
+     "strategic partnerships"
+    ]
+   },
+   {
+    "id": "P1-CUR-02.3",
+    "title": "Conflicts, security and sanctions",
+    "microtopics": [
+     "active conflicts",
+     "peace processes",
+     "arms-control developments",
+     "sanctions regimes",
+     "terrorism designations"
+    ]
+   },
+   {
+    "id": "P1-CUR-02.4",
+    "title": "International economy and trade",
+    "microtopics": [
+     "trade agreements",
+     "supply-chain initiatives",
+     "commodity and energy markets",
+     "global financial developments",
+     "international development finance"
+    ]
+   },
+   {
+    "id": "P1-CUR-02.5",
+    "title": "Global environment and health",
+    "microtopics": [
+     "climate conferences",
+     "biodiversity and ocean agreements",
+     "pandemics and WHO actions",
+     "humanitarian crises"
+    ]
+   },
+   {
+    "id": "P1-CUR-02.6",
+    "title": "Places in the news",
+    "microtopics": [
+     "location, neighbours and features of countries, straits, rivers, ports and cities that feature in events",
+     "map practice"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-HIS-01",
+  "title": "Ancient India (Prelims)",
+  "clause": "OFF-PRE1-02",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-HIS-01.1",
+    "title": "Prehistory and protohistory",
+    "microtopics": [
+     "Palaeolithic, Mesolithic, Neolithic, Chalcolithic cultures",
+     "Indus-Saraswati/Harappan civilisation",
+     "post-Harappan cultures",
+     "major sites"
+    ]
+   },
+   {
+    "id": "P1-HIS-01.2",
+    "title": "Vedic and Later Vedic age",
+    "microtopics": [
+     "early and later Vedic society",
+     "texts",
+     "polity and economy",
+     "religion and ritual"
+    ]
+   },
+   {
+    "id": "P1-HIS-01.3",
+    "title": "Mahajanapadas, Magadha and the Mauryan state",
+    "microtopics": [
+     "sixteen Mahajanapadas",
+     "Magadhan expansion",
+     "Mauryan administration and Ashoka's Dhamma",
+     "inscriptions"
+    ]
+   },
+   {
+    "id": "P1-HIS-01.4",
+    "title": "Post-Mauryan and Gupta period",
+    "microtopics": [
+     "Shungas, Kushanas, Satavahanas",
+     "Sangam age",
+     "Gupta polity, economy, science and literature",
+     "Harsha"
+    ]
+   },
+   {
+    "id": "P1-HIS-01.5",
+    "title": "Religious and philosophical movements",
+    "microtopics": [
+     "Buddhism",
+     "Jainism",
+     "schools of Hindu thought",
+     "Bhakti origins"
+    ]
+   },
+   {
+    "id": "P1-HIS-01.6",
+    "title": "Early India economy and society",
+    "microtopics": [
+     "agriculture, guilds and trade",
+     "coinage",
+     "urban centres",
+     "varna and jati",
+     "position of women"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-HIS-02",
+  "title": "Medieval India (Prelims)",
+  "clause": "OFF-PRE1-02",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-HIS-02.1",
+    "title": "Early medieval kingdoms",
+    "microtopics": [
+     "Rajputs",
+     "Pallavas, Cholas, Chalukyas, Rashtrakutas",
+     "Chola local government and temple economy",
+     "Pala and Sena"
+    ]
+   },
+   {
+    "id": "P1-HIS-02.2",
+    "title": "Delhi Sultanate",
+    "microtopics": [
+     "dynasties",
+     "administration and iqta",
+     "economic and market regulations",
+     "architecture",
+     "Mongol and Timurid impact"
+    ]
+   },
+   {
+    "id": "P1-HIS-02.3",
+    "title": "Vijayanagara and Bahmani and other regional states",
+    "microtopics": [
+     "Vijayanagara polity and economy",
+     "Bahmani and successor states",
+     "Deccan Sultanates",
+     "regional states of the north and east"
+    ]
+   },
+   {
+    "id": "P1-HIS-02.4",
+    "title": "Mughal Empire",
+    "microtopics": [
+     "rulers and policies",
+     "mansabdari and jagirdari",
+     "land revenue",
+     "Rajput and Deccan policy",
+     "decline and regional successors"
+    ]
+   },
+   {
+    "id": "P1-HIS-02.5",
+    "title": "Bhakti and Sufi movements",
+    "microtopics": [
+     "saints and traditions",
+     "Sufi orders",
+     "social impact",
+     "vernacular literature"
+    ]
+   },
+   {
+    "id": "P1-HIS-02.6",
+    "title": "Medieval art, architecture and literature",
+    "microtopics": [
+     "Indo-Islamic architecture",
+     "miniature painting",
+     "music and dance",
+     "Persian and regional literature"
+    ]
+   },
+   {
+    "id": "P1-HIS-02.7",
+    "title": "Marathas and Sikhs",
+    "microtopics": [
+     "Maratha administration",
+     "Peshwa era",
+     "Sikh gurus and Khalsa",
+     "Ranjit Singh's state"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-HIS-03",
+  "title": "Modern India (Prelims)",
+  "clause": "OFF-PRE1-02",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-HIS-03.1",
+    "title": "Advent of Europeans and British expansion",
+    "microtopics": [
+     "European trading companies",
+     "Carnatic and Bengal conquests",
+     "Plassey and Buxar",
+     "subsidiary alliance and doctrine of lapse",
+     "Anglo-Maratha, Mysore and Sikh wars"
+    ]
+   },
+   {
+    "id": "P1-HIS-03.2",
+    "title": "Colonial economy and administration",
+    "microtopics": [
+     "revenue settlements",
+     "commercialisation and deindustrialisation",
+     "railways and infrastructure",
+     "judicial and civil-service structures",
+     "Governors-General and Viceroys"
+    ]
+   },
+   {
+    "id": "P1-HIS-03.3",
+    "title": "Socio-religious reform movements",
+    "microtopics": [
+     "Brahmo, Arya and Prarthana movements",
+     "Ramakrishna Mission",
+     "Aligarh and Deoband",
+     "Singh Sabha",
+     "social-reform legislation"
+    ]
+   },
+   {
+    "id": "P1-HIS-03.4",
+    "title": "Revolt of 1857 and early resistance",
+    "microtopics": [
+     "tribal and peasant uprisings",
+     "causes and character of 1857",
+     "consequences and the Crown rule"
+    ]
+   },
+   {
+    "id": "P1-HIS-03.5",
+    "title": "Education, press and constitutional development",
+    "microtopics": [
+     "Charter Acts",
+     "Wood's Despatch",
+     "Press laws",
+     "Government of India Acts 1909, 1919, 1935",
+     "Indian Independence Act 1947"
+    ]
+   },
+   {
+    "id": "P1-HIS-03.6",
+    "title": "Art and culture in the colonial period",
+    "microtopics": [
+     "Bengal School and Company painting",
+     "modern Indian literature and theatre",
+     "heritage conservation under the ASI"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-HIS-04",
+  "title": "Indian National Movement",
+  "clause": "OFF-PRE1-02",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-HIS-04.1",
+    "title": "Rise of nationalism and the early Congress",
+    "microtopics": [
+     "political associations",
+     "formation of the Indian National Congress",
+     "moderates",
+     "economic nationalism"
+    ]
+   },
+   {
+    "id": "P1-HIS-04.2",
+    "title": "Partition of Bengal, Swadeshi and extremist phase",
+    "microtopics": [
+     "Swadeshi and boycott",
+     "Surat split",
+     "Muslim League",
+     "Morley-Minto reforms",
+     "revolutionary activity and the Ghadar movement"
+    ]
+   },
+   {
+    "id": "P1-HIS-04.3",
+    "title": "Gandhian movements",
+    "microtopics": [
+     "Champaran, Kheda, Ahmedabad",
+     "Non-Cooperation and Khilafat",
+     "Civil Disobedience",
+     "Quit India",
+     "role of women and tribals"
+    ]
+   },
+   {
+    "id": "P1-HIS-04.4",
+    "title": "Other streams of the movement",
+    "microtopics": [
+     "Swarajists",
+     "socialist and communist currents",
+     "revolutionary movements",
+     "peasant, labour and states' peoples' movements",
+     "Subhas Bose and the INA"
+    ]
+   },
+   {
+    "id": "P1-HIS-04.5",
+    "title": "Constitutional negotiations and towards partition",
+    "microtopics": [
+     "Nehru Report",
+     "Round Table Conferences",
+     "Communal Award and Poona Pact",
+     "Cripps, Cabinet Mission and Mountbatten plans"
+    ]
+   },
+   {
+    "id": "P1-HIS-04.6",
+    "title": "Personalities and contributions",
+    "microtopics": [
+     "national leaders",
+     "regional and lesser-known contributors",
+     "women and Dalit leaders",
+     "thinkers and journalists"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-GEO-01",
+  "title": "Physical geography and geomorphology (Prelims)",
+  "clause": "OFF-PRE1-03",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-GEO-01.1",
+    "title": "The Earth and its interior",
+    "microtopics": [
+     "origin and structure of the Earth",
+     "rocks and minerals",
+     "geological time scale",
+     "isostasy"
+    ]
+   },
+   {
+    "id": "P1-GEO-01.2",
+    "title": "Geomorphic processes and landforms",
+    "microtopics": [
+     "endogenic and exogenic forces",
+     "plate tectonics",
+     "volcanism and earthquakes",
+     "fluvial, glacial, aeolian, karst and coastal landforms"
+    ]
+   },
+   {
+    "id": "P1-GEO-01.3",
+    "title": "Atmosphere and climate",
+    "microtopics": [
+     "structure and composition",
+     "insolation and heat budget",
+     "pressure belts and winds",
+     "air masses, fronts and cyclones",
+     "precipitation types",
+     "climate classification"
+    ]
+   },
+   {
+    "id": "P1-GEO-01.4",
+    "title": "Hydrosphere and oceanography",
+    "microtopics": [
+     "ocean relief",
+     "temperature and salinity",
+     "waves, tides and currents",
+     "marine resources",
+     "coral reefs"
+    ]
+   },
+   {
+    "id": "P1-GEO-01.5",
+    "title": "Biogeography and soils",
+    "microtopics": [
+     "soil formation and types",
+     "world biomes",
+     "vegetation zones",
+     "biodiversity hotspots as a geographic concept"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-GEO-02",
+  "title": "Geography of India (physical and social)",
+  "clause": "OFF-PRE1-03",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-GEO-02.1",
+    "title": "Physiography",
+    "microtopics": [
+     "Himalayas",
+     "Northern Plains",
+     "Peninsular Plateau",
+     "Coastal plains and islands",
+     "Western and Eastern Ghats"
+    ]
+   },
+   {
+    "id": "P1-GEO-02.2",
+    "title": "Drainage systems",
+    "microtopics": [
+     "Himalayan and peninsular rivers",
+     "river basins and tributaries",
+     "lakes and wetlands",
+     "inter-state water disputes (physical aspect)"
+    ]
+   },
+   {
+    "id": "P1-GEO-02.3",
+    "title": "Climate of India",
+    "microtopics": [
+     "monsoon mechanism and breaks",
+     "seasons",
+     "regional rainfall",
+     "climatic regions",
+     "droughts and floods"
+    ]
+   },
+   {
+    "id": "P1-GEO-02.4",
+    "title": "Soils and natural vegetation",
+    "microtopics": [
+     "soil types and distribution",
+     "forest types",
+     "wildlife regions"
+    ]
+   },
+   {
+    "id": "P1-GEO-02.5",
+    "title": "Population and settlement",
+    "microtopics": [
+     "census concepts",
+     "density, sex ratio, literacy",
+     "migration",
+     "urbanisation",
+     "tribal and linguistic distribution"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-GEO-03",
+  "title": "Economic geography of India and the world",
+  "clause": "OFF-PRE1-03",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-GEO-03.1",
+    "title": "Agriculture and cropping",
+    "microtopics": [
+     "major crops and regions",
+     "irrigation",
+     "agro-climatic zones",
+     "green and other revolutions (geographic view)"
+    ]
+   },
+   {
+    "id": "P1-GEO-03.2",
+    "title": "Minerals and energy resources",
+    "microtopics": [
+     "distribution of metallic and non-metallic minerals",
+     "coal, oil and gas",
+     "renewable energy geography",
+     "power-plant locations"
+    ]
+   },
+   {
+    "id": "P1-GEO-03.3",
+    "title": "Industries and industrial regions",
+    "microtopics": [
+     "location factors",
+     "major industries and clusters",
+     "industrial regions of India and the world"
+    ]
+   },
+   {
+    "id": "P1-GEO-03.4",
+    "title": "Transport, communication and trade",
+    "microtopics": [
+     "road, rail, water and air networks",
+     "ports",
+     "chokepoints and sea lanes",
+     "international trade patterns"
+    ]
+   },
+   {
+    "id": "P1-GEO-03.5",
+    "title": "World regional geography",
+    "microtopics": [
+     "continents and key countries",
+     "major rivers, mountains, deserts, straits",
+     "map-based questions on the world"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-POL-01",
+  "title": "Constitution and political system",
+  "clause": "OFF-PRE1-04",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-POL-01.1",
+    "title": "Making and philosophy of the Constitution",
+    "microtopics": [
+     "constituent assembly",
+     "sources and borrowed features",
+     "Preamble",
+     "Union and territory",
+     "citizenship"
+    ]
+   },
+   {
+    "id": "P1-POL-01.2",
+    "title": "Fundamental rights, DPSP and duties",
+    "microtopics": [
+     "Articles 12-35 (equality, freedom, exploitation, religion, cultural and educational, remedies)",
+     "DPSP",
+     "fundamental duties",
+     "inter-relationship"
+    ]
+   },
+   {
+    "id": "P1-POL-01.3",
+    "title": "Union executive and Parliament",
+    "microtopics": [
+     "President, Vice-President, PM and Council of Ministers",
+     "Lok Sabha and Rajya Sabha",
+     "committees",
+     "legislative procedure",
+     "privileges"
+    ]
+   },
+   {
+    "id": "P1-POL-01.4",
+    "title": "State executive and legislature",
+    "microtopics": [
+     "Governor",
+     "CM and Council of Ministers",
+     "state legislature",
+     "special provisions for some states",
+     "Union Territories"
+    ]
+   },
+   {
+    "id": "P1-POL-01.5",
+    "title": "Judiciary",
+    "microtopics": [
+     "Supreme Court and High Courts",
+     "subordinate courts",
+     "judicial review and activism",
+     "PIL",
+     "tribunals"
+    ]
+   },
+   {
+    "id": "P1-POL-01.6",
+    "title": "Federalism and centre-state relations",
+    "microtopics": [
+     "legislative, administrative and financial relations",
+     "emergency provisions",
+     "inter-state relations",
+     "Finance Commission and GST Council"
+    ]
+   },
+   {
+    "id": "P1-POL-01.7",
+    "title": "Amendment and basic structure",
+    "microtopics": [
+     "Article 368",
+     "landmark cases",
+     "major amendments"
+    ]
+   },
+   {
+    "id": "P1-POL-01.8",
+    "title": "Constitutional and non-constitutional bodies",
+    "microtopics": [
+     "Election Commission",
+     "UPSC and SPSCs",
+     "CAG",
+     "Attorney General",
+     "NITI Aayog",
+     "NHRC and others"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-POL-02",
+  "title": "Panchayati Raj and local government",
+  "clause": "OFF-PRE1-04",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-POL-02.1",
+    "title": "Panchayati Raj evolution and structure",
+    "microtopics": [
+     "committees",
+     "73rd Amendment features",
+     "three-tier system",
+     "Gram Sabha"
+    ]
+   },
+   {
+    "id": "P1-POL-02.2",
+    "title": "Urban local bodies",
+    "microtopics": [
+     "74th Amendment",
+     "municipalities",
+     "city governance reforms"
+    ]
+   },
+   {
+    "id": "P1-POL-02.3",
+    "title": "Finance and functions",
+    "microtopics": [
+     "State Finance Commissions",
+     "Eleventh and Twelfth Schedule",
+     "grants and own revenues"
+    ]
+   },
+   {
+    "id": "P1-POL-02.4",
+    "title": "Special areas",
+    "microtopics": [
+     "Fifth and Sixth Schedule",
+     "PESA",
+     "autonomous councils"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-POL-03",
+  "title": "Public policy and governance",
+  "clause": "OFF-PRE1-04",
+  "paper": "Prelims GS-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-POL-03.1",
+    "title": "Policy-making process",
+    "microtopics": [
+     "stages",
+     "instruments",
+     "planning to NITI Aayog"
+    ]
+   },
+   {
+    "id": "P1-POL-03.2",
+    "title": "Transparency and accountability",
+    "microtopics": [
+     "RTI",
+     "Lokpal and Lokayuktas",
+     "whistle-blower protection",
+     "Citizen's Charters",
+     "social audit"
+    ]
+   },
+   {
+    "id": "P1-POL-03.3",
+    "title": "E-governance and digital delivery",
+    "microtopics": [
+     "national e-governance programmes",
+     "Digital India",
+     "direct benefit transfer",
+     "data governance"
+    ]
+   },
+   {
+    "id": "P1-POL-03.4",
+    "title": "Regulatory and statutory institutions",
+    "microtopics": [
+     "regulators and quasi-judicial bodies",
+     "tribunals",
+     "consumer protection"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-POL-04",
+  "title": "Rights issues and political processes",
+  "clause": "OFF-PRE1-04",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-POL-04.1",
+    "title": "Rights framework",
+    "microtopics": [
+     "fundamental, constitutional and statutory rights",
+     "human-rights instruments in India",
+     "NHRC and SHRCs"
+    ]
+   },
+   {
+    "id": "P1-POL-04.2",
+    "title": "Rights of vulnerable sections",
+    "microtopics": [
+     "SC, ST, OBC, women, children, persons with disabilities, minorities, elderly, transgender persons",
+     "commissions and laws"
+    ]
+   },
+   {
+    "id": "P1-POL-04.3",
+    "title": "Electoral system and political parties",
+    "microtopics": [
+     "Representation of the People Act",
+     "electoral process",
+     "anti-defection law",
+     "party recognition",
+     "pressure groups"
+    ]
+   },
+   {
+    "id": "P1-POL-04.4",
+    "title": "Rights issues in the news",
+    "microtopics": [
+     "privacy, free speech, custodial and civil liberties",
+     "newly enacted rights laws"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-ECO-01",
+  "title": "Economy: concepts, planning and sectors",
+  "clause": "OFF-PRE1-05",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-ECO-01.1",
+    "title": "National income and growth",
+    "microtopics": [
+     "GDP, GNP, NNP, GVA",
+     "real and nominal measures",
+     "growth indicators",
+     "base-year revisions"
+    ]
+   },
+   {
+    "id": "P1-ECO-01.2",
+    "title": "Money, banking and financial markets",
+    "microtopics": [
+     "money supply",
+     "RBI and monetary policy tools",
+     "commercial banks",
+     "NBFCs and payments systems",
+     "capital and bond markets",
+     "insurance and pensions"
+    ]
+   },
+   {
+    "id": "P1-ECO-01.3",
+    "title": "Inflation and prices",
+    "microtopics": [
+     "CPI, WPI",
+     "causes and control",
+     "deflation and stagflation"
+    ]
+   },
+   {
+    "id": "P1-ECO-01.4",
+    "title": "Public finance",
+    "microtopics": [
+     "Budget structure",
+     "deficits and FRBM",
+     "taxation including GST",
+     "subsidies",
+     "public debt"
+    ]
+   },
+   {
+    "id": "P1-ECO-01.5",
+    "title": "External sector",
+    "microtopics": [
+     "balance of payments",
+     "exchange-rate regimes",
+     "FDI/FPI",
+     "trade agreements",
+     "WTO and international economic institutions"
+    ]
+   },
+   {
+    "id": "P1-ECO-01.6",
+    "title": "Planning, agriculture, industry and infrastructure",
+    "microtopics": [
+     "Five-Year Plans to NITI",
+     "agricultural policy and MSP",
+     "industrial policy and MSMEs",
+     "infrastructure and energy"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-ECO-02",
+  "title": "Sustainable development and inclusion",
+  "clause": "OFF-PRE1-05",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-ECO-02.1",
+    "title": "Sustainable development goals",
+    "microtopics": [
+     "17 goals and targets",
+     "India's national indicators",
+     "localisation of SDGs"
+    ]
+   },
+   {
+    "id": "P1-ECO-02.2",
+    "title": "Inclusive growth and financial inclusion",
+    "microtopics": [
+     "Jan Dhan and allied initiatives",
+     "microfinance and SHGs",
+     "digital payments",
+     "insurance and pension penetration"
+    ]
+   },
+   {
+    "id": "P1-ECO-02.3",
+    "title": "Green and climate-linked development",
+    "microtopics": [
+     "energy transition",
+     "green bonds and finance",
+     "circular economy"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-ECO-03",
+  "title": "Poverty, demographics and social-sector initiatives",
+  "clause": "OFF-PRE1-05",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-ECO-03.1",
+    "title": "Poverty and unemployment",
+    "microtopics": [
+     "measurement approaches and committees",
+     "multidimensional poverty",
+     "types of unemployment",
+     "employment surveys"
+    ]
+   },
+   {
+    "id": "P1-ECO-03.2",
+    "title": "Demographics",
+    "microtopics": [
+     "census concepts",
+     "population growth and structure",
+     "fertility and mortality",
+     "ageing",
+     "migration and urbanisation"
+    ]
+   },
+   {
+    "id": "P1-ECO-03.3",
+    "title": "Health, education and nutrition initiatives",
+    "microtopics": [
+     "national health and nutrition programmes",
+     "education policy and programmes",
+     "maternal and child welfare"
+    ]
+   },
+   {
+    "id": "P1-ECO-03.4",
+    "title": "Livelihood, housing and social-security initiatives",
+    "microtopics": [
+     "rural and urban livelihood missions",
+     "employment guarantee",
+     "housing",
+     "pensions and insurance",
+     "welfare for vulnerable sections"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-ENV-01",
+  "title": "Ecology and environment fundamentals",
+  "clause": "OFF-PRE1-06",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-ENV-01.1",
+    "title": "Ecosystem structure and function",
+    "microtopics": [
+     "components",
+     "food chains and webs",
+     "ecological pyramids",
+     "productivity",
+     "energy flow"
+    ]
+   },
+   {
+    "id": "P1-ENV-01.2",
+    "title": "Cycles and succession",
+    "microtopics": [
+     "carbon, nitrogen, phosphorus, water cycles",
+     "ecological succession",
+     "ecological niches and interactions"
+    ]
+   },
+   {
+    "id": "P1-ENV-01.3",
+    "title": "Environmental pollution and waste",
+    "microtopics": [
+     "air, water, soil, noise, plastic and e-waste",
+     "waste-management rules",
+     "pollution-control institutions"
+    ]
+   },
+   {
+    "id": "P1-ENV-01.4",
+    "title": "Ecosystem types",
+    "microtopics": [
+     "forest, grassland, desert, wetland, mangrove, coral reef and marine ecosystems"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-ENV-02",
+  "title": "Biodiversity and conservation",
+  "clause": "OFF-PRE1-06",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-ENV-02.1",
+    "title": "Biodiversity concepts",
+    "microtopics": [
+     "genetic, species and ecosystem diversity",
+     "hotspots",
+     "endemism",
+     "threats and invasive species"
+    ]
+   },
+   {
+    "id": "P1-ENV-02.2",
+    "title": "Protected areas and conservation strategies",
+    "microtopics": [
+     "national parks, sanctuaries, reserves",
+     "in-situ and ex-situ methods",
+     "species-recovery programmes"
+    ]
+   },
+   {
+    "id": "P1-ENV-02.3",
+    "title": "Laws and conventions",
+    "microtopics": [
+     "Wildlife (Protection) Act",
+     "Forest laws",
+     "Biological Diversity Act",
+     "CITES, CBD, Ramsar, CMS",
+     "IUCN"
+    ]
+   },
+   {
+    "id": "P1-ENV-02.4",
+    "title": "Species and habitats in the news",
+    "microtopics": [
+     "flagship species",
+     "wetlands",
+     "forest-cover reports"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-ENV-03",
+  "title": "Climate change",
+  "clause": "OFF-PRE1-06",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-ENV-03.1",
+    "title": "Climate science basics",
+    "microtopics": [
+     "greenhouse effect and gases",
+     "global warming potential",
+     "ozone depletion",
+     "sea-level rise",
+     "extreme-weather linkages"
+    ]
+   },
+   {
+    "id": "P1-ENV-03.2",
+    "title": "International climate regime",
+    "microtopics": [
+     "UNFCCC, Kyoto Protocol, Paris Agreement, COP processes",
+     "IPCC",
+     "climate finance"
+    ]
+   },
+   {
+    "id": "P1-ENV-03.3",
+    "title": "India and climate action",
+    "microtopics": [
+     "NDCs and net-zero",
+     "national and state action plans",
+     "renewable-energy and efficiency programmes",
+     "carbon-market framework"
+    ]
+   },
+   {
+    "id": "P1-ENV-03.4",
+    "title": "Mitigation and adaptation instruments",
+    "microtopics": [
+     "carbon sequestration",
+     "carbon credits",
+     "clean technologies",
+     "climate-resilient practices"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-SCI-01",
+  "title": "Physical sciences (general level)",
+  "clause": "OFF-PRE1-07",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "Low",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-SCI-01.1",
+    "title": "Mechanics and heat",
+    "microtopics": [
+     "motion, force, work, energy, power",
+     "gravitation",
+     "heat and temperature",
+     "states of matter"
+    ]
+   },
+   {
+    "id": "P1-SCI-01.2",
+    "title": "Waves, light, electricity and magnetism",
+    "microtopics": [
+     "sound and light phenomena",
+     "lenses and mirrors",
+     "current electricity",
+     "magnetic effects",
+     "electromagnetic spectrum"
+    ]
+   },
+   {
+    "id": "P1-SCI-01.3",
+    "title": "Modern physics and applications",
+    "microtopics": [
+     "atomic and nuclear physics",
+     "radioactivity",
+     "lasers and semiconductors",
+     "basics of communication technologies"
+    ]
+   },
+   {
+    "id": "P1-SCI-01.4",
+    "title": "Chemistry basics",
+    "microtopics": [
+     "atomic structure and periodic table",
+     "chemical bonding and reactions",
+     "acids, bases and salts",
+     "metals, alloys and non-metals",
+     "carbon compounds and polymers",
+     "everyday chemistry"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-SCI-02",
+  "title": "Life sciences and health",
+  "clause": "OFF-PRE1-07",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "Low",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-SCI-02.1",
+    "title": "Cell, genetics and evolution",
+    "microtopics": [
+     "cell structure and division",
+     "DNA and heredity",
+     "Mendelian genetics",
+     "evolution basics"
+    ]
+   },
+   {
+    "id": "P1-SCI-02.2",
+    "title": "Human physiology and nutrition",
+    "microtopics": [
+     "body systems",
+     "nutrients and deficiency diseases",
+     "hormones",
+     "immunity and vaccines"
+    ]
+   },
+   {
+    "id": "P1-SCI-02.3",
+    "title": "Diseases and public health",
+    "microtopics": [
+     "communicable diseases and pathogens",
+     "non-communicable diseases",
+     "antimicrobial resistance",
+     "public-health programmes"
+    ]
+   },
+   {
+    "id": "P1-SCI-02.4",
+    "title": "Plants, animals and agriculture-related biology",
+    "microtopics": [
+     "plant physiology basics",
+     "animal classification",
+     "biofertilisers and pest management basics"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "P1-SCI-03",
+  "title": "Science and technology in everyday life",
+  "clause": "OFF-PRE1-07",
+  "paper": "Prelims GS-I",
+  "prelims": "High",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "01_Prelims_GS_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "P1-SCI-03.1",
+    "title": "Space technology",
+    "microtopics": [
+     "launch vehicles",
+     "satellites and navigation systems",
+     "Indian missions",
+     "space policy"
+    ]
+   },
+   {
+    "id": "P1-SCI-03.2",
+    "title": "Defence technology",
+    "microtopics": [
+     "missile systems",
+     "platforms",
+     "indigenisation initiatives",
+     "strategic technologies"
+    ]
+   },
+   {
+    "id": "P1-SCI-03.3",
+    "title": "IT, communications and emerging technologies",
+    "microtopics": [
+     "networks and 5G",
+     "AI, blockchain, quantum",
+     "cyber-security basics",
+     "robotics"
+    ]
+   },
+   {
+    "id": "P1-SCI-03.4",
+    "title": "Biotechnology and nanotechnology",
+    "microtopics": [
+     "genetic engineering and GM crops",
+     "stem cells",
+     "vaccines",
+     "nanomaterials",
+     "bio-economy"
+    ]
+   },
+   {
+    "id": "P1-SCI-03.5",
+    "title": "Energy and IPR",
+    "microtopics": [
+     "nuclear, solar, wind, hydrogen, batteries",
+     "patents, copyrights, trademarks, GI"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "CS-CMP-01",
+  "title": "Reading comprehension",
+  "clause": "OFF-PRE2-01",
+  "paper": "Prelims CSAT",
+  "prelims": "High",
+  "mains": "None",
+  "status": "Not started",
+  "file": "02_Prelims_CSAT_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "CS-CMP-01.1",
+    "title": "Passage reading strategy",
+    "microtopics": [
+     "skim vs close reading",
+     "paragraph structure",
+     "keyword and transition signals",
+     "time allocation"
+    ]
+   },
+   {
+    "id": "CS-CMP-01.2",
+    "title": "Question-type handling",
+    "microtopics": [
+     "central-theme questions",
+     "inference and implication",
+     "assumption and conclusion",
+     "critical-reasoning flavour",
+     "tone and attitude"
+    ]
+   },
+   {
+    "id": "CS-CMP-01.3",
+    "title": "Vocabulary and language in context",
+    "microtopics": [
+     "words from context",
+     "phrase meaning",
+     "common idioms in passages"
+    ]
+   },
+   {
+    "id": "CS-CMP-01.4",
+    "title": "Bilingual comprehension",
+    "microtopics": [
+     "reading the same passage in Hindi and English",
+     "handling translation ambiguities in questions"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "CS-INT-01",
+  "title": "Interpersonal skills including communication skills",
+  "clause": "OFF-PRE2-02",
+  "paper": "Prelims CSAT",
+  "prelims": "Medium",
+  "mains": "Low",
+  "status": "Not started",
+  "file": "02_Prelims_CSAT_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "CS-INT-01.1",
+    "title": "Communication skills",
+    "microtopics": [
+     "verbal and non-verbal",
+     "listening",
+     "clarity and brevity",
+     "barriers to communication"
+    ]
+   },
+   {
+    "id": "CS-INT-01.2",
+    "title": "Interpersonal behaviour",
+    "microtopics": [
+     "empathy",
+     "teamwork",
+     "leadership at the workplace",
+     "conflict handling",
+     "feedback"
+    ]
+   },
+   {
+    "id": "CS-INT-01.3",
+    "title": "Situational response questions",
+    "microtopics": [
+     "identifying the most constructive, rule-bound and humane option"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "CS-LOG-01",
+  "title": "Logical reasoning",
+  "clause": "OFF-PRE2-03",
+  "paper": "Prelims CSAT",
+  "prelims": "High",
+  "mains": "None",
+  "status": "Not started",
+  "file": "02_Prelims_CSAT_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "CS-LOG-01.1",
+    "title": "Statements and conclusions",
+    "microtopics": [
+     "syllogisms",
+     "Venn diagrams",
+     "all/some/none logic",
+     "strengthening and weakening"
+    ]
+   },
+   {
+    "id": "CS-LOG-01.2",
+    "title": "Conditional and verbal reasoning",
+    "microtopics": [
+     "if-then forms",
+     "necessary and sufficient",
+     "analogies",
+     "classification",
+     "coding-decoding"
+    ]
+   },
+   {
+    "id": "CS-LOG-01.3",
+    "title": "Arrangements and sets",
+    "microtopics": [
+     "linear and circular arrangements",
+     "ranking and ordering",
+     "blood relations",
+     "direction sense",
+     "puzzles with constraints"
+    ]
+   },
+   {
+    "id": "CS-LOG-01.4",
+    "title": "Series and patterns",
+    "microtopics": [
+     "number, letter and figure series",
+     "missing-term problems"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "CS-ANL-01",
+  "title": "Analytical ability",
+  "clause": "OFF-PRE2-03",
+  "paper": "Prelims CSAT",
+  "prelims": "High",
+  "mains": "None",
+  "status": "Not started",
+  "file": "02_Prelims_CSAT_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "CS-ANL-01.1",
+    "title": "Constraint-based analysis",
+    "microtopics": [
+     "scheduling and selection puzzles",
+     "multi-condition elimination",
+     "matrix method"
+    ]
+   },
+   {
+    "id": "CS-ANL-01.2",
+    "title": "Argument analysis",
+    "microtopics": [
+     "identifying assumptions",
+     "evaluating arguments",
+     "course-of-action items"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "CS-DEC-01",
+  "title": "Decision making and problem solving",
+  "clause": "OFF-PRE2-04",
+  "paper": "Prelims CSAT",
+  "prelims": "Medium",
+  "mains": "Low",
+  "status": "Not started",
+  "file": "02_Prelims_CSAT_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "CS-DEC-01.1",
+    "title": "Decision-making frameworks",
+    "microtopics": [
+     "identifying the problem",
+     "options and constraints",
+     "choosing and justifying"
+    ]
+   },
+   {
+    "id": "CS-DEC-01.2",
+    "title": "Administrative-style case questions",
+    "microtopics": [
+     "public-service scenarios",
+     "rule-following vs discretion",
+     "escalation and accountability"
+    ]
+   },
+   {
+    "id": "CS-DEC-01.3",
+    "title": "Quantitative problem solving",
+    "microtopics": [
+     "choosing the right method",
+     "estimation",
+     "checking answers for reasonableness"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "CS-GMA-01",
+  "title": "General mental ability",
+  "clause": "OFF-PRE2-05",
+  "paper": "Prelims CSAT",
+  "prelims": "High",
+  "mains": "None",
+  "status": "Not started",
+  "file": "02_Prelims_CSAT_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "CS-GMA-01.1",
+    "title": "Number and letter patterns",
+    "microtopics": [
+     "series",
+     "analogies",
+     "odd-one-out",
+     "coding-decoding"
+    ]
+   },
+   {
+    "id": "CS-GMA-01.2",
+    "title": "Spatial and non-verbal reasoning",
+    "microtopics": [
+     "figure series",
+     "mirror and water images",
+     "paper folding",
+     "cubes and dice"
+    ]
+   },
+   {
+    "id": "CS-GMA-01.3",
+    "title": "Mental-speed techniques",
+    "microtopics": [
+     "approximation",
+     "digit-sum checks",
+     "skipping strategy and negative-marking discipline"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "CS-NUM-01",
+  "title": "Basic numeracy (Class X level)",
+  "clause": "OFF-PRE2-06",
+  "paper": "Prelims CSAT",
+  "prelims": "High",
+  "mains": "None",
+  "status": "Not started",
+  "file": "02_Prelims_CSAT_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "CS-NUM-01.1",
+    "title": "Number system",
+    "microtopics": [
+     "types of numbers",
+     "divisibility",
+     "HCF and LCM",
+     "remainders",
+     "surds and indices",
+     "orders of magnitude"
+    ]
+   },
+   {
+    "id": "CS-NUM-01.2",
+    "title": "Ratio, percentage and averages",
+    "microtopics": [
+     "ratio and proportion",
+     "percentage change",
+     "mixtures and alligation",
+     "averages",
+     "partnerships"
+    ]
+   },
+   {
+    "id": "CS-NUM-01.3",
+    "title": "Time-based and commercial arithmetic",
+    "microtopics": [
+     "time-speed-distance",
+     "time and work",
+     "pipes and cisterns",
+     "profit-loss and discount",
+     "simple and compound interest"
+    ]
+   },
+   {
+    "id": "CS-NUM-01.4",
+    "title": "Algebra and geometry basics",
+    "microtopics": [
+     "linear and quadratic equations",
+     "inequalities",
+     "progressions",
+     "triangles, circles and mensuration",
+     "coordinate basics"
+    ]
+   },
+   {
+    "id": "CS-NUM-01.5",
+    "title": "Counting and probability basics",
+    "microtopics": [
+     "permutations and combinations",
+     "elementary probability"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "CS-DIN-01",
+  "title": "Data interpretation and data sufficiency (Class X level)",
+  "clause": "OFF-PRE2-06",
+  "paper": "Prelims CSAT",
+  "prelims": "High",
+  "mains": "None",
+  "status": "Not started",
+  "file": "02_Prelims_CSAT_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "CS-DIN-01.1",
+    "title": "Tables and basic charts",
+    "microtopics": [
+     "tabular data",
+     "bar and line graphs",
+     "pie charts",
+     "reading units and scales"
+    ]
+   },
+   {
+    "id": "CS-DIN-01.2",
+    "title": "Mixed and multi-source data",
+    "microtopics": [
+     "combined charts",
+     "caselets",
+     "comparison across datasets"
+    ]
+   },
+   {
+    "id": "CS-DIN-01.3",
+    "title": "Data sufficiency",
+    "microtopics": [
+     "judging whether given statements suffice",
+     "identifying redundant or missing information"
+    ]
+   },
+   {
+    "id": "CS-DIN-01.4",
+    "title": "Calculation shortcuts for DI",
+    "microtopics": [
+     "approximation",
+     "percentage-change shortcuts",
+     "ratio comparison without full division"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-AIM-01",
+  "title": "Aim of the qualifying papers: reading discursive prose and clear expression",
+  "clause": "OFF-QUAL-AIM",
+  "paper": "Qualifying Paper-A and Paper-B",
+  "prelims": "None",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-AIM-01.1",
+    "title": "Reading discursive prose",
+    "microtopics": [
+     "reading speed and retention",
+     "identifying thesis and argument",
+     "note-taking while reading"
+    ]
+   },
+   {
+    "id": "QL-AIM-01.2",
+    "title": "Clear and correct expression",
+    "microtopics": [
+     "grammar and syntax",
+     "sentence variety",
+     "formal register",
+     "avoiding verbosity"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-PAT-01",
+  "title": "Paper pattern and time management",
+  "clause": "OFF-QUAL-PAT",
+  "paper": "Qualifying Paper-A and Paper-B",
+  "prelims": "None",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-PAT-01.1",
+    "title": "Section-wise time plan",
+    "microtopics": [
+     "comprehension",
+     "precis",
+     "vocabulary",
+     "essays",
+     "translation"
+    ]
+   },
+   {
+    "id": "QL-PAT-01.2",
+    "title": "Previous-paper analysis",
+    "microtopics": [
+     "typical passage types",
+     "precis lengths",
+     "essay themes",
+     "translation lengths"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-EN-01",
+  "title": "Paper-B: Comprehension of given passages",
+  "clause": "OFF-QEN-1",
+  "paper": "Qualifying Paper-B English",
+  "prelims": "None",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-EN-01.1",
+    "title": "Literal and inferential questions",
+    "microtopics": [
+     "locating information",
+     "inferring meaning",
+     "author's purpose and tone"
+    ]
+   },
+   {
+    "id": "QL-EN-01.2",
+    "title": "Answering in own words",
+    "microtopics": [
+     "paraphrase",
+     "avoiding lifting",
+     "length control"
+    ]
+   },
+   {
+    "id": "QL-EN-01.3",
+    "title": "Vocabulary-in-context questions",
+    "microtopics": [
+     "meaning from context",
+     "synonyms and antonyms",
+     "phrases"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-EN-02",
+  "title": "Paper-B: Precis writing",
+  "clause": "OFF-QEN-2",
+  "paper": "Qualifying Paper-B English",
+  "prelims": "None",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-EN-02.1",
+    "title": "Precis method",
+    "microtopics": [
+     "read, mark key points, draft, trim, final copy"
+    ]
+   },
+   {
+    "id": "QL-EN-02.2",
+    "title": "Style rules",
+    "microtopics": [
+     "third person, past/present tense consistency",
+     "no personal comment",
+     "coherent paragraphing"
+    ]
+   },
+   {
+    "id": "QL-EN-02.3",
+    "title": "Common errors",
+    "microtopics": [
+     "exceeding limit",
+     "copying phrases",
+     "losing the main idea"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-EN-03",
+  "title": "Paper-B: Usage and vocabulary",
+  "clause": "OFF-QEN-3",
+  "paper": "Qualifying Paper-B English",
+  "prelims": "None",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-EN-03.1",
+    "title": "Core grammar",
+    "microtopics": [
+     "parts of speech",
+     "tenses",
+     "subject-verb agreement",
+     "articles",
+     "prepositions",
+     "modals"
+    ]
+   },
+   {
+    "id": "QL-EN-03.2",
+    "title": "Sentence structure and transformation",
+    "microtopics": [
+     "active-passive",
+     "direct-indirect speech",
+     "conditionals",
+     "clauses",
+     "sentence correction"
+    ]
+   },
+   {
+    "id": "QL-EN-03.3",
+    "title": "Vocabulary building",
+    "microtopics": [
+     "root words",
+     "synonyms and antonyms",
+     "one-word substitutions",
+     "idioms and phrasal verbs",
+     "commonly confused words"
+    ]
+   },
+   {
+    "id": "QL-EN-03.4",
+    "title": "Punctuation and style",
+    "microtopics": [
+     "comma, semicolon, apostrophe",
+     "avoiding clichés and redundancy"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-EN-04",
+  "title": "Paper-B: Short essays",
+  "clause": "OFF-QEN-4",
+  "paper": "Qualifying Paper-B English",
+  "prelims": "None",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-EN-04.1",
+    "title": "Essay structure for short forms",
+    "microtopics": [
+     "opening",
+     "two or three developed points",
+     "closing"
+    ]
+   },
+   {
+    "id": "QL-EN-04.2",
+    "title": "Writing practice for a weak-English learner",
+    "microtopics": [
+     "sentence-first approach",
+     "avoid complex constructions",
+     "daily 150-200-word drills",
+     "self-correction checklist"
+    ]
+   },
+   {
+    "id": "QL-EN-04.3",
+    "title": "Common themes",
+    "microtopics": [
+     "education, environment, technology, society, governance, ethics"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-IL-01",
+  "title": "Paper-A: Comprehension of given passages (Indian language)",
+  "clause": "OFF-QIL-1",
+  "paper": "Qualifying Paper-A Indian Language",
+  "prelims": "None",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-IL-01.1",
+    "title": "Passage reading and answering",
+    "microtopics": [
+     "meaning, inference, theme"
+    ]
+   },
+   {
+    "id": "QL-IL-01.2",
+    "title": "Language-specific vocabulary",
+    "microtopics": [
+     "formal/administrative vocabulary",
+     "tatsama/tadbhava distinctions where applicable"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-IL-02",
+  "title": "Paper-A: Precis writing (Indian language)",
+  "clause": "OFF-QIL-2",
+  "paper": "Qualifying Paper-A Indian Language",
+  "prelims": "None",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-IL-02.1",
+    "title": "Precis method in the chosen language",
+    "microtopics": [
+     "summarising",
+     "keeping the title and central idea"
+    ]
+   },
+   {
+    "id": "QL-IL-02.2",
+    "title": "Practice routine",
+    "microtopics": [
+     "previous papers",
+     "self-checking against length rules"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-IL-03",
+  "title": "Paper-A: Usage and vocabulary (Indian language)",
+  "clause": "OFF-QIL-3",
+  "paper": "Qualifying Paper-A Indian Language",
+  "prelims": "None",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-IL-03.1",
+    "title": "Grammar essentials",
+    "microtopics": [
+     "case, gender, number, tense",
+     "sandhi and samasa where applicable"
+    ]
+   },
+   {
+    "id": "QL-IL-03.2",
+    "title": "Vocabulary, idioms and proverbs",
+    "microtopics": [
+     "muhavare and lokokti (in Hindi)",
+     "synonyms",
+     "antonyms"
+    ]
+   },
+   {
+    "id": "QL-IL-03.3",
+    "title": "Error correction",
+    "microtopics": [
+     "spelling",
+     "sentence correction"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-IL-04",
+  "title": "Paper-A: Short essays (Indian language)",
+  "clause": "OFF-QIL-4",
+  "paper": "Qualifying Paper-A Indian Language",
+  "prelims": "None",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-IL-04.1",
+    "title": "Short-essay structure and themes",
+    "microtopics": [
+     "introduction",
+     "development",
+     "conclusion",
+     "common social and governance themes"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-IL-05",
+  "title": "Paper-A: Translation, English to the Indian language and vice-versa",
+  "clause": "OFF-QIL-5",
+  "paper": "Qualifying Paper-A Indian Language",
+  "prelims": "None",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-IL-05.1",
+    "title": "English to Indian language",
+    "microtopics": [
+     "sentence-level then passage-level translation",
+     "handling idioms"
+    ]
+   },
+   {
+    "id": "QL-IL-05.2",
+    "title": "Indian language to English",
+    "microtopics": [
+     "grammar and tense choice",
+     "terminology"
+    ]
+   },
+   {
+    "id": "QL-IL-05.3",
+    "title": "Administrative and technical glossary",
+    "microtopics": [
+     "building a personal glossary of recurring governance terms"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-N1-01",
+  "title": "Standard and evaluation status (matriculation level; qualifying; not counted for ranking)",
+  "clause": "OFF-QUAL-N1",
+  "paper": "Qualifying Paper-A and Paper-B",
+  "prelims": "None",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-N1-01.1",
+    "title": "Risk plan for a weak-English candidate",
+    "microtopics": [
+     "safe-pass strategy",
+     "mock evaluation",
+     "focus areas"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "QL-N2-01",
+  "title": "Language of answering (English paper in English; language paper in that language; translation excepted)",
+  "clause": "OFF-QUAL-N2",
+  "paper": "Qualifying Paper-A and Paper-B",
+  "prelims": "None",
+  "mains": "Low",
+  "status": "Not started",
+  "file": "03_Mains_Qualifying_Language_Papers.md",
+  "subtopics": [
+   {
+    "id": "QL-N2-01.1",
+    "title": "Medium and script discipline",
+    "microtopics": [
+     "script table in the scheme",
+     "avoiding mixed-language answers outside translation"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "ES-SKL-01",
+  "title": "Essay writing skills",
+  "clause": "OFF-ESS-01",
+  "paper": "Mains Essay",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "04_Mains_Essay.md",
+  "subtopics": [
+   {
+    "id": "ES-SKL-01.1",
+    "title": "Understanding the topic",
+    "microtopics": [
+     "keywords",
+     "scope",
+     "abstract vs concrete topics",
+     "quotation-based topics"
+    ]
+   },
+   {
+    "id": "ES-SKL-01.2",
+    "title": "Structure and flow",
+    "microtopics": [
+     "introduction",
+     "thematic or dimension-wise body",
+     "counter-view",
+     "conclusion",
+     "transitions"
+    ]
+   },
+   {
+    "id": "ES-SKL-01.3",
+    "title": "Multidimensional content",
+    "microtopics": [
+     "social, political, economic, ethical, environmental, technological, historical, international dimensions"
+    ]
+   },
+   {
+    "id": "ES-SKL-01.4",
+    "title": "Language and style",
+    "microtopics": [
+     "clarity",
+     "concise sentences",
+     "avoiding clichés",
+     "consistent tone"
+    ]
+   },
+   {
+    "id": "ES-SKL-01.5",
+    "title": "Time and word management",
+    "microtopics": [
+     "outline in minutes",
+     "per-essay time split",
+     "legible handwriting"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "ES-THM-01",
+  "title": "Thematic domains for essay content banks",
+  "clause": "OFF-ESS-01",
+  "paper": "Mains Essay",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "04_Mains_Essay.md",
+  "subtopics": [
+   {
+    "id": "ES-THM-01.1",
+    "title": "Society, gender and culture",
+    "microtopics": [
+     "equality",
+     "family and community",
+     "culture and tradition",
+     "youth and ageing"
+    ]
+   },
+   {
+    "id": "ES-THM-01.2",
+    "title": "Polity, governance and justice",
+    "microtopics": [
+     "democracy",
+     "federalism",
+     "institutions",
+     "rule of law",
+     "transparency"
+    ]
+   },
+   {
+    "id": "ES-THM-01.3",
+    "title": "Economy and development",
+    "microtopics": [
+     "growth and equity",
+     "employment",
+     "agriculture",
+     "industry",
+     "poverty",
+     "sustainability"
+    ]
+   },
+   {
+    "id": "ES-THM-01.4",
+    "title": "Environment, science and technology",
+    "microtopics": [
+     "climate",
+     "energy",
+     "technology and ethics",
+     "AI and privacy"
+    ]
+   },
+   {
+    "id": "ES-THM-01.5",
+    "title": "Education, health and human values",
+    "microtopics": [
+     "education",
+     "health",
+     "values",
+     "ethics in public life"
+    ]
+   },
+   {
+    "id": "ES-THM-01.6",
+    "title": "India and the world",
+    "microtopics": [
+     "globalisation",
+     "diplomacy",
+     "security",
+     "history and heritage"
+    ]
+   },
+   {
+    "id": "ES-THM-01.7",
+    "title": "Abstract and philosophical topics",
+    "microtopics": [
+     "success, failure, courage, truth, wisdom",
+     "quotation-based reasoning"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "ES-INT-01",
+  "title": "What Mains assesses: intellectual traits and depth over memory",
+  "clause": "OFF-MAINS-INTRO-1",
+  "paper": "Mains (all papers)",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "04_Mains_Essay.md",
+  "subtopics": [
+   {
+    "id": "ES-INT-01.1",
+    "title": "Implication for notes and practice",
+    "microtopics": [
+     "concept-first notes",
+     "answer-writing from day one",
+     "analysis and evaluation in every answer"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "ES-INT-02",
+  "title": "Nature and standard of GS papers (Paper II to Paper V)",
+  "clause": "OFF-MAINS-INTRO-2",
+  "paper": "Mains GS papers",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "04_Mains_Essay.md",
+  "subtopics": [
+   {
+    "id": "ES-INT-02.1",
+    "title": "Writing for conflicting goals",
+    "microtopics": [
+     "identifying trade-offs",
+     "stakeholder analysis",
+     "way forward"
+    ]
+   },
+   {
+    "id": "ES-INT-02.2",
+    "title": "Succinctness discipline",
+    "microtopics": [
+     "word limits",
+     "directive-word handling (discuss, examine, critically analyse, comment)"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "ES-INT-03",
+  "title": "Standard of optional papers (honours degree level)",
+  "clause": "OFF-MAINS-INTRO-3",
+  "paper": "Optional papers VI and VII",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "04_Mains_Essay.md",
+  "subtopics": [
+   {
+    "id": "ES-INT-03.1",
+    "title": "Implication for Anthropology",
+    "microtopics": [
+     "read at honours level",
+     "theorists, concepts, Indian case material and diagrams/ethnographic examples"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-OVR-01",
+  "title": "Paper overview: Indian Heritage and Culture, History and Geography of the World and Society",
+  "clause": "OFF-GS1-00",
+  "paper": "Mains GS-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-OVR-01.1",
+    "title": "Paper map and answer-writing approach",
+    "microtopics": [
+     "block-wise weightage review from previous papers",
+     "diagrams and maps",
+     "time per question"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-ART-01",
+  "title": "Indian art forms (ancient to modern)",
+  "clause": "OFF-GS1-01",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-ART-01.1",
+    "title": "Prehistoric and protohistoric art",
+    "microtopics": [
+     "rock art",
+     "Harappan seals, sculpture and craft"
+    ]
+   },
+   {
+    "id": "G1-ART-01.2",
+    "title": "Sculpture and iconography",
+    "microtopics": [
+     "Mauryan, Shunga, Kushana (Gandhara and Mathura), Gupta and post-Gupta sculpture",
+     "bronze casting",
+     "temple sculpture"
+    ]
+   },
+   {
+    "id": "G1-ART-01.3",
+    "title": "Painting traditions",
+    "microtopics": [
+     "mural painting (Ajanta and others)",
+     "miniature schools",
+     "Company school",
+     "Bengal School and modern painters",
+     "folk and tribal painting"
+    ]
+   },
+   {
+    "id": "G1-ART-01.4",
+    "title": "Performing arts",
+    "microtopics": [
+     "classical dance forms",
+     "Hindustani and Carnatic music",
+     "theatre forms",
+     "folk performing traditions"
+    ]
+   },
+   {
+    "id": "G1-ART-01.5",
+    "title": "Crafts and textiles",
+    "microtopics": [
+     "textiles and weaves",
+     "pottery",
+     "metalwork",
+     "handicrafts and GI products"
+    ]
+   },
+   {
+    "id": "G1-ART-01.6",
+    "title": "Cinema and contemporary arts",
+    "microtopics": [
+     "evolution of Indian cinema",
+     "contemporary visual and performing arts"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-LIT-01",
+  "title": "Indian literature (ancient to modern)",
+  "clause": "OFF-GS1-01",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-LIT-01.1",
+    "title": "Vedic, epic and classical Sanskrit literature",
+    "microtopics": [
+     "Vedas and Upanishads",
+     "epics and Puranas",
+     "classical poets and dramatists",
+     "scientific and treatise literature"
+    ]
+   },
+   {
+    "id": "G1-LIT-01.2",
+    "title": "Buddhist, Jain and Sangam literature",
+    "microtopics": [
+     "Pali canon",
+     "Jain agamas",
+     "Sangam anthologies and Tamil epics"
+    ]
+   },
+   {
+    "id": "G1-LIT-01.3",
+    "title": "Medieval and bhakti literature",
+    "microtopics": [
+     "regional-language bhakti poets",
+     "Persian and Urdu literature",
+     "Sufi writings"
+    ]
+   },
+   {
+    "id": "G1-LIT-01.4",
+    "title": "Modern Indian literature",
+    "microtopics": [
+     "renaissance and nationalist writing",
+     "progressive and modern movements",
+     "major literary awards"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-ARC-01",
+  "title": "Indian architecture (ancient to modern)",
+  "clause": "OFF-GS1-01",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-ARC-01.1",
+    "title": "Harappan to Mauryan and rock-cut",
+    "microtopics": [
+     "town planning",
+     "stupas",
+     "rock-cut caves"
+    ]
+   },
+   {
+    "id": "G1-ARC-01.2",
+    "title": "Temple architecture",
+    "microtopics": [
+     "Nagara, Dravida, Vesara",
+     "regional schools",
+     "Chola, Chalukyan, Hoysala, Khajuraho, Konark and others"
+    ]
+   },
+   {
+    "id": "G1-ARC-01.3",
+    "title": "Indo-Islamic architecture",
+    "microtopics": [
+     "Sultanate, provincial, Mughal",
+     "tombs, mosques, forts and gardens"
+    ]
+   },
+   {
+    "id": "G1-ARC-01.4",
+    "title": "Colonial and modern architecture",
+    "microtopics": [
+     "Indo-Saracenic",
+     "town planning",
+     "modern architects and urban design"
+    ]
+   },
+   {
+    "id": "G1-ARC-01.5",
+    "title": "Heritage conservation",
+    "microtopics": [
+     "ASI",
+     "UNESCO sites",
+     "legal framework for antiquities and monuments"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-MOD-01",
+  "title": "Modern Indian history from mid-18th century to the present",
+  "clause": "OFF-GS1-02",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-MOD-01.1",
+    "title": "Eighteenth-century India",
+    "microtopics": [
+     "decline of the Mughal state",
+     "successor states",
+     "Marathas, Sikhs and regional powers"
+    ]
+   },
+   {
+    "id": "G1-MOD-01.2",
+    "title": "British conquest and consolidation",
+    "microtopics": [
+     "Bengal to paramountcy",
+     "policies of annexation",
+     "princely states"
+    ]
+   },
+   {
+    "id": "G1-MOD-01.3",
+    "title": "Colonial economy",
+    "microtopics": [
+     "land revenue",
+     "commercialisation",
+     "deindustrialisation",
+     "famines",
+     "drain debate",
+     "industrial and railway development"
+    ]
+   },
+   {
+    "id": "G1-MOD-01.4",
+    "title": "Administration, law and education",
+    "microtopics": [
+     "civil service",
+     "police, army and judiciary",
+     "education policy and press"
+    ]
+   },
+   {
+    "id": "G1-MOD-01.5",
+    "title": "Social and religious reform",
+    "microtopics": [
+     "reformers",
+     "women's questions",
+     "caste and Dalit movements",
+     "Muslim reform",
+     "regional movements"
+    ]
+   },
+   {
+    "id": "G1-MOD-01.6",
+    "title": "Resistance and revolts",
+    "microtopics": [
+     "tribal, peasant and 1857 revolt",
+     "their legacy"
+    ]
+   },
+   {
+    "id": "G1-MOD-01.7",
+    "title": "Significant personalities and issues",
+    "microtopics": [
+     "social reformers, administrators, thinkers, and contested issues up to the present"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-FRE-01",
+  "title": "The Freedom Struggle: stages and contributors",
+  "clause": "OFF-GS1-03",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-FRE-01.1",
+    "title": "Foundations and early nationalism",
+    "microtopics": [
+     "political associations",
+     "INC",
+     "moderates and economic critique"
+    ]
+   },
+   {
+    "id": "G1-FRE-01.2",
+    "title": "Swadeshi and extremist phase",
+    "microtopics": [
+     "partition of Bengal",
+     "Swadeshi",
+     "revolutionary activity at home and abroad"
+    ]
+   },
+   {
+    "id": "G1-FRE-01.3",
+    "title": "Gandhian era",
+    "microtopics": [
+     "satyagrahas",
+     "Non-Cooperation",
+     "Civil Disobedience",
+     "Quit India",
+     "mass participation"
+    ]
+   },
+   {
+    "id": "G1-FRE-01.4",
+    "title": "Parallel streams",
+    "microtopics": [
+     "socialist, communist, Dalit, peasant, labour, women's, princely-state and tribal movements",
+     "INA"
+    ]
+   },
+   {
+    "id": "G1-FRE-01.5",
+    "title": "Constitutional developments and the road to partition",
+    "microtopics": [
+     "reforms and commissions",
+     "negotiation phases",
+     "communal politics",
+     "independence and partition"
+    ]
+   },
+   {
+    "id": "G1-FRE-01.6",
+    "title": "Regional contributions",
+    "microtopics": [
+     "leaders and movements from different parts of the country (state-wise map of contributions)"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-PIC-01",
+  "title": "Post-independence consolidation and reorganisation",
+  "clause": "OFF-GS1-04",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-PIC-01.1",
+    "title": "Integration of princely states",
+    "microtopics": [
+     "Junagadh, Hyderabad, Kashmir",
+     "role of Patel and V.P. Menon",
+     "Portuguese and French territories"
+    ]
+   },
+   {
+    "id": "G1-PIC-01.2",
+    "title": "Partition aftermath",
+    "microtopics": [
+     "refugee rehabilitation",
+     "communal issues",
+     "border formation"
+    ]
+   },
+   {
+    "id": "G1-PIC-01.3",
+    "title": "Linguistic reorganisation",
+    "microtopics": [
+     "Dar and JVP committees",
+     "States Reorganisation Commission",
+     "1956 Act",
+     "Andhra, Bombay, Punjab reorganisation"
+    ]
+   },
+   {
+    "id": "G1-PIC-01.4",
+    "title": "Later state formation and regional politics",
+    "microtopics": [
+     "North-East states",
+     "formation of new states",
+     "regional movements",
+     "special provisions"
+    ]
+   },
+   {
+    "id": "G1-PIC-01.5",
+    "title": "Early nation-building challenges",
+    "microtopics": [
+     "planning",
+     "food and land",
+     "language issue",
+     "Panchsheel era",
+     "major political developments to the present"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-WHI-01",
+  "title": "World history from the 18th century: revolutions, industrial revolution and colonisation",
+  "clause": "OFF-GS1-05",
+  "paper": "Mains GS-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-WHI-01.1",
+    "title": "Age of revolutions",
+    "microtopics": [
+     "American and French revolutions",
+     "Napoleonic era",
+     "Latin American independence"
+    ]
+   },
+   {
+    "id": "G1-WHI-01.2",
+    "title": "Industrial revolution",
+    "microtopics": [
+     "causes",
+     "stages and spread",
+     "social and economic impact",
+     "labour movements"
+    ]
+   },
+   {
+    "id": "G1-WHI-01.3",
+    "title": "Nationalism and unification",
+    "microtopics": [
+     "Italian and German unification",
+     "revolutions of 1848",
+     "nationalism in the Balkans and Ottoman lands"
+    ]
+   },
+   {
+    "id": "G1-WHI-01.4",
+    "title": "Colonisation",
+    "microtopics": [
+     "scramble for Africa",
+     "colonial rule in Asia",
+     "imperial rivalries",
+     "impact on colonies"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-WHI-02",
+  "title": "World wars, redrawal of boundaries and decolonisation",
+  "clause": "OFF-GS1-05",
+  "paper": "Mains GS-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-WHI-02.1",
+    "title": "World War I and its settlement",
+    "microtopics": [
+     "causes",
+     "course",
+     "Treaty of Versailles",
+     "League of Nations",
+     "new boundaries"
+    ]
+   },
+   {
+    "id": "G1-WHI-02.2",
+    "title": "Interwar period",
+    "microtopics": [
+     "Russian Revolution",
+     "Great Depression",
+     "rise of fascism and Nazism"
+    ]
+   },
+   {
+    "id": "G1-WHI-02.3",
+    "title": "World War II",
+    "microtopics": [
+     "causes",
+     "course",
+     "consequences",
+     "UN formation",
+     "redrawal of boundaries"
+    ]
+   },
+   {
+    "id": "G1-WHI-02.4",
+    "title": "Cold War and decolonisation",
+    "microtopics": [
+     "blocs and proxy conflicts",
+     "Non-Aligned Movement",
+     "decolonisation in Asia and Africa",
+     "end of the Cold War"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-WHI-03",
+  "title": "Political philosophies and their effects on society",
+  "clause": "OFF-GS1-05",
+  "paper": "Mains GS-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-WHI-03.1",
+    "title": "Capitalism and liberalism",
+    "microtopics": [
+     "classical and modern forms",
+     "welfare state",
+     "neoliberalism"
+    ]
+   },
+   {
+    "id": "G1-WHI-03.2",
+    "title": "Socialism and communism",
+    "microtopics": [
+     "Marxism",
+     "Soviet and Chinese models",
+     "democratic socialism"
+    ]
+   },
+   {
+    "id": "G1-WHI-03.3",
+    "title": "Fascism, Nazism and authoritarian forms",
+    "microtopics": [
+     "ideology",
+     "consequences for society"
+    ]
+   },
+   {
+    "id": "G1-WHI-03.4",
+    "title": "Effects on society",
+    "microtopics": [
+     "class, gender, economy, culture",
+     "comparative outcomes"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-SOC-01",
+  "title": "Salient features of Indian society and diversity of India",
+  "clause": "OFF-GS1-06",
+  "paper": "Mains GS-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-SOC-01.1",
+    "title": "Structure of Indian society",
+    "microtopics": [
+     "caste, class, tribe, religion, gender, region",
+     "rural and urban society"
+    ]
+   },
+   {
+    "id": "G1-SOC-01.2",
+    "title": "Family, marriage and kinship in India",
+    "microtopics": [
+     "forms of family",
+     "changing patterns",
+     "marriage practices"
+    ]
+   },
+   {
+    "id": "G1-SOC-01.3",
+    "title": "Diversity and unity",
+    "microtopics": [
+     "linguistic, religious, ethnic, regional diversity",
+     "integrative forces and strains"
+    ]
+   },
+   {
+    "id": "G1-SOC-01.4",
+    "title": "Social change processes",
+    "microtopics": [
+     "Sanskritisation, Westernisation, Modernisation",
+     "secularisation",
+     "role of media"
+    ]
+   },
+   {
+    "id": "G1-SOC-01.5",
+    "title": "Tribal and marginalised society",
+    "microtopics": [
+     "tribal communities",
+     "Scheduled Castes",
+     "denotified communities",
+     "minorities"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-WOM-01",
+  "title": "Role of women and women's organisations",
+  "clause": "OFF-GS1-07",
+  "paper": "Mains GS-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-WOM-01.1",
+    "title": "Historical role",
+    "microtopics": [
+     "reformers",
+     "women in national movement",
+     "early women's organisations"
+    ]
+   },
+   {
+    "id": "G1-WOM-01.2",
+    "title": "Contemporary organisations and movements",
+    "microtopics": [
+     "women's movement",
+     "SHG movement",
+     "NGOs",
+     "trade-union and political participation"
+    ]
+   },
+   {
+    "id": "G1-WOM-01.3",
+    "title": "Issues and remedies",
+    "microtopics": [
+     "violence and safety",
+     "work and wages",
+     "health and education",
+     "legal protections",
+     "representation in politics"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-POP-01",
+  "title": "Population and associated issues",
+  "clause": "OFF-GS1-07",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-POP-01.1",
+    "title": "Population dynamics",
+    "microtopics": [
+     "size, growth, density",
+     "fertility and mortality",
+     "age and sex structure",
+     "regional variation"
+    ]
+   },
+   {
+    "id": "G1-POP-01.2",
+    "title": "Population policy",
+    "microtopics": [
+     "evolution of policy",
+     "family planning",
+     "population stabilisation debates"
+    ]
+   },
+   {
+    "id": "G1-POP-01.3",
+    "title": "Demographic dividend and ageing",
+    "microtopics": [
+     "workforce and employment",
+     "ageing issues",
+     "migration"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-POV-01",
+  "title": "Poverty and developmental issues",
+  "clause": "OFF-GS1-07",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-POV-01.1",
+    "title": "Poverty",
+    "microtopics": [
+     "concepts",
+     "measurement and committees",
+     "causes",
+     "anti-poverty strategies"
+    ]
+   },
+   {
+    "id": "G1-POV-01.2",
+    "title": "Inequality and regional disparity",
+    "microtopics": [
+     "income and wealth inequality",
+     "backward regions",
+     "development gaps"
+    ]
+   },
+   {
+    "id": "G1-POV-01.3",
+    "title": "Developmental issues and remedies",
+    "microtopics": [
+     "health, education, livelihood, infrastructure",
+     "participatory development"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-URB-01",
+  "title": "Urbanisation: problems and remedies",
+  "clause": "OFF-GS1-07",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-URB-01.1",
+    "title": "Urban growth and structure",
+    "microtopics": [
+     "trends",
+     "census definitions",
+     "metropolitan regions",
+     "migration"
+    ]
+   },
+   {
+    "id": "G1-URB-01.2",
+    "title": "Urban problems",
+    "microtopics": [
+     "housing and slums",
+     "transport and congestion",
+     "water, sanitation and waste",
+     "pollution and urban heat",
+     "urban floods"
+    ]
+   },
+   {
+    "id": "G1-URB-01.3",
+    "title": "Remedies",
+    "microtopics": [
+     "missions and programmes",
+     "urban governance and finance",
+     "planning and sustainability"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-GLO-01",
+  "title": "Effects of globalisation on Indian society",
+  "clause": "OFF-GS1-08",
+  "paper": "Mains GS-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-GLO-01.1",
+    "title": "Economic and employment effects",
+    "microtopics": [
+     "labour markets",
+     "informal sector",
+     "agriculture and industry",
+     "inequality"
+    ]
+   },
+   {
+    "id": "G1-GLO-01.2",
+    "title": "Social and cultural effects",
+    "microtopics": [
+     "family, values, lifestyle",
+     "language and media",
+     "consumer culture"
+    ]
+   },
+   {
+    "id": "G1-GLO-01.3",
+    "title": "Political and institutional effects",
+    "microtopics": [
+     "state capacity",
+     "migration and diaspora",
+     "social movements"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-EMP-01",
+  "title": "Social empowerment",
+  "clause": "OFF-GS1-09",
+  "paper": "Mains GS-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-EMP-01.1",
+    "title": "Empowerment frameworks",
+    "microtopics": [
+     "constitutional safeguards",
+     "affirmative action",
+     "education and skilling"
+    ]
+   },
+   {
+    "id": "G1-EMP-01.2",
+    "title": "Groups",
+    "microtopics": [
+     "SC, ST, OBC, women, minorities, persons with disabilities, transgender persons, elderly"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-COM-01",
+  "title": "Communalism, regionalism and secularism",
+  "clause": "OFF-GS1-09",
+  "paper": "Mains GS-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-COM-01.1",
+    "title": "Communalism",
+    "microtopics": [
+     "colonial roots",
+     "partition",
+     "causes and effects",
+     "remedies"
+    ]
+   },
+   {
+    "id": "G1-COM-01.2",
+    "title": "Regionalism",
+    "microtopics": [
+     "types",
+     "linguistic and economic roots",
+     "autonomy demands",
+     "effects on federalism"
+    ]
+   },
+   {
+    "id": "G1-COM-01.3",
+    "title": "Secularism",
+    "microtopics": [
+     "constitutional provisions",
+     "judicial interpretation",
+     "debates"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-PHY-01",
+  "title": "Salient features of the world's physical geography",
+  "clause": "OFF-GS1-10",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-PHY-01.1",
+    "title": "Geomorphology",
+    "microtopics": [
+     "interior of the Earth",
+     "plate tectonics",
+     "landforms and processes"
+    ]
+   },
+   {
+    "id": "G1-PHY-01.2",
+    "title": "Climatology",
+    "microtopics": [
+     "insolation",
+     "pressure and winds",
+     "jet streams",
+     "cyclones",
+     "monsoons",
+     "climate classification"
+    ]
+   },
+   {
+    "id": "G1-PHY-01.3",
+    "title": "Oceanography",
+    "microtopics": [
+     "ocean relief",
+     "currents and tides",
+     "marine resources",
+     "El Nino and Indian Ocean Dipole"
+    ]
+   },
+   {
+    "id": "G1-PHY-01.4",
+    "title": "Regional features",
+    "microtopics": [
+     "mountain systems",
+     "river basins",
+     "deserts and plateaus",
+     "polar regions"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-RES-01",
+  "title": "Distribution of key natural resources across the world (including South Asia and Indian sub-continent)",
+  "clause": "OFF-GS1-11",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-RES-01.1",
+    "title": "Mineral and energy resources",
+    "microtopics": [
+     "fossil fuels",
+     "metallic and non-metallic minerals",
+     "renewables"
+    ]
+   },
+   {
+    "id": "G1-RES-01.2",
+    "title": "Water, forest, soil and marine resources",
+    "microtopics": [
+     "distribution",
+     "use and conflicts"
+    ]
+   },
+   {
+    "id": "G1-RES-01.3",
+    "title": "South Asia and the Indian sub-continent",
+    "microtopics": [
+     "region-specific resource base and issues"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-IND-01",
+  "title": "Factors for location of primary, secondary and tertiary industries",
+  "clause": "OFF-GS1-11",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-IND-01.1",
+    "title": "Primary sector location",
+    "microtopics": [
+     "agriculture, mining, fishing, forestry factors"
+    ]
+   },
+   {
+    "id": "G1-IND-01.2",
+    "title": "Secondary sector location",
+    "microtopics": [
+     "iron and steel, textiles, chemicals, automobiles, IT hardware",
+     "industrial regions"
+    ]
+   },
+   {
+    "id": "G1-IND-01.3",
+    "title": "Tertiary sector location",
+    "microtopics": [
+     "IT and services",
+     "finance",
+     "tourism",
+     "transport hubs"
+    ]
+   },
+   {
+    "id": "G1-IND-01.4",
+    "title": "Indian industrial geography",
+    "microtopics": [
+     "corridors",
+     "SEZs",
+     "backward-region industrialisation"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-GEP-01",
+  "title": "Important geophysical phenomena",
+  "clause": "OFF-GS1-12",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-GEP-01.1",
+    "title": "Earthquakes and tsunamis",
+    "microtopics": [
+     "causes",
+     "seismic zones",
+     "effects",
+     "early warning"
+    ]
+   },
+   {
+    "id": "G1-GEP-01.2",
+    "title": "Volcanic activity",
+    "microtopics": [
+     "types",
+     "world distribution",
+     "effects"
+    ]
+   },
+   {
+    "id": "G1-GEP-01.3",
+    "title": "Cyclones and other atmospheric hazards",
+    "microtopics": [
+     "tropical and temperate cyclones",
+     "thunderstorms",
+     "cloudbursts"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G1-GEP-02",
+  "title": "Geographical features, their location and critical changes (water bodies, ice-caps, flora and fauna)",
+  "clause": "OFF-GS1-12",
+  "paper": "Mains GS-I",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "05_Mains_GS_I.md",
+  "subtopics": [
+   {
+    "id": "G1-GEP-02.1",
+    "title": "Location of significant features",
+    "microtopics": [
+     "mountains, rivers, lakes, straits, deserts, islands, ice-caps"
+    ]
+   },
+   {
+    "id": "G1-GEP-02.2",
+    "title": "Changes in water bodies and ice-caps",
+    "microtopics": [
+     "Himalayan glaciers",
+     "Arctic and Antarctic",
+     "lakes and rivers",
+     "sea-level change"
+    ]
+   },
+   {
+    "id": "G1-GEP-02.3",
+    "title": "Changes in flora and fauna",
+    "microtopics": [
+     "habitat and species shifts",
+     "extinction",
+     "effects on people and economy"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-OVR-01",
+  "title": "Paper overview: Governance, Constitution, Polity, Social Justice and International Relations",
+  "clause": "OFF-GS2-00",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-OVR-01.1",
+    "title": "Paper map and approach",
+    "microtopics": [
+     "block-wise previous-paper review",
+     "use of articles, cases and committee reports in answers"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-CON-01",
+  "title": "Indian Constitution: historical underpinnings, evolution, features",
+  "clause": "OFF-GS2-01",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-CON-01.1",
+    "title": "Historical underpinnings",
+    "microtopics": [
+     "Regulating Act to Government of India Act 1935",
+     "Indian Independence Act"
+    ]
+   },
+   {
+    "id": "G2-CON-01.2",
+    "title": "Making of the Constitution",
+    "microtopics": [
+     "Constituent Assembly",
+     "committees",
+     "Objectives Resolution",
+     "adoption"
+    ]
+   },
+   {
+    "id": "G2-CON-01.3",
+    "title": "Features and philosophy",
+    "microtopics": [
+     "Preamble",
+     "borrowed provisions",
+     "federal and unitary features",
+     "parliamentary system"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-CON-02",
+  "title": "Amendments, significant provisions and basic structure",
+  "clause": "OFF-GS2-01",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-CON-02.1",
+    "title": "Amendment process and major amendments",
+    "microtopics": [
+     "types of amendment",
+     "landmark amendments"
+    ]
+   },
+   {
+    "id": "G2-CON-02.2",
+    "title": "Basic structure",
+    "microtopics": [
+     "Kesavananda Bharati and subsequent cases",
+     "elements of basic structure"
+    ]
+   },
+   {
+    "id": "G2-CON-02.3",
+    "title": "Fundamental rights",
+    "microtopics": [
+     "Articles 12-35",
+     "reasonable restrictions",
+     "expanding scope of Article 21"
+    ]
+   },
+   {
+    "id": "G2-CON-02.4",
+    "title": "DPSP and fundamental duties",
+    "microtopics": [
+     "nature",
+     "relationship with FR",
+     "implementation"
+    ]
+   },
+   {
+    "id": "G2-CON-02.5",
+    "title": "Emergency provisions and other significant provisions",
+    "microtopics": [
+     "national, state and financial emergencies",
+     "special provisions for states",
+     "Article 370-related developments"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-FED-01",
+  "title": "Functions and responsibilities of Union and States; federal structure",
+  "clause": "OFF-GS2-02",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-FED-01.1",
+    "title": "Legislative, administrative and financial relations",
+    "microtopics": [
+     "Seventh Schedule",
+     "parliamentary legislation in state field",
+     "directions and control"
+    ]
+   },
+   {
+    "id": "G2-FED-01.2",
+    "title": "Fiscal federalism",
+    "microtopics": [
+     "Finance Commission",
+     "GST and GST Council",
+     "grants and cess",
+     "state borrowing"
+    ]
+   },
+   {
+    "id": "G2-FED-01.3",
+    "title": "Inter-state relations",
+    "microtopics": [
+     "water disputes",
+     "Inter-State Council",
+     "zonal councils",
+     "inter-state trade"
+    ]
+   },
+   {
+    "id": "G2-FED-01.4",
+    "title": "Issues and challenges",
+    "microtopics": [
+     "role of Governor",
+     "Article 356",
+     "demand for autonomy",
+     "new states"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-FED-02",
+  "title": "Devolution of powers and finances up to local levels",
+  "clause": "OFF-GS2-02",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-FED-02.1",
+    "title": "Rural local government",
+    "microtopics": [
+     "73rd Amendment",
+     "Gram Sabha",
+     "PESA",
+     "structure"
+    ]
+   },
+   {
+    "id": "G2-FED-02.2",
+    "title": "Urban local government",
+    "microtopics": [
+     "74th Amendment",
+     "municipal finance"
+    ]
+   },
+   {
+    "id": "G2-FED-02.3",
+    "title": "Challenges of devolution",
+    "microtopics": [
+     "resource gaps",
+     "capacity",
+     "elite capture",
+     "state control"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-SEP-01",
+  "title": "Separation of powers between organs; dispute redressal mechanisms and institutions",
+  "clause": "OFF-GS2-03",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-SEP-01.1",
+    "title": "Doctrine and Indian practice",
+    "microtopics": [
+     "separation vs checks and balances",
+     "landmark cases"
+    ]
+   },
+   {
+    "id": "G2-SEP-01.2",
+    "title": "Judiciary-executive-legislature interface",
+    "microtopics": [
+     "judicial appointments",
+     "contempt",
+     "legislative privilege",
+     "ordinance power"
+    ]
+   },
+   {
+    "id": "G2-SEP-01.3",
+    "title": "Dispute redressal institutions",
+    "microtopics": [
+     "courts",
+     "tribunals",
+     "Lok Adalats",
+     "ADR, mediation and arbitration",
+     "consumer and human-rights forums"
+    ]
+   },
+   {
+    "id": "G2-SEP-01.4",
+    "title": "Judicial reform",
+    "microtopics": [
+     "pendency",
+     "e-courts",
+     "judicial accountability"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-CMP-01",
+  "title": "Comparison of the Indian constitutional scheme with other countries",
+  "clause": "OFF-GS2-04",
+  "paper": "Mains GS-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-CMP-01.1",
+    "title": "Executive and legislature models",
+    "microtopics": [
+     "UK parliamentary",
+     "US presidential",
+     "French semi-presidential"
+    ]
+   },
+   {
+    "id": "G2-CMP-01.2",
+    "title": "Federalism comparison",
+    "microtopics": [
+     "US, Canada, Australia vs India"
+    ]
+   },
+   {
+    "id": "G2-CMP-01.3",
+    "title": "Rights and judiciary comparison",
+    "microtopics": [
+     "bills of rights",
+     "judicial review and appointments in India vs US and others"
+    ]
+   },
+   {
+    "id": "G2-CMP-01.4",
+    "title": "Amendment and emergency provisions",
+    "microtopics": [
+     "comparison with other constitutions"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-PAR-01",
+  "title": "Parliament and State legislatures: structure, functioning, conduct of business",
+  "clause": "OFF-GS2-05",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-PAR-01.1",
+    "title": "Structure",
+    "microtopics": [
+     "Lok Sabha, Rajya Sabha, state legislatures",
+     "qualification and disqualification"
+    ]
+   },
+   {
+    "id": "G2-PAR-01.2",
+    "title": "Conduct of business",
+    "microtopics": [
+     "sessions",
+     "question hour",
+     "motions",
+     "budget procedure"
+    ]
+   },
+   {
+    "id": "G2-PAR-01.3",
+    "title": "Legislative process",
+    "microtopics": [
+     "ordinary, money and financial bills",
+     "joint sitting",
+     "state legislature procedure"
+    ]
+   },
+   {
+    "id": "G2-PAR-01.4",
+    "title": "Committees and oversight",
+    "microtopics": [
+     "standing, select and financial committees",
+     "role in accountability"
+    ]
+   },
+   {
+    "id": "G2-PAR-01.5",
+    "title": "Powers, privileges and issues",
+    "microtopics": [
+     "privileges",
+     "anti-defection",
+     "disruptions and decline of debate",
+     "reform proposals"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-EXJ-01",
+  "title": "Structure, organisation and functioning of the Executive",
+  "clause": "OFF-GS2-06",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-EXJ-01.1",
+    "title": "Political executive",
+    "microtopics": [
+     "President, Governor",
+     "PM and Council of Ministers",
+     "Cabinet committees"
+    ]
+   },
+   {
+    "id": "G2-EXJ-01.2",
+    "title": "Permanent executive",
+    "microtopics": [
+     "ministries and departments",
+     "secretariat",
+     "attached and subordinate offices"
+    ]
+   },
+   {
+    "id": "G2-EXJ-01.3",
+    "title": "Executive powers and controls",
+    "microtopics": [
+     "ordinance",
+     "pardoning",
+     "discretion",
+     "parliamentary and judicial control"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-EXJ-02",
+  "title": "Structure, organisation and functioning of the Judiciary",
+  "clause": "OFF-GS2-06",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-EXJ-02.1",
+    "title": "Court system and jurisdictions",
+    "microtopics": [
+     "original, appellate, advisory, writ jurisdictions"
+    ]
+   },
+   {
+    "id": "G2-EXJ-02.2",
+    "title": "Judicial independence and appointments",
+    "microtopics": [
+     "collegium",
+     "NJAC",
+     "removal",
+     "tenure"
+    ]
+   },
+   {
+    "id": "G2-EXJ-02.3",
+    "title": "Judicial activism, review and PIL",
+    "microtopics": [
+     "scope",
+     "criticisms",
+     "landmark cases"
+    ]
+   },
+   {
+    "id": "G2-EXJ-02.4",
+    "title": "Tribunals and specialised courts",
+    "microtopics": [
+     "administrative, environmental and other tribunals"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-EXJ-03",
+  "title": "Pressure groups and formal/informal associations and their role in the polity",
+  "clause": "OFF-GS2-06",
+  "paper": "Mains GS-II",
+  "prelims": "Medium",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-EXJ-03.1",
+    "title": "Types and functions",
+    "microtopics": [
+     "formal and informal groups",
+     "methods of influencing policy"
+    ]
+   },
+   {
+    "id": "G2-EXJ-03.2",
+    "title": "Role and critique",
+    "microtopics": [
+     "contribution to policy",
+     "negative effects",
+     "regulation of lobbying"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-RPA-01",
+  "title": "Salient features of the Representation of the People Act",
+  "clause": "OFF-GS2-07",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-RPA-01.1",
+    "title": "RPA 1950",
+    "microtopics": [
+     "delimitation",
+     "electoral rolls"
+    ]
+   },
+   {
+    "id": "G2-RPA-01.2",
+    "title": "RPA 1951",
+    "microtopics": [
+     "conduct of elections",
+     "qualification and disqualification",
+     "corrupt practices",
+     "election petitions"
+    ]
+   },
+   {
+    "id": "G2-RPA-01.3",
+    "title": "Electoral reforms",
+    "microtopics": [
+     "criminalisation",
+     "finance",
+     "anti-defection",
+     "simultaneous elections debate",
+     "Election Commission powers"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-APP-01",
+  "title": "Appointments to constitutional posts; powers, functions and responsibilities of constitutional bodies",
+  "clause": "OFF-GS2-08",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-APP-01.1",
+    "title": "Appointment and removal",
+    "microtopics": [
+     "procedure and safeguards for each post"
+    ]
+   },
+   {
+    "id": "G2-APP-01.2",
+    "title": "Electoral and financial bodies",
+    "microtopics": [
+     "Election Commission",
+     "Finance Commission",
+     "CAG"
+    ]
+   },
+   {
+    "id": "G2-APP-01.3",
+    "title": "Services, law and social-justice bodies",
+    "microtopics": [
+     "UPSC and SPSCs",
+     "Attorney General",
+     "commissions for SC, ST and others"
+    ]
+   },
+   {
+    "id": "G2-APP-01.4",
+    "title": "Evaluation",
+    "microtopics": [
+     "independence",
+     "effectiveness",
+     "reforms"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-STA-01",
+  "title": "Statutory, regulatory and quasi-judicial bodies",
+  "clause": "OFF-GS2-09",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-STA-01.1",
+    "title": "Economic and sectoral regulators",
+    "microtopics": [
+     "SEBI, IRDAI, TRAI, CCI, electricity regulators and others"
+    ]
+   },
+   {
+    "id": "G2-STA-01.2",
+    "title": "Rights and justice bodies",
+    "microtopics": [
+     "NHRC",
+     "information commissions",
+     "consumer commissions",
+     "tribunals"
+    ]
+   },
+   {
+    "id": "G2-STA-01.3",
+    "title": "Issues",
+    "microtopics": [
+     "regulatory capture",
+     "overlap",
+     "accountability"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-POL-01",
+  "title": "Government policies and interventions for development in various sectors; design and implementation issues",
+  "clause": "OFF-GS2-10",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-POL-01.1",
+    "title": "Policy design and implementation",
+    "microtopics": [
+     "formulation",
+     "delivery mechanisms",
+     "monitoring and evaluation"
+    ]
+   },
+   {
+    "id": "G2-POL-01.2",
+    "title": "Sectoral policies",
+    "microtopics": [
+     "key national policies in major sectors"
+    ]
+   },
+   {
+    "id": "G2-POL-01.3",
+    "title": "Common implementation issues",
+    "microtopics": [
+     "leakages",
+     "capacity",
+     "coordination",
+     "data gaps"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-NGO-01",
+  "title": "Development processes and the development industry: NGOs, SHGs, associations, donors, charities and other stakeholders",
+  "clause": "OFF-GS2-11",
+  "paper": "Mains GS-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-NGO-01.1",
+    "title": "NGOs and civil society",
+    "microtopics": [
+     "roles",
+     "regulation",
+     "issues"
+    ]
+   },
+   {
+    "id": "G2-NGO-01.2",
+    "title": "SHGs and microfinance",
+    "microtopics": [
+     "SHG-bank linkage",
+     "women's empowerment"
+    ]
+   },
+   {
+    "id": "G2-NGO-01.3",
+    "title": "Donors, CSR and charities",
+    "microtopics": [
+     "foreign aid",
+     "CSR framework",
+     "philanthropy"
+    ]
+   },
+   {
+    "id": "G2-NGO-01.4",
+    "title": "Cooperatives and other institutions",
+    "microtopics": [
+     "role and reform"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-WEL-01",
+  "title": "Welfare schemes for vulnerable sections; mechanisms, laws, institutions and bodies",
+  "clause": "OFF-GS2-12",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-WEL-01.1",
+    "title": "SC, ST and OBC welfare",
+    "microtopics": [
+     "constitutional safeguards",
+     "laws",
+     "schemes",
+     "commissions"
+    ]
+   },
+   {
+    "id": "G2-WEL-01.2",
+    "title": "Women and children",
+    "microtopics": [
+     "laws",
+     "schemes",
+     "institutions"
+    ]
+   },
+   {
+    "id": "G2-WEL-01.3",
+    "title": "Persons with disabilities, elderly, transgender persons and minorities",
+    "microtopics": [
+     "rights laws",
+     "schemes"
+    ]
+   },
+   {
+    "id": "G2-WEL-01.4",
+    "title": "Performance and critique",
+    "microtopics": [
+     "evaluation of schemes",
+     "gaps"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-SOC-01",
+  "title": "Development and management of Social Sector/Services: Health, Education and Human Resources",
+  "clause": "OFF-GS2-13",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-SOC-01.1",
+    "title": "Health",
+    "microtopics": [
+     "public health structure",
+     "programmes",
+     "insurance",
+     "issues and reforms"
+    ]
+   },
+   {
+    "id": "G2-SOC-01.2",
+    "title": "Education",
+    "microtopics": [
+     "school, higher and technical education",
+     "National Education Policy",
+     "access and quality"
+    ]
+   },
+   {
+    "id": "G2-SOC-01.3",
+    "title": "Skill development and human resources",
+    "microtopics": [
+     "skilling programmes",
+     "labour codes",
+     "employment"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-HUN-01",
+  "title": "Issues relating to poverty and hunger",
+  "clause": "OFF-GS2-14",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-HUN-01.1",
+    "title": "Poverty",
+    "microtopics": [
+     "measurement",
+     "programmes",
+     "evaluation"
+    ]
+   },
+   {
+    "id": "G2-HUN-01.2",
+    "title": "Hunger and malnutrition",
+    "microtopics": [
+     "indicators",
+     "National Food Security Act",
+     "nutrition programmes"
+    ]
+   },
+   {
+    "id": "G2-HUN-01.3",
+    "title": "Issues",
+    "microtopics": [
+     "leakages",
+     "targeting",
+     "nutrition-sensitive approaches"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-GOV-01",
+  "title": "Aspects of governance: transparency, accountability and e-governance",
+  "clause": "OFF-GS2-15",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-GOV-01.1",
+    "title": "Transparency and accountability tools",
+    "microtopics": [
+     "RTI",
+     "social audit",
+     "Lokpal",
+     "Citizen's Charters",
+     "vigilance"
+    ]
+   },
+   {
+    "id": "G2-GOV-01.2",
+    "title": "E-governance",
+    "microtopics": [
+     "applications and models",
+     "successes",
+     "limitations",
+     "potential"
+    ]
+   },
+   {
+    "id": "G2-GOV-01.3",
+    "title": "Administrative reforms",
+    "microtopics": [
+     "ARC recommendations",
+     "Mission Karmayogi",
+     "citizen-centric delivery"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-CIV-01",
+  "title": "Role of civil services in a democracy",
+  "clause": "OFF-GS2-16",
+  "paper": "Mains GS-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-CIV-01.1",
+    "title": "Role and evolution",
+    "microtopics": [
+     "civil services in a democracy",
+     "constitutional framework"
+    ]
+   },
+   {
+    "id": "G2-CIV-01.2",
+    "title": "Issues and reforms",
+    "microtopics": [
+     "politicisation",
+     "accountability",
+     "capacity",
+     "lateral entry",
+     "reform committees"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-NEI-01",
+  "title": "India and its neighbourhood: relations",
+  "clause": "OFF-GS2-17",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-NEI-01.1",
+    "title": "Pakistan and China",
+    "microtopics": [
+     "core issues",
+     "border and security",
+     "economic relations"
+    ]
+   },
+   {
+    "id": "G2-NEI-01.2",
+    "title": "Himalayan neighbours",
+    "microtopics": [
+     "Nepal, Bhutan",
+     "water and energy"
+    ]
+   },
+   {
+    "id": "G2-NEI-01.3",
+    "title": "Eastern and island neighbours",
+    "microtopics": [
+     "Bangladesh, Myanmar, Sri Lanka, Maldives",
+     "maritime issues"
+    ]
+   },
+   {
+    "id": "G2-NEI-01.4",
+    "title": "Afghanistan and Central/West Asia connections",
+    "microtopics": [
+     "strategic and connectivity issues"
+    ]
+   },
+   {
+    "id": "G2-NEI-01.5",
+    "title": "Regional connectivity and cooperation",
+    "microtopics": [
+     "BIMSTEC, SAARC, BBIN and others"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-GRP-01",
+  "title": "Bilateral, regional and global groupings and agreements involving or affecting India",
+  "clause": "OFF-GS2-18",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-GRP-01.1",
+    "title": "Major-power relations",
+    "microtopics": [
+     "USA, Russia, EU and key European states, Japan"
+    ]
+   },
+   {
+    "id": "G2-GRP-01.2",
+    "title": "West Asia, Africa, Central Asia and Latin America",
+    "microtopics": [
+     "energy",
+     "diaspora",
+     "connectivity"
+    ]
+   },
+   {
+    "id": "G2-GRP-01.3",
+    "title": "Regional groupings",
+    "microtopics": [
+     "ASEAN, SAARC, BIMSTEC, SCO, Quad, IORA and others"
+    ]
+   },
+   {
+    "id": "G2-GRP-01.4",
+    "title": "Global groupings and agreements",
+    "microtopics": [
+     "G20, BRICS, WTO-related agreements, climate agreements",
+     "FTAs"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-EFF-01",
+  "title": "Effect of policies and politics of developed and developing countries on India's interests",
+  "clause": "OFF-GS2-19",
+  "paper": "Mains GS-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-EFF-01.1",
+    "title": "Policies of developed countries",
+    "microtopics": [
+     "trade, immigration, technology and climate policies"
+    ]
+   },
+   {
+    "id": "G2-EFF-01.2",
+    "title": "Policies of developing countries",
+    "microtopics": [
+     "regional and economic policies affecting India"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-DIA-01",
+  "title": "Indian diaspora",
+  "clause": "OFF-GS2-19",
+  "paper": "Mains GS-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-DIA-01.1",
+    "title": "Profile and policy",
+    "microtopics": [
+     "NRIs, PIOs, OCIs",
+     "engagement policy"
+    ]
+   },
+   {
+    "id": "G2-DIA-01.2",
+    "title": "Contributions and challenges",
+    "microtopics": [
+     "remittances",
+     "labour migration",
+     "welfare issues"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G2-INS-01",
+  "title": "Important international institutions, agencies and fora: structure and mandate",
+  "clause": "OFF-GS2-20",
+  "paper": "Mains GS-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "06_Mains_GS_II.md",
+  "subtopics": [
+   {
+    "id": "G2-INS-01.1",
+    "title": "UN system",
+    "microtopics": [
+     "principal organs",
+     "specialised agencies",
+     "peacekeeping",
+     "UNSC reform"
+    ]
+   },
+   {
+    "id": "G2-INS-01.2",
+    "title": "Economic institutions",
+    "microtopics": [
+     "WTO, IMF, World Bank, AIIB, NDB"
+    ]
+   },
+   {
+    "id": "G2-INS-01.3",
+    "title": "Other fora",
+    "microtopics": [
+     "G7, G20, Commonwealth, NAM, nuclear and arms-control regimes"
+    ]
+   },
+   {
+    "id": "G2-INS-01.4",
+    "title": "India's role and reform",
+    "microtopics": [
+     "contributions",
+     "reform demands"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-OVR-01",
+  "title": "Paper overview: Technology, Economic Development, Bio-diversity, Environment, Security and Disaster Management",
+  "clause": "OFF-GS3-00",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-OVR-01.1",
+    "title": "Paper map and approach",
+    "microtopics": [
+     "block-wise previous-paper review",
+     "use of data and committees"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-ECO-01",
+  "title": "Indian economy: planning, resource mobilisation, growth, development and employment",
+  "clause": "OFF-GS3-01",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-ECO-01.1",
+    "title": "Planning and development strategy",
+    "microtopics": [
+     "Five-Year Plans",
+     "NITI Aayog",
+     "development models"
+    ]
+   },
+   {
+    "id": "G3-ECO-01.2",
+    "title": "Growth, GDP and structural change",
+    "microtopics": [
+     "measures",
+     "sectoral shifts",
+     "demographic dividend"
+    ]
+   },
+   {
+    "id": "G3-ECO-01.3",
+    "title": "Resource mobilisation",
+    "microtopics": [
+     "taxation",
+     "public borrowing",
+     "disinvestment and monetisation",
+     "savings and investment"
+    ]
+   },
+   {
+    "id": "G3-ECO-01.4",
+    "title": "Employment",
+    "microtopics": [
+     "types and measurement",
+     "schemes",
+     "labour reforms",
+     "gig and informal work"
+    ]
+   },
+   {
+    "id": "G3-ECO-01.5",
+    "title": "Money, banking and prices",
+    "microtopics": [
+     "monetary policy",
+     "banking sector issues",
+     "inflation",
+     "financial stability"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-ECO-02",
+  "title": "Inclusive growth and issues arising from it",
+  "clause": "OFF-GS3-02",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-ECO-02.1",
+    "title": "Concept and measures",
+    "microtopics": [
+     "inclusive growth",
+     "poverty",
+     "inequality indicators"
+    ]
+   },
+   {
+    "id": "G3-ECO-02.2",
+    "title": "Financial inclusion",
+    "microtopics": [
+     "banking access",
+     "digital payments",
+     "credit to weaker sections"
+    ]
+   },
+   {
+    "id": "G3-ECO-02.3",
+    "title": "Issues",
+    "microtopics": [
+     "jobless growth",
+     "regional and gender disparities"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-ECO-03",
+  "title": "Government budgeting",
+  "clause": "OFF-GS3-03",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-ECO-03.1",
+    "title": "Budget structure",
+    "microtopics": [
+     "documents",
+     "receipts",
+     "expenditure",
+     "deficits"
+    ]
+   },
+   {
+    "id": "G3-ECO-03.2",
+    "title": "Taxation",
+    "microtopics": [
+     "direct and indirect",
+     "GST",
+     "reforms"
+    ]
+   },
+   {
+    "id": "G3-ECO-03.3",
+    "title": "Fiscal policy and responsibility",
+    "microtopics": [
+     "FRBM",
+     "debt sustainability",
+     "expenditure quality",
+     "subsidies"
+    ]
+   },
+   {
+    "id": "G3-ECO-03.4",
+    "title": "Budget innovations",
+    "microtopics": [
+     "outcome and gender budgeting",
+     "parliamentary budget scrutiny"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-AGR-01",
+  "title": "Major crops, cropping patterns and irrigation",
+  "clause": "OFF-GS3-04",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-AGR-01.1",
+    "title": "Crops and cropping patterns",
+    "microtopics": [
+     "food grains",
+     "commercial crops",
+     "regional patterns",
+     "diversification"
+    ]
+   },
+   {
+    "id": "G3-AGR-01.2",
+    "title": "Irrigation",
+    "microtopics": [
+     "major, medium and minor irrigation",
+     "micro-irrigation",
+     "water-use efficiency"
+    ]
+   },
+   {
+    "id": "G3-AGR-01.3",
+    "title": "Productivity and sustainability",
+    "microtopics": [
+     "soil health",
+     "fertilisers",
+     "organic and natural farming"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-AGR-02",
+  "title": "Storage, transport and marketing of agricultural produce; constraints; e-technology for farmers",
+  "clause": "OFF-GS3-04",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-AGR-02.1",
+    "title": "Storage and transport",
+    "microtopics": [
+     "warehousing",
+     "cold chain",
+     "logistics"
+    ]
+   },
+   {
+    "id": "G3-AGR-02.2",
+    "title": "Marketing",
+    "microtopics": [
+     "APMC",
+     "e-NAM",
+     "contract farming",
+     "FPOs"
+    ]
+   },
+   {
+    "id": "G3-AGR-02.3",
+    "title": "E-technology for farmers",
+    "microtopics": [
+     "digital platforms",
+     "remote sensing",
+     "drones",
+     "advisory services"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-SUB-01",
+  "title": "Farm subsidies, MSP, PDS, buffer stocks and food security",
+  "clause": "OFF-GS3-05",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-SUB-01.1",
+    "title": "Farm subsidies",
+    "microtopics": [
+     "input subsidies",
+     "fertiliser subsidy",
+     "reform debate"
+    ]
+   },
+   {
+    "id": "G3-SUB-01.2",
+    "title": "MSP and procurement",
+    "microtopics": [
+     "fixation",
+     "coverage",
+     "effects",
+     "legal-MSP debate"
+    ]
+   },
+   {
+    "id": "G3-SUB-01.3",
+    "title": "PDS and food security",
+    "microtopics": [
+     "PDS structure",
+     "revamping",
+     "National Food Security Act",
+     "buffer-stock issues"
+    ]
+   },
+   {
+    "id": "G3-SUB-01.4",
+    "title": "International dimension",
+    "microtopics": [
+     "WTO agriculture subsidy rules",
+     "public stockholding"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-AGR-03",
+  "title": "Technology missions and economics of animal-rearing",
+  "clause": "OFF-GS3-05",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-AGR-03.1",
+    "title": "Technology missions",
+    "microtopics": [
+     "historical and current missions for agriculture and allied sectors"
+    ]
+   },
+   {
+    "id": "G3-AGR-03.2",
+    "title": "Animal rearing economics",
+    "microtopics": [
+     "dairy, poultry, small ruminants, fisheries",
+     "cooperatives",
+     "value addition"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-FPI-01",
+  "title": "Food processing and related industries: scope, significance, location, upstream and downstream requirements, supply chain",
+  "clause": "OFF-GS3-06",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-FPI-01.1",
+    "title": "Scope and significance",
+    "microtopics": [
+     "contribution to farm income, employment, exports"
+    ]
+   },
+   {
+    "id": "G3-FPI-01.2",
+    "title": "Location and linkages",
+    "microtopics": [
+     "raw-material proximity",
+     "upstream and downstream requirements"
+    ]
+   },
+   {
+    "id": "G3-FPI-01.3",
+    "title": "Supply chain and policy",
+    "microtopics": [
+     "cold chain",
+     "logistics",
+     "schemes",
+     "regulation of food safety"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-LND-01",
+  "title": "Land reforms in India",
+  "clause": "OFF-GS3-07",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-LND-01.1",
+    "title": "Post-independence land reforms",
+    "microtopics": [
+     "intermediaries abolition",
+     "tenancy",
+     "ceilings",
+     "consolidation"
+    ]
+   },
+   {
+    "id": "G3-LND-01.2",
+    "title": "Land governance",
+    "microtopics": [
+     "records",
+     "titling",
+     "acquisition and rehabilitation law"
+    ]
+   },
+   {
+    "id": "G3-LND-01.3",
+    "title": "Contemporary issues",
+    "microtopics": [
+     "fragmentation",
+     "leasing",
+     "women's land rights",
+     "tribal land"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-LIB-01",
+  "title": "Effects of liberalisation on the economy; changes in industrial policy and industrial growth",
+  "clause": "OFF-GS3-08",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-LIB-01.1",
+    "title": "1991 reforms and outcomes",
+    "microtopics": [
+     "stabilisation and structural adjustment",
+     "sectoral effects"
+    ]
+   },
+   {
+    "id": "G3-LIB-01.2",
+    "title": "Industrial policy evolution",
+    "microtopics": [
+     "resolutions",
+     "reforms",
+     "current manufacturing strategy"
+    ]
+   },
+   {
+    "id": "G3-LIB-01.3",
+    "title": "MSMEs, startups and ease of business",
+    "microtopics": [
+     "problems",
+     "support schemes"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-INF-01",
+  "title": "Infrastructure: energy, ports, roads, airports, railways, etc.",
+  "clause": "OFF-GS3-09",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-INF-01.1",
+    "title": "Energy",
+    "microtopics": [
+     "conventional and renewable",
+     "power-sector reforms",
+     "energy security"
+    ]
+   },
+   {
+    "id": "G3-INF-01.2",
+    "title": "Transport",
+    "microtopics": [
+     "roads and highways",
+     "railways",
+     "ports and shipping",
+     "airports and civil aviation",
+     "waterways"
+    ]
+   },
+   {
+    "id": "G3-INF-01.3",
+    "title": "Urban, digital and social infrastructure",
+    "microtopics": [
+     "urban utilities",
+     "telecom and broadband",
+     "health and education infrastructure"
+    ]
+   },
+   {
+    "id": "G3-INF-01.4",
+    "title": "Financing",
+    "microtopics": [
+     "budgetary, PPP, InvIT and other models"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-INV-01",
+  "title": "Investment models",
+  "clause": "OFF-GS3-10",
+  "paper": "Mains GS-III",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-INV-01.1",
+    "title": "Public and private investment",
+    "microtopics": [
+     "trends",
+     "crowding in/out"
+    ]
+   },
+   {
+    "id": "G3-INV-01.2",
+    "title": "PPP models",
+    "microtopics": [
+     "forms",
+     "risk allocation",
+     "issues"
+    ]
+   },
+   {
+    "id": "G3-INV-01.3",
+    "title": "FDI and portfolio investment",
+    "microtopics": [
+     "routes",
+     "regulation",
+     "effects"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-SNT-01",
+  "title": "Science and technology: developments, applications and effects in everyday life",
+  "clause": "OFF-GS3-11",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-SNT-01.1",
+    "title": "Applications in daily life",
+    "microtopics": [
+     "health technology",
+     "energy",
+     "agriculture",
+     "communication",
+     "materials"
+    ]
+   },
+   {
+    "id": "G3-SNT-01.2",
+    "title": "Innovation ecosystem and policy",
+    "microtopics": [
+     "S&T policy",
+     "R&D spending",
+     "start-ups"
+    ]
+   },
+   {
+    "id": "G3-SNT-01.3",
+    "title": "Societal and ethical effects",
+    "microtopics": [
+     "safety",
+     "privacy",
+     "inequality",
+     "regulation"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-SNT-02",
+  "title": "Achievements of Indians in science and technology; indigenisation and development of new technology",
+  "clause": "OFF-GS3-12",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-SNT-02.1",
+    "title": "Achievements",
+    "microtopics": [
+     "scientists and institutions",
+     "space, nuclear, defence, pharma and IT milestones"
+    ]
+   },
+   {
+    "id": "G3-SNT-02.2",
+    "title": "Indigenisation",
+    "microtopics": [
+     "policies and programmes",
+     "challenges"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-SNT-03",
+  "title": "Awareness in IT, space, computers, robotics, nano-technology, bio-technology",
+  "clause": "OFF-GS3-13",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-SNT-03.1",
+    "title": "IT, computers and AI",
+    "microtopics": [
+     "software and digital infrastructure",
+     "AI",
+     "cloud",
+     "blockchain",
+     "quantum"
+    ]
+   },
+   {
+    "id": "G3-SNT-03.2",
+    "title": "Space",
+    "microtopics": [
+     "launch and satellite systems",
+     "applications",
+     "policy and private participation"
+    ]
+   },
+   {
+    "id": "G3-SNT-03.3",
+    "title": "Robotics and nano-technology",
+    "microtopics": [
+     "applications and concerns"
+    ]
+   },
+   {
+    "id": "G3-SNT-03.4",
+    "title": "Biotechnology",
+    "microtopics": [
+     "GM organisms",
+     "gene editing",
+     "vaccines",
+     "biosafety"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-IPR-01",
+  "title": "Issues relating to intellectual property rights",
+  "clause": "OFF-GS3-13",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-IPR-01.1",
+    "title": "IPR categories and law",
+    "microtopics": [
+     "patent, copyright, trademark, design, GI"
+    ]
+   },
+   {
+    "id": "G3-IPR-01.2",
+    "title": "International regime",
+    "microtopics": [
+     "TRIPS and WIPO",
+     "flexibilities"
+    ]
+   },
+   {
+    "id": "G3-IPR-01.3",
+    "title": "Contested issues",
+    "microtopics": [
+     "pharmaceutical patents",
+     "traditional knowledge",
+     "digital IP"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-ENV-01",
+  "title": "Conservation, environmental pollution and degradation",
+  "clause": "OFF-GS3-14",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-ENV-01.1",
+    "title": "Conservation of biodiversity and forests",
+    "microtopics": [
+     "laws",
+     "protected areas",
+     "community conservation"
+    ]
+   },
+   {
+    "id": "G3-ENV-01.2",
+    "title": "Pollution and degradation",
+    "microtopics": [
+     "air, water, soil, noise, waste",
+     "institutions",
+     "remedies"
+    ]
+   },
+   {
+    "id": "G3-ENV-01.3",
+    "title": "Climate change and energy transition",
+    "microtopics": [
+     "mitigation and adaptation",
+     "international commitments"
+    ]
+   },
+   {
+    "id": "G3-ENV-01.4",
+    "title": "Environmental governance",
+    "microtopics": [
+     "principles",
+     "NGT",
+     "judicial doctrines"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-ENV-02",
+  "title": "Environmental impact assessment",
+  "clause": "OFF-GS3-14",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-ENV-02.1",
+    "title": "EIA process",
+    "microtopics": [
+     "steps",
+     "actors",
+     "documents"
+    ]
+   },
+   {
+    "id": "G3-ENV-02.2",
+    "title": "Legal framework and critique",
+    "microtopics": [
+     "notifications",
+     "effectiveness",
+     "reforms"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-DIS-01",
+  "title": "Disaster and disaster management",
+  "clause": "OFF-GS3-15",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-DIS-01.1",
+    "title": "Hazards and vulnerability",
+    "microtopics": [
+     "earthquakes, floods, cyclones, landslides, droughts, industrial and chemical hazards"
+    ]
+   },
+   {
+    "id": "G3-DIS-01.2",
+    "title": "Institutional and legal framework",
+    "microtopics": [
+     "DM Act",
+     "NDMA, SDMAs",
+     "NDRF",
+     "international frameworks"
+    ]
+   },
+   {
+    "id": "G3-DIS-01.3",
+    "title": "Management cycle",
+    "microtopics": [
+     "mitigation, preparedness, response, recovery",
+     "community role",
+     "technology"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-SEC-01",
+  "title": "Linkages between development and spread of extremism",
+  "clause": "OFF-GS3-16",
+  "paper": "Mains GS-III",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-SEC-01.1",
+    "title": "Left-wing extremism",
+    "microtopics": [
+     "areas",
+     "causes",
+     "policy response"
+    ]
+   },
+   {
+    "id": "G3-SEC-01.2",
+    "title": "Insurgency and regional unrest",
+    "microtopics": [
+     "North-East",
+     "Jammu and Kashmir",
+     "peace processes"
+    ]
+   },
+   {
+    "id": "G3-SEC-01.3",
+    "title": "Development and security",
+    "microtopics": [
+     "land, forest rights, governance deficits"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-SEC-02",
+  "title": "Role of external state and non-state actors in creating challenges to internal security",
+  "clause": "OFF-GS3-17",
+  "paper": "Mains GS-III",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-SEC-02.1",
+    "title": "State actors",
+    "microtopics": [
+     "proxy wars",
+     "sponsored terrorism",
+     "espionage"
+    ]
+   },
+   {
+    "id": "G3-SEC-02.2",
+    "title": "Non-state actors",
+    "microtopics": [
+     "terror groups",
+     "trafficking networks",
+     "radicalisation"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-SEC-03",
+  "title": "Challenges to internal security via communication networks; media and social networking; cyber security basics",
+  "clause": "OFF-GS3-18",
+  "paper": "Mains GS-III",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-SEC-03.1",
+    "title": "Cyber security fundamentals",
+    "microtopics": [
+     "threats",
+     "institutions (CERT-In and others)",
+     "legal framework"
+    ]
+   },
+   {
+    "id": "G3-SEC-03.2",
+    "title": "Media and social networking",
+    "microtopics": [
+     "misuse",
+     "regulation",
+     "free speech balance"
+    ]
+   },
+   {
+    "id": "G3-SEC-03.3",
+    "title": "Data and privacy",
+    "microtopics": [
+     "data protection",
+     "surveillance debates"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-SEC-04",
+  "title": "Money laundering and its prevention",
+  "clause": "OFF-GS3-18",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "Medium",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-SEC-04.1",
+    "title": "Concepts and stages",
+    "microtopics": [
+     "methods",
+     "sectors at risk"
+    ]
+   },
+   {
+    "id": "G3-SEC-04.2",
+    "title": "Legal and institutional framework",
+    "microtopics": [
+     "PMLA",
+     "FIU",
+     "ED",
+     "FATF standards"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-SEC-05",
+  "title": "Security challenges and management in border areas; organised crime and terrorism",
+  "clause": "OFF-GS3-19",
+  "paper": "Mains GS-III",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-SEC-05.1",
+    "title": "Land borders",
+    "microtopics": [
+     "each neighbour",
+     "issues",
+     "management"
+    ]
+   },
+   {
+    "id": "G3-SEC-05.2",
+    "title": "Maritime and coastal security",
+    "microtopics": [
+     "structure",
+     "threats",
+     "agencies"
+    ]
+   },
+   {
+    "id": "G3-SEC-05.3",
+    "title": "Organised crime and terror linkages",
+    "microtopics": [
+     "trafficking, narcotics, arms, fake currency"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G3-SEC-06",
+  "title": "Various security forces and agencies and their mandate",
+  "clause": "OFF-GS3-20",
+  "paper": "Mains GS-III",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "07_Mains_GS_III.md",
+  "subtopics": [
+   {
+    "id": "G3-SEC-06.1",
+    "title": "Armed forces and defence structure",
+    "microtopics": [
+     "services",
+     "command structure",
+     "reforms"
+    ]
+   },
+   {
+    "id": "G3-SEC-06.2",
+    "title": "CAPFs and police",
+    "microtopics": [
+     "roles",
+     "reforms"
+    ]
+   },
+   {
+    "id": "G3-SEC-06.3",
+    "title": "Intelligence and investigation agencies",
+    "microtopics": [
+     "mandate",
+     "oversight",
+     "coordination"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G4-OVR-01",
+  "title": "Paper overview: Ethics, Integrity and Aptitude",
+  "clause": "OFF-GS4-00",
+  "paper": "Mains GS-IV",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "08_Mains_GS_IV.md",
+  "subtopics": [
+   {
+    "id": "G4-OVR-01.1",
+    "title": "Paper map and approach",
+    "microtopics": [
+     "split between Section A (theory) and Section B (cases) to be confirmed from recent papers",
+     "time per case study"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G4-PRE-01",
+  "title": "Paper's purpose: attitude and approach to integrity, probity and problem solving; case-study approach",
+  "clause": "OFF-GS4-01",
+  "paper": "Mains GS-IV",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "08_Mains_GS_IV.md",
+  "subtopics": [
+   {
+    "id": "G4-PRE-01.1",
+    "title": "Reading what the paper tests",
+    "microtopics": [
+     "attitude vs knowledge",
+     "consistency across answers",
+     "the person behind the answer"
+    ]
+   },
+   {
+    "id": "G4-PRE-01.2",
+    "title": "Case-study method",
+    "microtopics": [
+     "stakeholders",
+     "options",
+     "ethical principles",
+     "legal limits",
+     "decision with justification"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G4-ETH-01",
+  "title": "Ethics: essence, determinants, consequences, dimensions",
+  "clause": "OFF-GS4-02",
+  "paper": "Mains GS-IV",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "08_Mains_GS_IV.md",
+  "subtopics": [
+   {
+    "id": "G4-ETH-01.1",
+    "title": "Essence and determinants",
+    "microtopics": [
+     "definitions",
+     "determinants (family, society, religion, law, conscience)"
+    ]
+   },
+   {
+    "id": "G4-ETH-01.2",
+    "title": "Dimensions of ethics",
+    "microtopics": [
+     "meta, normative, applied",
+     "descriptive ethics"
+    ]
+   },
+   {
+    "id": "G4-ETH-01.3",
+    "title": "Ethics in private and public relationships",
+    "microtopics": [
+     "personal ethics",
+     "professional ethics",
+     "public ethics",
+     "conflicts between them"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G4-HVA-01",
+  "title": "Human values: lessons from great leaders, reformers, administrators; role of family, society, educational institutions",
+  "clause": "OFF-GS4-02",
+  "paper": "Mains GS-IV",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "08_Mains_GS_IV.md",
+  "subtopics": [
+   {
+    "id": "G4-HVA-01.1",
+    "title": "Values",
+    "microtopics": [
+     "meaning",
+     "types",
+     "hierarchy",
+     "conflict of values"
+    ]
+   },
+   {
+    "id": "G4-HVA-01.2",
+    "title": "Lessons from leaders",
+    "microtopics": [
+     "freedom fighters",
+     "reformers",
+     "administrators",
+     "world leaders"
+    ]
+   },
+   {
+    "id": "G4-HVA-01.3",
+    "title": "Inculcation of values",
+    "microtopics": [
+     "family",
+     "society",
+     "schools and colleges",
+     "media"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G4-ATT-01",
+  "title": "Attitude: content, structure, function; influence on thought and behaviour",
+  "clause": "OFF-GS4-03",
+  "paper": "Mains GS-IV",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "08_Mains_GS_IV.md",
+  "subtopics": [
+   {
+    "id": "G4-ATT-01.1",
+    "title": "Content, structure and function",
+    "microtopics": [
+     "components",
+     "functional theories"
+    ]
+   },
+   {
+    "id": "G4-ATT-01.2",
+    "title": "Attitude and behaviour",
+    "microtopics": [
+     "relationship",
+     "consistency",
+     "dissonance"
+    ]
+   },
+   {
+    "id": "G4-ATT-01.3",
+    "title": "Moral and political attitudes",
+    "microtopics": [
+     "formation",
+     "examples"
+    ]
+   },
+   {
+    "id": "G4-ATT-01.4",
+    "title": "Social influence and persuasion",
+    "microtopics": [
+     "conformity",
+     "compliance",
+     "obedience",
+     "persuasion techniques",
+     "barriers"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G4-APT-01",
+  "title": "Aptitude and foundational values for civil service",
+  "clause": "OFF-GS4-04",
+  "paper": "Mains GS-IV",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "08_Mains_GS_IV.md",
+  "subtopics": [
+   {
+    "id": "G4-APT-01.1",
+    "title": "Aptitude",
+    "microtopics": [
+     "meaning",
+     "civil-service aptitude",
+     "developing it"
+    ]
+   },
+   {
+    "id": "G4-APT-01.2",
+    "title": "Integrity, impartiality, non-partisanship",
+    "microtopics": [
+     "meaning",
+     "dilemmas",
+     "examples"
+    ]
+   },
+   {
+    "id": "G4-APT-01.3",
+    "title": "Objectivity and dedication to public service",
+    "microtopics": [
+     "evidence-based decisions",
+     "commitment"
+    ]
+   },
+   {
+    "id": "G4-APT-01.4",
+    "title": "Empathy, tolerance, compassion towards weaker sections",
+    "microtopics": [
+     "difference between sympathy and empathy",
+     "application in administration"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G4-EIN-01",
+  "title": "Emotional intelligence: concepts, utility and application in administration and governance",
+  "clause": "OFF-GS4-05",
+  "paper": "Mains GS-IV",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "08_Mains_GS_IV.md",
+  "subtopics": [
+   {
+    "id": "G4-EIN-01.1",
+    "title": "Concepts and models",
+    "microtopics": [
+     "components",
+     "measurement",
+     "development"
+    ]
+   },
+   {
+    "id": "G4-EIN-01.2",
+    "title": "Application",
+    "microtopics": [
+     "leadership",
+     "conflict handling",
+     "stress management",
+     "service delivery"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G4-THI-01",
+  "title": "Contributions of moral thinkers and philosophers from India and the world",
+  "clause": "OFF-GS4-06",
+  "paper": "Mains GS-IV",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "08_Mains_GS_IV.md",
+  "subtopics": [
+   {
+    "id": "G4-THI-01.1",
+    "title": "Indian moral thought",
+    "microtopics": [
+     "ancient texts and traditions",
+     "Kautilya",
+     "modern Indian thinkers"
+    ]
+   },
+   {
+    "id": "G4-THI-01.2",
+    "title": "Western moral philosophy",
+    "microtopics": [
+     "Greek thinkers",
+     "Kantian ethics",
+     "utilitarianism",
+     "contemporary justice theories"
+    ]
+   },
+   {
+    "id": "G4-THI-01.3",
+    "title": "Comparative and applied use",
+    "microtopics": [
+     "using thinkers in answers",
+     "quotations and relevance"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G4-PSV-01",
+  "title": "Public/civil service values and ethics in public administration",
+  "clause": "OFF-GS4-07",
+  "paper": "Mains GS-IV",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "08_Mains_GS_IV.md",
+  "subtopics": [
+   {
+    "id": "G4-PSV-01.1",
+    "title": "Ethical concerns and dilemmas",
+    "microtopics": [
+     "public and private institutions",
+     "conflict of interest",
+     "discretion"
+    ]
+   },
+   {
+    "id": "G4-PSV-01.2",
+    "title": "Sources of ethical guidance",
+    "microtopics": [
+     "laws, rules, regulations, conscience",
+     "codes",
+     "their limits"
+    ]
+   },
+   {
+    "id": "G4-PSV-01.3",
+    "title": "Accountability and ethical governance",
+    "microtopics": [
+     "forms of accountability",
+     "strengthening ethical values"
+    ]
+   },
+   {
+    "id": "G4-PSV-01.4",
+    "title": "Ethics in international relations and funding",
+    "microtopics": [
+     "aid conditionality",
+     "human-rights concerns",
+     "war and ethics",
+     "global justice"
+    ]
+   },
+   {
+    "id": "G4-PSV-01.5",
+    "title": "Corporate governance",
+    "microtopics": [
+     "board ethics",
+     "CSR",
+     "whistle-blowing",
+     "regulation"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G4-PRO-01",
+  "title": "Probity in governance",
+  "clause": "OFF-GS4-08",
+  "paper": "Mains GS-IV",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "08_Mains_GS_IV.md",
+  "subtopics": [
+   {
+    "id": "G4-PRO-01.1",
+    "title": "Concept of public service and philosophical basis",
+    "microtopics": [
+     "service ethos",
+     "trusteeship"
+    ]
+   },
+   {
+    "id": "G4-PRO-01.2",
+    "title": "Transparency and information",
+    "microtopics": [
+     "RTI",
+     "proactive disclosure",
+     "official secrecy balance"
+    ]
+   },
+   {
+    "id": "G4-PRO-01.3",
+    "title": "Codes and charters",
+    "microtopics": [
+     "codes of ethics and conduct",
+     "citizen's charters",
+     "conduct rules"
+    ]
+   },
+   {
+    "id": "G4-PRO-01.4",
+    "title": "Work culture and service delivery",
+    "microtopics": [
+     "quality",
+     "utilisation of public funds"
+    ]
+   },
+   {
+    "id": "G4-PRO-01.5",
+    "title": "Corruption",
+    "microtopics": [
+     "types",
+     "causes and effects",
+     "remedies",
+     "institutions and laws"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "G4-CAS-01",
+  "title": "Case studies on the above issues",
+  "clause": "OFF-GS4-09",
+  "paper": "Mains GS-IV",
+  "prelims": "None",
+  "mains": "High",
+  "status": "Not started",
+  "file": "08_Mains_GS_IV.md",
+  "subtopics": [
+   {
+    "id": "G4-CAS-01.1",
+    "title": "Case frameworks",
+    "microtopics": [
+     "structured steps",
+     "stakeholder, options and criteria tables"
+    ]
+   },
+   {
+    "id": "G4-CAS-01.2",
+    "title": "Case themes",
+    "microtopics": [
+     "corruption",
+     "conflict of interest",
+     "gender",
+     "environment",
+     "disaster response",
+     "whistle-blowing",
+     "public order and rights",
+     "misuse of technology"
+    ]
+   },
+   {
+    "id": "G4-CAS-01.3",
+    "title": "Writing practice",
+    "microtopics": [
+     "time limits",
+     "clarity",
+     "pitfalls such as ignoring legality or the weaker party"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C1.1",
+  "title": "Meaning, scope and development of Anthropology",
+  "clause": "OFF-AN1-1.1",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C1.1.1",
+    "title": "Meaning and scope",
+    "microtopics": [
+     "definitions",
+     "objectives",
+     "subject matter"
+    ]
+   },
+   {
+    "id": "AN1-C1.1.2",
+    "title": "Development of the discipline",
+    "microtopics": [
+     "early phases",
+     "major schools",
+     "Indian anthropology links"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C1.2",
+  "title": "Relationships with other disciplines",
+  "clause": "OFF-AN1-1.2",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C1.2.1",
+    "title": "Social and behavioural sciences",
+    "microtopics": [
+     "sociology, psychology, economics, political science, history"
+    ]
+   },
+   {
+    "id": "AN1-C1.2.2",
+    "title": "Life, medical and earth sciences",
+    "microtopics": [
+     "biology, genetics, medicine, geology"
+    ]
+   },
+   {
+    "id": "AN1-C1.2.3",
+    "title": "Humanities",
+    "microtopics": [
+     "linguistics, philosophy, literature, art"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C1.3",
+  "title": "Main branches of Anthropology: scope and relevance",
+  "clause": "OFF-AN1-1.3",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C1.3.1",
+    "title": "Social-cultural anthropology",
+    "microtopics": [
+     "scope",
+     "relevance"
+    ]
+   },
+   {
+    "id": "AN1-C1.3.2",
+    "title": "Biological anthropology",
+    "microtopics": [
+     "scope",
+     "relevance"
+    ]
+   },
+   {
+    "id": "AN1-C1.3.3",
+    "title": "Archaeological anthropology",
+    "microtopics": [
+     "scope",
+     "relevance"
+    ]
+   },
+   {
+    "id": "AN1-C1.3.4",
+    "title": "Linguistic anthropology",
+    "microtopics": [
+     "scope",
+     "relevance"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C1.4",
+  "title": "Human evolution and emergence of Man",
+  "clause": "OFF-AN1-1.4",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C1.4.1",
+    "title": "Biological and cultural factors in human evolution",
+    "microtopics": [
+     "bipedalism",
+     "brain growth",
+     "tool use",
+     "language"
+    ]
+   },
+   {
+    "id": "AN1-C1.4.2",
+    "title": "Theories of organic evolution",
+    "microtopics": [
+     "pre-Darwinian",
+     "Darwinian",
+     "post-Darwinian"
+    ]
+   },
+   {
+    "id": "AN1-C1.4.3",
+    "title": "Synthetic theory and evolutionary concepts",
+    "microtopics": [
+     "Doll's rule",
+     "Cope's rule",
+     "Gause's rule",
+     "parallelism",
+     "convergence",
+     "adaptive radiation",
+     "mosaic evolution"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C1.5",
+  "title": "Characteristics of primates: trends, taxonomy, adaptations, behaviour, fossil primates, comparative anatomy, erect posture",
+  "clause": "OFF-AN1-1.5",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C1.5.1",
+    "title": "Primate characteristics and trends",
+    "microtopics": [
+     "morphological and behavioural features"
+    ]
+   },
+   {
+    "id": "AN1-C1.5.2",
+    "title": "Primate taxonomy and adaptations",
+    "microtopics": [
+     "classification",
+     "arboreal and terrestrial adaptations"
+    ]
+   },
+   {
+    "id": "AN1-C1.5.3",
+    "title": "Primate behaviour",
+    "microtopics": [
+     "social organisation",
+     "communication"
+    ]
+   },
+   {
+    "id": "AN1-C1.5.4",
+    "title": "Fossil primates",
+    "microtopics": [
+     "Tertiary and Quaternary forms"
+    ]
+   },
+   {
+    "id": "AN1-C1.5.5",
+    "title": "Living major primates and comparative anatomy",
+    "microtopics": [
+     "monkeys, apes and man"
+    ]
+   },
+   {
+    "id": "AN1-C1.5.6",
+    "title": "Erect posture",
+    "microtopics": [
+     "skeletal changes",
+     "implications"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C1.6",
+  "title": "Phylogenetic status, characteristics and distribution of fossil hominids",
+  "clause": "OFF-AN1-1.6",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C1.6.1",
+    "title": "Australopithecines",
+    "microtopics": [
+     "features",
+     "sites"
+    ]
+   },
+   {
+    "id": "AN1-C1.6.2",
+    "title": "Homo erectus",
+    "microtopics": [
+     "Africa (Paranthropus), Europe (heidelbergensis), Asia (javanicus, pekinensis)"
+    ]
+   },
+   {
+    "id": "AN1-C1.6.3",
+    "title": "Neanderthal man",
+    "microtopics": [
+     "classical type (La-Chapelle-aux-Saints)",
+     "progressive type (Mt. Carmel)"
+    ]
+   },
+   {
+    "id": "AN1-C1.6.4",
+    "title": "Rhodesian man",
+    "microtopics": [
+     "features",
+     "status"
+    ]
+   },
+   {
+    "id": "AN1-C1.6.5",
+    "title": "Homo sapiens",
+    "microtopics": [
+     "Cro-Magnon",
+     "Grimaldi",
+     "Chancelade"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C1.7",
+  "title": "The biological basis of life",
+  "clause": "OFF-AN1-1.7",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C1.7.1",
+    "title": "Cell and cell division",
+    "microtopics": [
+     "structure",
+     "mitosis",
+     "meiosis"
+    ]
+   },
+   {
+    "id": "AN1-C1.7.2",
+    "title": "DNA and protein synthesis",
+    "microtopics": [
+     "structure",
+     "replication",
+     "transcription and translation"
+    ]
+   },
+   {
+    "id": "AN1-C1.7.3",
+    "title": "Gene, mutation and chromosomes",
+    "microtopics": [
+     "gene concept",
+     "mutation types",
+     "chromosome structure"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C1.8",
+  "title": "Prehistoric archaeology: principles, dating and cultural evolution",
+  "clause": "OFF-AN1-1.8",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C1.8.1",
+    "title": "Principles of prehistoric archaeology",
+    "microtopics": [
+     "methods",
+     "terminology"
+    ]
+   },
+   {
+    "id": "AN1-C1.8.2",
+    "title": "Chronology",
+    "microtopics": [
+     "relative dating methods",
+     "absolute dating methods"
+    ]
+   },
+   {
+    "id": "AN1-C1.8.3",
+    "title": "Palaeolithic and Mesolithic cultures",
+    "microtopics": [
+     "tool traditions",
+     "subsistence",
+     "art"
+    ]
+   },
+   {
+    "id": "AN1-C1.8.4",
+    "title": "Neolithic and Chalcolithic cultures",
+    "microtopics": [
+     "food production",
+     "settlement"
+    ]
+   },
+   {
+    "id": "AN1-C1.8.5",
+    "title": "Copper-Bronze and Iron Age",
+    "microtopics": [
+     "metallurgy",
+     "social change"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C2.1",
+  "title": "The nature of culture",
+  "clause": "OFF-AN1-2.1",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C2.1.1",
+    "title": "Concept and characteristics of culture",
+    "microtopics": [
+     "definitions",
+     "features",
+     "culture vs civilisation"
+    ]
+   },
+   {
+    "id": "AN1-C2.1.2",
+    "title": "Ethnocentrism and cultural relativism",
+    "microtopics": [
+     "meaning",
+     "critique",
+     "relevance"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C2.2",
+  "title": "The nature of society",
+  "clause": "OFF-AN1-2.2",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C2.2.1",
+    "title": "Society, culture and institutions",
+    "microtopics": [
+     "relationships"
+    ]
+   },
+   {
+    "id": "AN1-C2.2.2",
+    "title": "Social groups",
+    "microtopics": [
+     "primary and secondary",
+     "reference groups"
+    ]
+   },
+   {
+    "id": "AN1-C2.2.3",
+    "title": "Social stratification",
+    "microtopics": [
+     "forms",
+     "bases",
+     "theories"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C2.3",
+  "title": "Marriage",
+  "clause": "OFF-AN1-2.3",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C2.3.1",
+    "title": "Definition, universality and rules",
+    "microtopics": [
+     "endogamy",
+     "exogamy",
+     "hypergamy",
+     "hypogamy",
+     "incest taboo"
+    ]
+   },
+   {
+    "id": "AN1-C2.3.2",
+    "title": "Types of marriage",
+    "microtopics": [
+     "monogamy",
+     "polygamy",
+     "polyandry",
+     "group marriage"
+    ]
+   },
+   {
+    "id": "AN1-C2.3.3",
+    "title": "Functions and regulations",
+    "microtopics": [
+     "functions",
+     "preferential",
+     "prescriptive",
+     "proscriptive"
+    ]
+   },
+   {
+    "id": "AN1-C2.3.4",
+    "title": "Marriage payments",
+    "microtopics": [
+     "bride wealth",
+     "dowry"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C2.4",
+  "title": "Family",
+  "clause": "OFF-AN1-2.4",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C2.4.1",
+    "title": "Definition, universality and functions",
+    "microtopics": [
+     "family vs household vs domestic group"
+    ]
+   },
+   {
+    "id": "AN1-C2.4.2",
+    "title": "Types of family",
+    "microtopics": [
+     "structure",
+     "blood relation",
+     "marriage",
+     "residence",
+     "succession"
+    ]
+   },
+   {
+    "id": "AN1-C2.4.3",
+    "title": "Change in family",
+    "microtopics": [
+     "urbanisation",
+     "industrialisation",
+     "feminist movements"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C2.5",
+  "title": "Kinship",
+  "clause": "OFF-AN1-2.5",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C2.5.1",
+    "title": "Consanguinity and affinity",
+    "microtopics": [
+     "meaning",
+     "kin categories"
+    ]
+   },
+   {
+    "id": "AN1-C2.5.2",
+    "title": "Descent principles and groups",
+    "microtopics": [
+     "unilineal",
+     "double",
+     "bilateral",
+     "ambilineal",
+     "lineage",
+     "clan",
+     "phratry",
+     "moiety",
+     "kindred"
+    ]
+   },
+   {
+    "id": "AN1-C2.5.3",
+    "title": "Kinship terminology",
+    "microtopics": [
+     "descriptive",
+     "classificatory"
+    ]
+   },
+   {
+    "id": "AN1-C2.5.4",
+    "title": "Descent, filiation and alliance",
+    "microtopics": [
+     "complementary filiation",
+     "descent vs alliance theory"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C3",
+  "title": "Economic organisation",
+  "clause": "OFF-AN1-3",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C3.1",
+    "title": "Economic anthropology",
+    "microtopics": [
+     "meaning",
+     "scope",
+     "relevance"
+    ]
+   },
+   {
+    "id": "AN1-C3.2",
+    "title": "Formalist and substantivist debate",
+    "microtopics": [
+     "positions",
+     "critique"
+    ]
+   },
+   {
+    "id": "AN1-C3.3",
+    "title": "Production, distribution and exchange",
+    "microtopics": [
+     "reciprocity",
+     "redistribution",
+     "market"
+    ]
+   },
+   {
+    "id": "AN1-C3.4",
+    "title": "Subsistence systems",
+    "microtopics": [
+     "hunting-gathering",
+     "fishing",
+     "swiddening",
+     "pastoralism",
+     "horticulture",
+     "agriculture"
+    ]
+   },
+   {
+    "id": "AN1-C3.5",
+    "title": "Globalisation and indigenous economic systems",
+    "microtopics": [
+     "effects",
+     "adaptation"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C4",
+  "title": "Political organisation and social control",
+  "clause": "OFF-AN1-4",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C4.1",
+    "title": "Types of political organisation",
+    "microtopics": [
+     "band",
+     "tribe",
+     "chiefdom",
+     "kingdom",
+     "state"
+    ]
+   },
+   {
+    "id": "AN1-C4.2",
+    "title": "Power, authority, legitimacy",
+    "microtopics": [
+     "meanings",
+     "types"
+    ]
+   },
+   {
+    "id": "AN1-C4.3",
+    "title": "Social control, law and justice in simple societies",
+    "microtopics": [
+     "sanctions",
+     "dispute settlement"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C5",
+  "title": "Religion",
+  "clause": "OFF-AN1-5",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C5.1",
+    "title": "Approaches to the study of religion",
+    "microtopics": [
+     "evolutionary",
+     "psychological",
+     "functional"
+    ]
+   },
+   {
+    "id": "AN1-C5.2",
+    "title": "Forms of belief",
+    "microtopics": [
+     "monotheism",
+     "polytheism",
+     "animism",
+     "animatism",
+     "fetishism",
+     "naturism",
+     "totemism"
+    ]
+   },
+   {
+    "id": "AN1-C5.3",
+    "title": "Sacred and profane; myth and ritual",
+    "microtopics": [
+     "meanings",
+     "functions"
+    ]
+   },
+   {
+    "id": "AN1-C5.4",
+    "title": "Religion, magic and science",
+    "microtopics": [
+     "distinctions"
+    ]
+   },
+   {
+    "id": "AN1-C5.5",
+    "title": "Magico-religious functionaries",
+    "microtopics": [
+     "priest",
+     "shaman",
+     "medicine man",
+     "sorcerer",
+     "witch"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C6",
+  "title": "Anthropological theories",
+  "clause": "OFF-AN1-6",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C6.1",
+    "title": "Classical evolutionism",
+    "microtopics": [
+     "Tylor",
+     "Morgan",
+     "Frazer"
+    ]
+   },
+   {
+    "id": "AN1-C6.2",
+    "title": "Historical particularism and diffusionism",
+    "microtopics": [
+     "Boas",
+     "British, German, American diffusionism"
+    ]
+   },
+   {
+    "id": "AN1-C6.3",
+    "title": "Functionalism and structural-functionalism",
+    "microtopics": [
+     "Malinowski",
+     "Radcliffe-Brown"
+    ]
+   },
+   {
+    "id": "AN1-C6.4",
+    "title": "Structuralism",
+    "microtopics": [
+     "Levi-Strauss",
+     "E. Leach"
+    ]
+   },
+   {
+    "id": "AN1-C6.5",
+    "title": "Culture and personality",
+    "microtopics": [
+     "Benedict",
+     "Mead",
+     "Linton",
+     "Kardiner",
+     "Cora Du Bois"
+    ]
+   },
+   {
+    "id": "AN1-C6.6",
+    "title": "Neo-evolutionism",
+    "microtopics": [
+     "Childe",
+     "White",
+     "Steward",
+     "Sahlins",
+     "Service"
+    ]
+   },
+   {
+    "id": "AN1-C6.7",
+    "title": "Cultural materialism",
+    "microtopics": [
+     "Harris"
+    ]
+   },
+   {
+    "id": "AN1-C6.8",
+    "title": "Symbolic and interpretive theories",
+    "microtopics": [
+     "Turner",
+     "Schneider",
+     "Geertz"
+    ]
+   },
+   {
+    "id": "AN1-C6.9",
+    "title": "Cognitive theories",
+    "microtopics": [
+     "Tyler",
+     "Conklin"
+    ]
+   },
+   {
+    "id": "AN1-C6.10",
+    "title": "Post-modernism in anthropology",
+    "microtopics": [
+     "reflexivity",
+     "critique of ethnographic authority"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C7",
+  "title": "Culture, language and communication",
+  "clause": "OFF-AN1-7",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C7.1",
+    "title": "Nature, origin and characteristics of language",
+    "microtopics": [
+     "features",
+     "origin theories"
+    ]
+   },
+   {
+    "id": "AN1-C7.2",
+    "title": "Verbal and non-verbal communication",
+    "microtopics": [
+     "speech",
+     "gestures",
+     "proxemics",
+     "paralanguage"
+    ]
+   },
+   {
+    "id": "AN1-C7.3",
+    "title": "Social context of language use",
+    "microtopics": [
+     "dialect",
+     "register",
+     "language and identity"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C8",
+  "title": "Research methods in Anthropology",
+  "clause": "OFF-AN1-8",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C8.1",
+    "title": "Fieldwork tradition",
+    "microtopics": [
+     "origins",
+     "stages",
+     "ethics"
+    ]
+   },
+   {
+    "id": "AN1-C8.2",
+    "title": "Technique, method and methodology",
+    "microtopics": [
+     "distinctions"
+    ]
+   },
+   {
+    "id": "AN1-C8.3",
+    "title": "Tools of data collection",
+    "microtopics": [
+     "observation",
+     "interview",
+     "schedule",
+     "questionnaire",
+     "case study",
+     "genealogy",
+     "life-history",
+     "oral history",
+     "secondary sources",
+     "participatory methods"
+    ]
+   },
+   {
+    "id": "AN1-C8.4",
+    "title": "Analysis, interpretation and presentation",
+    "microtopics": [
+     "qualitative and quantitative handling",
+     "reporting"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C9.1",
+  "title": "Human genetics: methods and application",
+  "clause": "OFF-AN1-9.1",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C9.1.1",
+    "title": "Family and twin methods",
+    "microtopics": [
+     "pedigree analysis",
+     "twin study",
+     "foster child",
+     "co-twin method"
+    ]
+   },
+   {
+    "id": "AN1-C9.1.2",
+    "title": "Cytogenetic methods",
+    "microtopics": [
+     "chromosomal and karyotype analysis"
+    ]
+   },
+   {
+    "id": "AN1-C9.1.3",
+    "title": "Biochemical and immunological methods",
+    "microtopics": [
+     "principles",
+     "uses"
+    ]
+   },
+   {
+    "id": "AN1-C9.1.4",
+    "title": "DNA and recombinant technologies",
+    "microtopics": [
+     "principles",
+     "applications"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C9.2",
+  "title": "Mendelian genetics in man",
+  "clause": "OFF-AN1-9.2",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C9.2.1",
+    "title": "Mendelian inheritance in man",
+    "microtopics": [
+     "single-factor",
+     "multifactor"
+    ]
+   },
+   {
+    "id": "AN1-C9.2.2",
+    "title": "Lethal and sub-lethal genes",
+    "microtopics": [
+     "features"
+    ]
+   },
+   {
+    "id": "AN1-C9.2.3",
+    "title": "Polygenic inheritance",
+    "microtopics": [
+     "examples",
+     "features"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C9.3",
+  "title": "Genetic polymorphism, selection and population genetics",
+  "clause": "OFF-AN1-9.3",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C9.3.1",
+    "title": "Polymorphism and selection",
+    "microtopics": [
+     "balanced and transient polymorphism"
+    ]
+   },
+   {
+    "id": "AN1-C9.3.2",
+    "title": "Hardy-Weinberg law",
+    "microtopics": [
+     "statement",
+     "assumptions",
+     "application"
+    ]
+   },
+   {
+    "id": "AN1-C9.3.3",
+    "title": "Forces changing gene frequency",
+    "microtopics": [
+     "mutation",
+     "isolation",
+     "migration",
+     "selection",
+     "inbreeding",
+     "genetic drift"
+    ]
+   },
+   {
+    "id": "AN1-C9.3.4",
+    "title": "Mating patterns and genetic load",
+    "microtopics": [
+     "consanguineous and non-consanguineous mating",
+     "cousin marriage effects"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C9.4",
+  "title": "Chromosomes and chromosomal aberrations in man",
+  "clause": "OFF-AN1-9.4",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C9.4.1",
+    "title": "Numerical and structural aberrations",
+    "microtopics": [
+     "types",
+     "causes"
+    ]
+   },
+   {
+    "id": "AN1-C9.4.2",
+    "title": "Sex-chromosomal aberrations",
+    "microtopics": [
+     "Klinefelter",
+     "Turner",
+     "super female",
+     "intersex",
+     "syndromic disorders"
+    ]
+   },
+   {
+    "id": "AN1-C9.4.3",
+    "title": "Autosomal aberrations",
+    "microtopics": [
+     "Down",
+     "Patau",
+     "Edward",
+     "Cri-du-chat"
+    ]
+   },
+   {
+    "id": "AN1-C9.4.4",
+    "title": "Genetic imprints, screening and counselling",
+    "microtopics": [
+     "imprinting",
+     "screening methods",
+     "counselling"
+    ]
+   },
+   {
+    "id": "AN1-C9.4.5",
+    "title": "DNA profiling, gene mapping and genome study",
+    "microtopics": [
+     "principles",
+     "applications"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C9.5",
+  "title": "Race and racism",
+  "clause": "OFF-AN1-9.5",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C9.5.1",
+    "title": "Race and racism",
+    "microtopics": [
+     "concept",
+     "critique",
+     "UNESCO-type statements"
+    ]
+   },
+   {
+    "id": "AN1-C9.5.2",
+    "title": "Racial criteria and traits",
+    "microtopics": [
+     "heredity and environment"
+    ]
+   },
+   {
+    "id": "AN1-C9.5.3",
+    "title": "Racial classification, differentiation and crossing",
+    "microtopics": [
+     "bases",
+     "processes"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C9.6",
+  "title": "Age, sex and population variation as genetic markers",
+  "clause": "OFF-AN1-9.6",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C9.6.1",
+    "title": "Genetic markers",
+    "microtopics": [
+     "ABO",
+     "Rh",
+     "HLA",
+     "Hp",
+     "transferrin",
+     "Gm",
+     "blood enzymes"
+    ]
+   },
+   {
+    "id": "AN1-C9.6.2",
+    "title": "Physiological characteristics",
+    "microtopics": [
+     "Hb",
+     "body fat",
+     "pulse",
+     "respiratory functions",
+     "sensory perceptions across groups"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C9.7",
+  "title": "Ecological anthropology: concepts and methods",
+  "clause": "OFF-AN1-9.7",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C9.7.1",
+    "title": "Concepts and methods",
+    "microtopics": [
+     "ecological approach",
+     "adaptation types"
+    ]
+   },
+   {
+    "id": "AN1-C9.7.2",
+    "title": "Environmental stress responses",
+    "microtopics": [
+     "hot desert",
+     "cold",
+     "high altitude"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C9.8",
+  "title": "Epidemiological anthropology",
+  "clause": "OFF-AN1-9.8",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C9.8.1",
+    "title": "Health and disease",
+    "microtopics": [
+     "concepts",
+     "cultural dimensions"
+    ]
+   },
+   {
+    "id": "AN1-C9.8.2",
+    "title": "Infectious and non-infectious diseases",
+    "microtopics": [
+     "patterns",
+     "determinants"
+    ]
+   },
+   {
+    "id": "AN1-C9.8.3",
+    "title": "Nutritional-deficiency diseases",
+    "microtopics": [
+     "types",
+     "causes"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C10",
+  "title": "Human growth and development",
+  "clause": "OFF-AN1-10",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C10.1",
+    "title": "Stages of growth",
+    "microtopics": [
+     "pre-natal to senescence"
+    ]
+   },
+   {
+    "id": "AN1-C10.2",
+    "title": "Factors affecting growth",
+    "microtopics": [
+     "genetic",
+     "environmental",
+     "biochemical",
+     "nutritional",
+     "cultural",
+     "socio-economic"
+    ]
+   },
+   {
+    "id": "AN1-C10.3",
+    "title": "Ageing and senescence",
+    "microtopics": [
+     "theories and observations",
+     "biological and chronological longevity"
+    ]
+   },
+   {
+    "id": "AN1-C10.4",
+    "title": "Physique and growth-study methods",
+    "microtopics": [
+     "somatotypes",
+     "methodologies"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C11.1",
+  "title": "Bio-events and fertility",
+  "clause": "OFF-AN1-11.1",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C11.1.1",
+    "title": "Menarche, menopause and other bio-events",
+    "microtopics": [
+     "relevance to fertility"
+    ]
+   },
+   {
+    "id": "AN1-C11.1.2",
+    "title": "Fertility patterns and differentials",
+    "microtopics": [
+     "causes"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C11.2",
+  "title": "Demographic theories",
+  "clause": "OFF-AN1-11.2",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C11.2.1",
+    "title": "Biological theories",
+    "microtopics": [
+     "scope",
+     "critique"
+    ]
+   },
+   {
+    "id": "AN1-C11.2.2",
+    "title": "Social and cultural theories",
+    "microtopics": [
+     "scope",
+     "critique"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C11.3",
+  "title": "Biological and socio-ecological factors influencing fecundity, fertility, natality and mortality",
+  "clause": "OFF-AN1-11.3",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C11.3.1",
+    "title": "Biological factors",
+    "microtopics": [
+     "physiology",
+     "health",
+     "nutrition"
+    ]
+   },
+   {
+    "id": "AN1-C11.3.2",
+    "title": "Socio-ecological factors",
+    "microtopics": [
+     "culture",
+     "economy",
+     "environment"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN1-C12",
+  "title": "Applications of Anthropology",
+  "clause": "OFF-AN1-12",
+  "paper": "Anthropology Paper-I",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "09_Optional_Anthropology_Paper_I.md",
+  "subtopics": [
+   {
+    "id": "AN1-C12.1",
+    "title": "Sports and nutritional anthropology",
+    "microtopics": [
+     "scope",
+     "examples"
+    ]
+   },
+   {
+    "id": "AN1-C12.2",
+    "title": "Anthropology in equipment design",
+    "microtopics": [
+     "ergonomics",
+     "anthropometry"
+    ]
+   },
+   {
+    "id": "AN1-C12.3",
+    "title": "Forensic anthropology",
+    "microtopics": [
+     "personal identification",
+     "reconstruction"
+    ]
+   },
+   {
+    "id": "AN1-C12.4",
+    "title": "Applied human genetics",
+    "microtopics": [
+     "paternity diagnosis",
+     "counselling",
+     "eugenics"
+    ]
+   },
+   {
+    "id": "AN1-C12.5",
+    "title": "DNA technology and reproductive biology",
+    "microtopics": [
+     "disease and medicine",
+     "serogenetics",
+     "cytogenetics"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C1.1",
+  "title": "Evolution of Indian culture and civilisation; contribution of tribal cultures",
+  "clause": "OFF-AN2-1.1",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C1.1.1",
+    "title": "Prehistoric cultures of India",
+    "microtopics": [
+     "Palaeolithic",
+     "Mesolithic",
+     "Neolithic",
+     "Neolithic-Chalcolithic"
+    ]
+   },
+   {
+    "id": "AN2-C1.1.2",
+    "title": "Protohistoric cultures",
+    "microtopics": [
+     "Pre-Harappan",
+     "Harappan",
+     "post-Harappan"
+    ]
+   },
+   {
+    "id": "AN2-C1.1.3",
+    "title": "Tribal contributions to Indian civilisation",
+    "microtopics": [
+     "material and non-material contributions"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C1.2",
+  "title": "Palaeo-anthropological evidence from India",
+  "clause": "OFF-AN2-1.2",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C1.2.1",
+    "title": "Siwalik fossil evidence",
+    "microtopics": [
+     "Ramapithecus",
+     "Sivapithecus"
+    ]
+   },
+   {
+    "id": "AN2-C1.2.2",
+    "title": "Narmada basin evidence",
+    "microtopics": [
+     "Narmada Man"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C1.3",
+  "title": "Ethno-archaeology in India",
+  "clause": "OFF-AN2-1.3",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C1.3.1",
+    "title": "Concept",
+    "microtopics": [
+     "meaning",
+     "uses"
+    ]
+   },
+   {
+    "id": "AN2-C1.3.2",
+    "title": "Survivals and parallels",
+    "microtopics": [
+     "hunting",
+     "foraging",
+     "fishing",
+     "pastoral",
+     "peasant",
+     "arts and crafts communities"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C2",
+  "title": "Demographic profile of India",
+  "clause": "OFF-AN2-2",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C2.1",
+    "title": "Ethnic elements",
+    "microtopics": [
+     "racial and ethnic composition",
+     "distribution"
+    ]
+   },
+   {
+    "id": "AN2-C2.2",
+    "title": "Linguistic elements",
+    "microtopics": [
+     "language families",
+     "distribution"
+    ]
+   },
+   {
+    "id": "AN2-C2.3",
+    "title": "Population structure and growth",
+    "microtopics": [
+     "influencing factors"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C3.1",
+  "title": "Structure and nature of the traditional Indian social system",
+  "clause": "OFF-AN2-3.1",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C3.1.1",
+    "title": "Varnashram and Purushartha",
+    "microtopics": [
+     "meaning",
+     "functions"
+    ]
+   },
+   {
+    "id": "AN2-C3.1.2",
+    "title": "Karma, Rina and rebirth",
+    "microtopics": [
+     "meaning",
+     "social implications"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C3.2",
+  "title": "Caste system in India",
+  "clause": "OFF-AN2-3.2",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C3.2.1",
+    "title": "Structure, characteristics, varna and caste",
+    "microtopics": [
+     "features"
+    ]
+   },
+   {
+    "id": "AN2-C3.2.2",
+    "title": "Theories of origin",
+    "microtopics": [
+     "racial",
+     "occupational",
+     "religious",
+     "other views"
+    ]
+   },
+   {
+    "id": "AN2-C3.2.3",
+    "title": "Dominant caste and caste mobility",
+    "microtopics": [
+     "concept",
+     "processes"
+    ]
+   },
+   {
+    "id": "AN2-C3.2.4",
+    "title": "Jajmani system and future of caste",
+    "microtopics": [
+     "workings",
+     "change"
+    ]
+   },
+   {
+    "id": "AN2-C3.2.5",
+    "title": "Tribe-caste continuum",
+    "microtopics": [
+     "concept",
+     "examples"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C3.3",
+  "title": "Sacred complex and Nature-Man-Spirit complex",
+  "clause": "OFF-AN2-3.3",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C3.3.1",
+    "title": "Sacred complex",
+    "microtopics": [
+     "concept",
+     "features"
+    ]
+   },
+   {
+    "id": "AN2-C3.3.2",
+    "title": "Nature-Man-Spirit complex",
+    "microtopics": [
+     "concept",
+     "tribal and peasant examples"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C3.4",
+  "title": "Impact of Buddhism, Jainism, Islam and Christianity on Indian society",
+  "clause": "OFF-AN2-3.4",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C3.4.1",
+    "title": "Buddhism and Jainism",
+    "microtopics": [
+     "social impact"
+    ]
+   },
+   {
+    "id": "AN2-C3.4.2",
+    "title": "Islam and Christianity",
+    "microtopics": [
+     "social impact"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C4",
+  "title": "Emergence, growth and development of anthropology in India",
+  "clause": "OFF-AN2-4",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C4.1",
+    "title": "Scholar-administrators",
+    "microtopics": [
+     "their ethnographic works",
+     "critique"
+    ]
+   },
+   {
+    "id": "AN2-C4.2",
+    "title": "Indian anthropologists",
+    "microtopics": [
+     "contributions to tribal and caste studies"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C5.1",
+  "title": "The Indian village",
+  "clause": "OFF-AN2-5.1",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C5.1.1",
+    "title": "Village studies",
+    "microtopics": [
+     "significance",
+     "major approaches"
+    ]
+   },
+   {
+    "id": "AN2-C5.1.2",
+    "title": "Village as a social system",
+    "microtopics": [
+     "settlement",
+     "inter-caste relations"
+    ]
+   },
+   {
+    "id": "AN2-C5.1.3",
+    "title": "Agrarian relations and globalisation",
+    "microtopics": [
+     "change"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C5.2",
+  "title": "Linguistic and religious minorities",
+  "clause": "OFF-AN2-5.2",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C5.2.1",
+    "title": "Linguistic minorities",
+    "microtopics": [
+     "status",
+     "safeguards"
+    ]
+   },
+   {
+    "id": "AN2-C5.2.2",
+    "title": "Religious minorities",
+    "microtopics": [
+     "status",
+     "safeguards"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C5.3",
+  "title": "Indigenous and exogenous processes of socio-cultural change",
+  "clause": "OFF-AN2-5.3",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C5.3.1",
+    "title": "Sanskritisation, Westernisation, Modernisation",
+    "microtopics": [
+     "meaning",
+     "critique"
+    ]
+   },
+   {
+    "id": "AN2-C5.3.2",
+    "title": "Little and great traditions",
+    "microtopics": [
+     "interplay"
+    ]
+   },
+   {
+    "id": "AN2-C5.3.3",
+    "title": "Panchayati Raj and media",
+    "microtopics": [
+     "role in change"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C6.1",
+  "title": "Tribal situation in India",
+  "clause": "OFF-AN2-6.1",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C6.1.1",
+    "title": "Bio-genetic variability",
+    "microtopics": [
+     "features"
+    ]
+   },
+   {
+    "id": "AN2-C6.1.2",
+    "title": "Linguistic and socio-economic characteristics",
+    "microtopics": [
+     "features"
+    ]
+   },
+   {
+    "id": "AN2-C6.1.3",
+    "title": "Distribution",
+    "microtopics": [
+     "tribal zones",
+     "major groups"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C6.2",
+  "title": "Problems of tribal communities",
+  "clause": "OFF-AN2-6.2",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C6.2.1",
+    "title": "Economic problems",
+    "microtopics": [
+     "land alienation",
+     "poverty",
+     "indebtedness",
+     "unemployment"
+    ]
+   },
+   {
+    "id": "AN2-C6.2.2",
+    "title": "Social-sector problems",
+    "microtopics": [
+     "literacy",
+     "education",
+     "health",
+     "nutrition"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C6.3",
+  "title": "Development projects, displacement, forest policy and tribals",
+  "clause": "OFF-AN2-6.3",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C6.3.1",
+    "title": "Displacement and rehabilitation",
+    "microtopics": [
+     "causes",
+     "issues",
+     "policy"
+    ]
+   },
+   {
+    "id": "AN2-C6.3.2",
+    "title": "Forest policy and tribals",
+    "microtopics": [
+     "development of policy"
+    ]
+   },
+   {
+    "id": "AN2-C6.3.3",
+    "title": "Urbanisation and industrialisation",
+    "microtopics": [
+     "effects on tribes"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C7.1",
+  "title": "Exploitation and deprivation of SC, ST and OBC; constitutional safeguards",
+  "clause": "OFF-AN2-7.1",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C7.1.1",
+    "title": "Exploitation and deprivation",
+    "microtopics": [
+     "forms"
+    ]
+   },
+   {
+    "id": "AN2-C7.1.2",
+    "title": "Constitutional safeguards",
+    "microtopics": [
+     "provisions for SC and ST"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C7.2",
+  "title": "Social change and contemporary tribal societies",
+  "clause": "OFF-AN2-7.2",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C7.2.1",
+    "title": "Democratic institutions and tribals",
+    "microtopics": [
+     "effects"
+    ]
+   },
+   {
+    "id": "AN2-C7.2.2",
+    "title": "Development and welfare programmes",
+    "microtopics": [
+     "effects"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C7.3",
+  "title": "Ethnicity, ethnic conflict, unrest, regionalism and pseudo-tribalism",
+  "clause": "OFF-AN2-7.3",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Medium",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C7.3.1",
+    "title": "Ethnicity and ethnic conflict",
+    "microtopics": [
+     "concept",
+     "political developments"
+    ]
+   },
+   {
+    "id": "AN2-C7.3.2",
+    "title": "Tribal unrest and regionalism",
+    "microtopics": [
+     "causes",
+     "autonomy demands"
+    ]
+   },
+   {
+    "id": "AN2-C7.3.3",
+    "title": "Pseudo-tribalism and change",
+    "microtopics": [
+     "colonial and post-Independence change"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C8.1",
+  "title": "Impact of Hinduism, Buddhism, Christianity, Islam and other religions on tribal societies",
+  "clause": "OFF-AN2-8.1",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C8.1.1",
+    "title": "Effects of Hinduism and Buddhism",
+    "microtopics": [
+     "change"
+    ]
+   },
+   {
+    "id": "AN2-C8.1.2",
+    "title": "Effects of Christianity, Islam and others",
+    "microtopics": [
+     "change"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C8.2",
+  "title": "Tribe and nation state: comparative study",
+  "clause": "OFF-AN2-8.2",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C8.2.1",
+    "title": "Comparative frameworks",
+    "microtopics": [
+     "India and other countries",
+     "indigenous peoples and the state"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C9.1",
+  "title": "Tribal administration, policies, PTGs and NGOs",
+  "clause": "OFF-AN2-9.1",
+  "paper": "Anthropology Paper-II",
+  "prelims": "High",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C9.1.1",
+    "title": "History of tribal administration",
+    "microtopics": [
+     "colonial and post-Independence"
+    ]
+   },
+   {
+    "id": "AN2-C9.1.2",
+    "title": "Policies, plans and programmes",
+    "microtopics": [
+     "implementation"
+    ]
+   },
+   {
+    "id": "AN2-C9.1.3",
+    "title": "PTGs",
+    "microtopics": [
+     "concept",
+     "distribution",
+     "special programmes"
+    ]
+   },
+   {
+    "id": "AN2-C9.1.4",
+    "title": "Role of NGOs",
+    "microtopics": [
+     "contributions"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C9.2",
+  "title": "Role of anthropology in tribal and rural development",
+  "clause": "OFF-AN2-9.2",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C9.2.1",
+    "title": "Applied role",
+    "microtopics": [
+     "planning",
+     "evaluation",
+     "advocacy"
+    ]
+   }
+  ]
+ },
+ {
+  "topic_id": "AN2-C9.3",
+  "title": "Anthropology and regionalism, communalism, ethnic and political movements",
+  "clause": "OFF-AN2-9.3",
+  "paper": "Anthropology Paper-II",
+  "prelims": "Low",
+  "mains": "High",
+  "status": "Not started",
+  "file": "10_Optional_Anthropology_Paper_II.md",
+  "subtopics": [
+   {
+    "id": "AN2-C9.3.1",
+    "title": "Understanding regionalism and communalism",
+    "microtopics": [
+     "anthropological perspective"
+    ]
+   },
+   {
+    "id": "AN2-C9.3.2",
+    "title": "Ethnic and political movements",
+    "microtopics": [
+     "analysis"
+    ]
+   }
+  ]
+ }
+]
