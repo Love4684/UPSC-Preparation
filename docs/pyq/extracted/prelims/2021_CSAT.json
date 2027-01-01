@@ -1,0 +1,2145 @@
+{
+ "expected": 80,
+ "found": 62,
+ "missing": [
+  8,
+  9,
+  18,
+  19,
+  22,
+  29,
+  34,
+  36,
+  38,
+  39,
+  40,
+  57,
+  62,
+  68,
+  73,
+  77,
+  78,
+  80
+ ],
+ "validator_passed": false,
+ "questions": [
+  {
+   "qid": "2021-P-CSAT-Q001",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 1,
+   "text_ocr": "Which one of the following statements be: reflects the most critical inference that ce be made from the passage given above ?",
+   "text_normalized": "Which one of the following statements be: reflects the most critical inference that ce be made from the passage given above ?",
+   "options_ocr": {
+    "a": "Low intensity light has more advers effect on the plants as compared to hig intensity light.",
+    "b": "Light pollution can have a permaner adverse impact on an ecosystem.",
+    "c": "White light is better for the flowering plants as compared to the light of othe colours.",
+    "d": "Proper intensity of light in an ecosysten is important not only for plants but fo animals too. BXC-B-GYLI (3 Passage - 2 Approximately 80 percent of all flowering ie plant species are pollinated by animals, including. birds and mammals, but the main pollinators are insects. Pollination is responsible for providing us with a wide variety of food, as well as many L plant-derived medicines. At least one-third of the , world’s agricultural crops depend upon pollination. Bees are the most dominant taxa when it comes to pollination and they are crucial to more than four hundred crops. Pollination is , an essential service that is the result of intricate . | relationships between plants and animals, and | the reduction or loss of either affects the survival of both. Effective pollination requires resources, such as refuges of pristine natural vegetation."
+   },
+   "options_normalized": {
+    "a": "Low intensity light has more advers effect on the plants as compared to hig intensity light.",
+    "b": "Light pollution can have a permaner adverse impact on an ecosystem.",
+    "c": "White light is better for the flowering plants as compared to the light of othe colours.",
+    "d": "Proper intensity of light in an ecosysten is important not only for plants but fo animals too. BXC-B-GYLI (3 Passage - 2 Approximately 80 percent of all flowering ie plant species are pollinated by animals, including. birds and mammals, but the main pollinators are insects. Pollination is responsible for providing us with a wide variety of food, as well as many L plant-derived medicines. At least one-third of the , world’s agricultural crops depend upon pollination. Bees are the most dominant taxa when it comes to pollination and they are crucial to more than four hundred crops. Pollination is , an essential service that is the result of intricate . | relationships between plants and animals, and | the reduction or loss of either affects the survival of both. Effective pollination requires resources, such as refuges of pristine natural vegetation."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q002",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 2,
+   "text_ocr": "On the basis of the passage given above, the following assumptions have been made : st 1: Sustainable production of India’s cereal n food grains is impossible without the diversity of pollinating animals. e 2. Monoculture of horticultural crops h hampers the survival of insects. 3. Pollinators become scarce in cultivated ‘ areas devoid of natural vegetation. 4. Diversity in insects induces diversity of plants. ! Which of the above assumptions is/are r valid ?",
+   "text_normalized": "On the basis of the passage given above, the following assumptions have been made : st 1: Sustainable production of India’s cereal n food grains is impossible without the diversity of pollinating animals. e 2. Monoculture of horticultural crops h hampers the survival of insects. 3. Pollinators become scarce in cultivated ‘ areas devoid of natural vegetation. 4. Diversity in insects induces diversity of plants. ! Which of the above assumptions is/are r valid ?",
+   "options_ocr": {
+    "a": "lonly 4 (b) 2,3 and 4 only j (c) land 2 only",
+    "b": "3and4only }— A) Passage - 3 A study conducted on the impacts of climate change over the Cauvery basin of Tamil Nadu using regional climate models showed an increasing trend for maximum and minimum temperatures, and a decrease in the number of rainy days. These climatic shifts will have an impact on the hydrological cycles in the region, lead to more run-off and less recharge, and affect the groundwater tables. Further, there has been an increase in the frequency of droughts in the State. This has driven farmers to increase dependency on groundwater resources to secure their crops."
+   },
+   "options_normalized": {
+    "a": "lonly 4 (b) 2,3 and 4 only j (c) land 2 only",
+    "b": "3and4only }— A) Passage - 3 A study conducted on the impacts of climate change over the Cauvery basin of Tamil Nadu using regional climate models showed an increasing trend for maximum and minimum temperatures, and a decrease in the number of rainy days. These climatic shifts will have an impact on the hydrological cycles in the region, lead to more run-off and less recharge, and affect the groundwater tables. Further, there has been an increase in the frequency of droughts in the State. This has driven farmers to increase dependency on groundwater resources to secure their crops."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q003",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 3,
+   "text_ocr": "| Which one of the following statements be: reflects the crux of the passage given above",
+   "text_normalized": "| Which one of the following statements be: reflects the crux of the passage given above",
+   "options_ocr": {
+    "a": "Development of regional climate model helps in choosing  climate-sman agricultural practices.",
+    "b": "Heavy dependence on _ groundwate resources can be reduced by adoptin dry-land cropping systems.",
+    "c": "Climate changes increase the criticalit; of water resources while simultaneous; threatening it.",
+    "d": "Climate changes cause the farmers t adopt unsustainable livelihoods anc risky coping strategies. : BXC-B-GYLI (5 Passage - 4 Researchers were able to use stem cells to gauge the neurotoxic effects of the environmental pollutant Bisphenol A (BPA). They used a combination of biochemical and cell-based assays to examine the gene expression profile during the differentiation of mouse embryonic stem cells upon treatment with BPA, a compound known to cause heart diseases, diabetes, and developmental abnormalities in humans. They were able to detect and measure BPA toxicity towards the proper specification of primary germ layers, such as endoderm and ectoderm, and the establishment of neural progenitor cells."
+   },
+   "options_normalized": {
+    "a": "Development of regional climate model helps in choosing  climate-sman agricultural practices.",
+    "b": "Heavy dependence on _ groundwate resources can be reduced by adoptin dry-land cropping systems.",
+    "c": "Climate changes increase the criticalit; of water resources while simultaneous; threatening it.",
+    "d": "Climate changes cause the farmers t adopt unsustainable livelihoods anc risky coping strategies. : BXC-B-GYLI (5 Passage - 4 Researchers were able to use stem cells to gauge the neurotoxic effects of the environmental pollutant Bisphenol A (BPA). They used a combination of biochemical and cell-based assays to examine the gene expression profile during the differentiation of mouse embryonic stem cells upon treatment with BPA, a compound known to cause heart diseases, diabetes, and developmental abnormalities in humans. They were able to detect and measure BPA toxicity towards the proper specification of primary germ layers, such as endoderm and ectoderm, and the establishment of neural progenitor cells."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q004",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 4,
+   "text_ocr": "On the basis of the passage given above, the 14 following assumptions have been made : ? a BPA may alter embryonic development Is in vivo. t 2 Biochemical and cell-based assays are useful in finding out treatments for pollution-induced diseases. r . 3. Embryonic stem cells could serve as a model to evaluate the physiological effects of environmental pollutants. j Which of the above assumptions are valid ? y",
+   "text_normalized": "On the basis of the passage given above, the 14 following assumptions have been made : ? a BPA may alter embryonic development Is in vivo. t 2 Biochemical and cell-based assays are useful in finding out treatments for pollution-induced diseases. r . 3. Embryonic stem cells could serve as a model to evaluate the physiological effects of environmental pollutants. j Which of the above assumptions are valid ? y",
+   "options_ocr": {
+    "a": "land 2 only",
+    "b": "2and 8 only",
+    "c": "land 83 only",
+    "d": "1,2and3 -~A)"
+   },
+   "options_normalized": {
+    "a": "land 2 only",
+    "b": "2and 8 only",
+    "c": "land 83 only",
+    "d": "1,2and3 -~A)"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q005",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 5,
+   "text_ocr": "If 32919 is divided by 10, then what is tl remainder ? a).°4",
+   "text_normalized": "If 32919 is divided by 10, then what is tl remainder ? a).°4",
+   "options_ocr": {
+    "a": "38",
+    "b": "7",
+    "c": "9"
+   },
+   "options_normalized": {
+    "a": "38",
+    "b": "7",
+    "c": "9"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q006",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 6,
+   "text_ocr": "The number 3798125P369 is divisible by What is the value of the digit P ?",
+   "text_normalized": "The number 3798125P369 is divisible by What is the value of the digit P ?",
+   "options_ocr": {
+    "a": "1",
+    "b": "6 (Oe",
+    "c": "9"
+   },
+   "options_normalized": {
+    "a": "1",
+    "b": "6 (Oe",
+    "c": "9"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_dd_read_as_c",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q007",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 7,
+   "text_ocr": "From January 1, 2021, the price of petr (in Rupees per litre) on m* day of the year» 80 + 0-1m, where m = 1, 2, 3, ..., 100 an thereafter remains constant. On the othe hand, the price of diesel (in Rupees per litre on n‘ day of 2021 is 69 + 0-15n for any n. O which date in the year 2021 are the prices « these two fuels equal ?",
+   "text_normalized": "From January 1, 2021, the price of petr (in Rupees per litre) on m* day of the year» 80 + 0-1m, where m = 1, 2, 3, ..., 100 an thereafter remains constant. On the othe hand, the price of diesel (in Rupees per litre on n‘ day of 2021 is 69 + 0-15n for any n. O which date in the year 2021 are the prices « these two fuels equal ?",
+   "options_ocr": {
+    "a": "215' May",
+    "b": "20° May",
+    "c": "19\" May (dq) P=50(2)\"12 7.|9. In a class, 60% of students are from India and 50% of the students are girls. If 30% of the Indian students are girls, then what percentage of foreign students are boys ?",
+    "d": "18\" May BXC-B-GYLI (i 1e|8. A biology class at high school predicted that a local population of animals will double in size every 12 years. The population at the beginning of the year 2021 was estimated to be 50 animals. If P represents the population after n years, then which one of the following equations represents the model of the class for the population ?"
+   },
+   "options_normalized": {
+    "a": "215' May",
+    "b": "20° May",
+    "c": "19\" May (dq) P=50(2)\"12 7.|9. In a class, 60% of students are from India and 50% of the students are girls. If 30% of the Indian students are girls, then what percentage of foreign students are boys ?",
+    "d": "18\" May BXC-B-GYLI (i 1e|8. A biology class at high school predicted that a local population of animals will double in size every 12 years. The population at the beginning of the year 2021 was estimated to be 50 animals. If P represents the population after n years, then which one of the following equations represents the model of the class for the population ?"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q010",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 10,
+   "text_ocr": "A Statement followed by Conclusion-I and Conclusion-II is given below. You have to take the Statement to be true even if it seems to be at variance from the commonly known facts. ol Read all Conclusions and then decide which of is the given Conclusion(s) logically follows/follow d| .. from the Statement, disregarding the r commonly known facts. s) Statement : Some radios are mobiles. All mobiles are computers. Some 0 computers are watches. if Conclusion-I: Certainly some radios are watches. Conclusion-II: Certainly some mobiles are watches. Which one of the following is correct ?",
+   "text_normalized": "A Statement followed by Conclusion-I and Conclusion-II is given below. You have to take the Statement to be true even if it seems to be at variance from the commonly known facts. ol Read all Conclusions and then decide which of is the given Conclusion(s) logically follows/follow d| .. from the Statement, disregarding the r commonly known facts. s) Statement : Some radios are mobiles. All mobiles are computers. Some 0 computers are watches. if Conclusion-I: Certainly some radios are watches. Conclusion-II: Certainly some mobiles are watches. Which one of the following is correct ?",
+   "options_ocr": {
+    "a": "Only Conclusion-I",
+    "b": "Only Conclusion-II",
+    "c": "Both Conclusion-I and Conclusion-II",
+    "d": "Neither Conclusion-I nor Conclusion-II pi A) Directions for the following 4 (four) items: Read the following four passages and answer th items that follow. Your answers to these items shoul: be based on the passages only. Passage - 1 Fig trees (genus Ficus) are considered sacred in India, East Asia and Africa and are common in agricultural and urban landscapes where other large trees are absent. In natural forests, fig trees provide food for wildlife when other resources are scarce and support a high density and diversity of frugivores (fruit-eating animals). If frugivorous birds and bats continue to visit fig trees located in sites with high human disturbance, sacred fig trees may promote frugivore abundance. Under _ favourable microclimate, plenty of seedlings of other tree species would grow around fig trees."
+   },
+   "options_normalized": {
+    "a": "Only Conclusion-I",
+    "b": "Only Conclusion-II",
+    "c": "Both Conclusion-I and Conclusion-II",
+    "d": "Neither Conclusion-I nor Conclusion-II pi A) Directions for the following 4 (four) items: Read the following four passages and answer th items that follow. Your answers to these items shoul: be based on the passages only. Passage - 1 Fig trees (genus Ficus) are considered sacred in India, East Asia and Africa and are common in agricultural and urban landscapes where other large trees are absent. In natural forests, fig trees provide food for wildlife when other resources are scarce and support a high density and diversity of frugivores (fruit-eating animals). If frugivorous birds and bats continue to visit fig trees located in sites with high human disturbance, sacred fig trees may promote frugivore abundance. Under _ favourable microclimate, plenty of seedlings of other tree species would grow around fig trees."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q011",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 11,
+   "text_ocr": "On the basis of the passage given above, th following assumptions have been made : i Fig trees can often be keystone specie in natural forests. 2. Fig trees can grow where other larg woody species cannot grow. 3: Sacred trees can have a role i biodiversity conservation. 4, Fig trees have a role in the see dispersal of other tree species. Which of the above assumptions is/ar valid ?",
+   "text_normalized": "On the basis of the passage given above, th following assumptions have been made : i Fig trees can often be keystone specie in natural forests. 2. Fig trees can grow where other larg woody species cannot grow. 3: Sacred trees can have a role i biodiversity conservation. 4, Fig trees have a role in the see dispersal of other tree species. Which of the above assumptions is/ar valid ?",
+   "options_ocr": {
+    "a": "land 2 only",
+    "b": "3only",
+    "c": "2and 4 only",
+    "d": "1,3 and 4 only BXC-B-GYLI (g Passage — 2 é At the heart of agroecology is the idea that : agroecosystems should mimic the biodiversity levels and functioning of natural ecosystems. Such agricultural mimics, like their natural models, can be productive, pest-resistant, nutrient conserving, and resilient to shocks and stresses. In ecosystems there is no ‘waste’, nutrients are recycled indefinitely. Agroecology aims at closing nutrient loops, i.e., returning all nutrients that come out of the soil back to the soil such as through application of farmyard manure. It also harnesses natural processes to control pests and build soil fertility i., through intercropping. Agroecological practices include integrating trees with livestock and crops."
+   },
+   "options_normalized": {
+    "a": "land 2 only",
+    "b": "3only",
+    "c": "2and 4 only",
+    "d": "1,3 and 4 only BXC-B-GYLI (g Passage — 2 é At the heart of agroecology is the idea that : agroecosystems should mimic the biodiversity levels and functioning of natural ecosystems. Such agricultural mimics, like their natural models, can be productive, pest-resistant, nutrient conserving, and resilient to shocks and stresses. In ecosystems there is no ‘waste’, nutrients are recycled indefinitely. Agroecology aims at closing nutrient loops, i.e., returning all nutrients that come out of the soil back to the soil such as through application of farmyard manure. It also harnesses natural processes to control pests and build soil fertility i., through intercropping. Agroecological practices include integrating trees with livestock and crops."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q012",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 12,
+   "text_ocr": "Consider the following : 1; Cover crops 3 2. Fertigation 3. Hydroponics 4. Mixed farming 5. Polyculture 6. Vertical farming Which of the above farming practices can be compatible with agroecology, as implied by the passage ?",
+   "text_normalized": "Consider the following : 1; Cover crops 3 2. Fertigation 3. Hydroponics 4. Mixed farming 5. Polyculture 6. Vertical farming Which of the above farming practices can be compatible with agroecology, as implied by the passage ?",
+   "options_ocr": {
+    "a": "1,4 and 5 only",
+    "b": "2,3, 4 and 5 only",
+    "c": "1,2, 3 and 6 only",
+    "d": "4and6 only a9 ld Passage - 3 Computers increasingly deal not just with abstract data like credit card details and databases, but also with the real world of physical | objects and vulnerable human bodies. A modern car is a computer on wheels; an aeroplane is a computer on wings. The arrival of the “Internet of Things” will see computers baked into everything from road signs and MRI scanners to prosthetics and insulin pumps. There is little evidence that these gadgets will be any more trustworthy than their desktop counterparts. Hackers have already proved that they can take remote control of internet connected cars and pacemakers."
+   },
+   "options_normalized": {
+    "a": "1,4 and 5 only",
+    "b": "2,3, 4 and 5 only",
+    "c": "1,2, 3 and 6 only",
+    "d": "4and6 only a9 ld Passage - 3 Computers increasingly deal not just with abstract data like credit card details and databases, but also with the real world of physical | objects and vulnerable human bodies. A modern car is a computer on wheels; an aeroplane is a computer on wings. The arrival of the “Internet of Things” will see computers baked into everything from road signs and MRI scanners to prosthetics and insulin pumps. There is little evidence that these gadgets will be any more trustworthy than their desktop counterparts. Hackers have already proved that they can take remote control of internet connected cars and pacemakers."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q013",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 13,
+   "text_ocr": "Which one of the following statements be reflects the most critical inference that c: be made from the passage given above ?",
+   "text_normalized": "Which one of the following statements be reflects the most critical inference that c: be made from the passage given above ?",
+   "options_ocr": {
+    "a": "Computers are not completely safe.",
+    "b": "Companies producing the software « not take cyber security seriously.",
+    "c": "Stringent data security laws are neede:",
+    "d": "The present trend of communicatic technologies will affect our lives future. BXC-B-GYLI (: Passage - 4 A social and physical environment riddled with poverty, inequities, unhygienic and insanitary conditions generates the risk of infectious diseases. Hygiene has different levels : personal, domestic and community hygiene. There is no doubt that personal cleanliness brings down the rate of infectious diseases. But the entry of the market into this domain has created a false sense of security that gets conditioned and reinforced by the onslaught of advertisements. Experience in Western Europe shows that along with personal hygiene, general improvements in environmental conditions and components like clean water, sanitation and food security have brought down _infant/child death/infection rates considerably. The obsession with hand hygiene also brings in the persisting influence of the market on personal health, overriding or marginalising the negative impact on ecology and the emergence of resistant germs."
+   },
+   "options_normalized": {
+    "a": "Computers are not completely safe.",
+    "b": "Companies producing the software « not take cyber security seriously.",
+    "c": "Stringent data security laws are neede:",
+    "d": "The present trend of communicatic technologies will affect our lives future. BXC-B-GYLI (: Passage - 4 A social and physical environment riddled with poverty, inequities, unhygienic and insanitary conditions generates the risk of infectious diseases. Hygiene has different levels : personal, domestic and community hygiene. There is no doubt that personal cleanliness brings down the rate of infectious diseases. But the entry of the market into this domain has created a false sense of security that gets conditioned and reinforced by the onslaught of advertisements. Experience in Western Europe shows that along with personal hygiene, general improvements in environmental conditions and components like clean water, sanitation and food security have brought down _infant/child death/infection rates considerably. The obsession with hand hygiene also brings in the persisting influence of the market on personal health, overriding or marginalising the negative impact on ecology and the emergence of resistant germs."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q014",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 14,
+   "text_ocr": "On the basis of the passage given above, the following assumptions have been made : 1. People who are obsessed with personal hygiene tend to ignore the community hygiene. et 2. Emergence of multi-drug resistant germs can be prevented by personal cleanliness. ee 3. Entry of the market in the domain of hygiene increases the risk of infectious diseases. 4. Scientific and micro-level interventions are not sufficient to bring down the burden of infectious diseases. lo 5. It is community hygiene implemented through public health measures that is really effective in the battle against infectious diseases. 1. Which of the above assumptions are valid ?",
+   "text_normalized": "On the basis of the passage given above, the following assumptions have been made : 1. People who are obsessed with personal hygiene tend to ignore the community hygiene. et 2. Emergence of multi-drug resistant germs can be prevented by personal cleanliness. ee 3. Entry of the market in the domain of hygiene increases the risk of infectious diseases. 4. Scientific and micro-level interventions are not sufficient to bring down the burden of infectious diseases. lo 5. It is community hygiene implemented through public health measures that is really effective in the battle against infectious diseases. 1. Which of the above assumptions are valid ?",
+   "options_ocr": {
+    "a": "land 2 only inn (b) 3nd 4 only vr (c) 4and 5 only",
+    "b": "1,2and4only l1-A) | |"
+   },
+   "options_normalized": {
+    "a": "land 2 only inn (b) 3nd 4 only vr (c) 4and 5 only",
+    "b": "1,2and4only l1-A) | |"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q015",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 15,
+   "text_ocr": "A Statement followed by Conclusion-I ; Conclusion-II is given below. You have to t: the Statement to be true even if it seems tc at variance from the commonly known fa Read all Conclusions and then decide whicl the given Conclusion(s) logically follows/fol from the Statement, disregarding ; commonly known facts. Statement : Some cats are almirahs. So almirahs are chairs. chairs are tables. Conclusion-I: Certainly some almirahs tables. Conclusion-II : Some cats may not be chair Which one of the following is correct ?",
+   "text_normalized": "A Statement followed by Conclusion-I ; Conclusion-II is given below. You have to t: the Statement to be true even if it seems tc at variance from the commonly known fa Read all Conclusions and then decide whicl the given Conclusion(s) logically follows/fol from the Statement, disregarding ; commonly known facts. Statement : Some cats are almirahs. So almirahs are chairs. chairs are tables. Conclusion-I: Certainly some almirahs tables. Conclusion-II : Some cats may not be chair Which one of the following is correct ?",
+   "options_ocr": {
+    "a": "Only Conclusion-I",
+    "b": "Only Conclusion-II",
+    "c": "Both Conclusion-I and Conclusion-II",
+    "d": "Neither Conclusion-I nor Conclusion-]"
+   },
+   "options_normalized": {
+    "a": "Only Conclusion-I",
+    "b": "Only Conclusion-II",
+    "c": "Both Conclusion-I and Conclusion-II",
+    "d": "Neither Conclusion-I nor Conclusion-]"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q016",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 16,
+   "text_ocr": "A boy plays with a ball and he drops it fror height of 1-5 m. Every time the ball hits » ground, it bounces back to attain a hei; 4/5‘ of the previous height. The ball does : bounce further if the previous height is 1 than 50 cm. What is the number of times + ball hits the ground before the ball st - bouncing ?",
+   "text_normalized": "A boy plays with a ball and he drops it fror height of 1-5 m. Every time the ball hits » ground, it bounces back to attain a hei; 4/5‘ of the previous height. The ball does : bounce further if the previous height is 1 than 50 cm. What is the number of times + ball hits the ground before the ball st - bouncing ?",
+   "options_ocr": {
+    "a": "4",
+    "b": "5",
+    "c": "<6",
+    "d": "7"
+   },
+   "options_normalized": {
+    "a": "4",
+    "b": "5",
+    "c": "<6",
+    "d": "7"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q017",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 17,
+   "text_ocr": "Images of consonants of the English alphal (Capitals) are observed in a mirror. What the number of images of these which do 7 look like their original shapes ?",
+   "text_normalized": "Images of consonants of the English alphal (Capitals) are observed in a mirror. What the number of images of these which do 7 look like their original shapes ?",
+   "options_ocr": {
+    "a": ". £43",
+    "b": "14",
+    "c": ", 15",
+    "d": "16 BXC-B-GYLI ( and|}18. A bank employee drives 10 km towards South ake from her house and turns to her left and - drives another 20 km. She again turns left and : a drives 40 km, then she turns to her right and low drives for another 5 km. She again turns to the her right and drives another 30 km to reach her bank where she works. What is the me shortest distance between her bank and her All house ? are (a) 20km s. (b) 25km I 1 a|19. Integers are listed from 700 to 1000. In how the many integers is the sum of the digits 10 ? sht not me a: a% (b) 7 the )ps (ess (dy = 9"
+   },
+   "options_normalized": {
+    "a": ". £43",
+    "b": "14",
+    "c": ", 15",
+    "d": "16 BXC-B-GYLI ( and|}18. A bank employee drives 10 km towards South ake from her house and turns to her left and - drives another 20 km. She again turns left and : a drives 40 km, then she turns to her right and low drives for another 5 km. She again turns to the her right and drives another 30 km to reach her bank where she works. What is the me shortest distance between her bank and her All house ? are (a) 20km s. (b) 25km I 1 a|19. Integers are listed from 700 to 1000. In how the many integers is the sum of the digits 10 ? sht not me a: a% (b) 7 the )ps (ess (dy = 9"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q020",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 20,
+   "text_ocr": "A woman runs 12 km towards her North, then 6 km towards her South and then 8 km eit towards her East. In which direction is she is from her starting point ? t 2 (a) An angle less than 45° South of East",
+   "text_normalized": "A woman runs 12 km towards her North, then 6 km towards her South and then 8 km eit towards her East. In which direction is she is from her starting point ? t 2 (a) An angle less than 45° South of East",
+   "options_ocr": {
+    "a": "An angle less than 45° North of East",
+    "b": "An angle more than 45° South of East",
+    "c": "An angle more than 45° North of East 13-A) Directions for the following 4 (four) items: Read the following four passages and answer items that follow. Your answers to these items sho be based on the passages only. Passage - 1 India faces a challenging immediate futur | ‘in energy and climate policy-making. Th | problems are multiple : sputtering fossil fue production capabilities; limited access t electricity and modern cooking fuel for th | poorest; rising fuel imports in an unstable glob energy context; continued electricity pricing an | governance challenges leading to its costl deficits or surplus supply; and not least, growin environmental contestation around land, wate and air. But all is not bleak: growing energ efficiency programmes; integrated urbanisatio: and transport policy discussions; inroads t enhancing energy access and security; and bol renewable energy initiatives, even if not full conceptualised, suggest the promise c transformation."
+   },
+   "options_normalized": {
+    "a": "An angle less than 45° North of East",
+    "b": "An angle more than 45° South of East",
+    "c": "An angle more than 45° North of East 13-A) Directions for the following 4 (four) items: Read the following four passages and answer items that follow. Your answers to these items sho be based on the passages only. Passage - 1 India faces a challenging immediate futur | ‘in energy and climate policy-making. Th | problems are multiple : sputtering fossil fue production capabilities; limited access t electricity and modern cooking fuel for th | poorest; rising fuel imports in an unstable glob energy context; continued electricity pricing an | governance challenges leading to its costl deficits or surplus supply; and not least, growin environmental contestation around land, wate and air. But all is not bleak: growing energ efficiency programmes; integrated urbanisatio: and transport policy discussions; inroads t enhancing energy access and security; and bol renewable energy initiatives, even if not full conceptualised, suggest the promise c transformation."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q021",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 21,
+   "text_ocr": "Which one of the following statements be reflects the critical message conveyed the passage given above ?",
+   "text_normalized": "Which one of the following statements be reflects the critical message conveyed the passage given above ?",
+   "options_ocr": {
+    "a": "India’s energy decision-making proce is ever more complex a interconnected.",
+    "b": "India’s energy and climate policy heavily tuned to sustainak development goals.",
+    "c": "India’s energy and climate actions a not compatible with its broader soci economic and environmental goals.",
+    "d": "India’s energy decision-making proce is straightforward supply-oriented a: ignores the demand side. BXC-B-GYLI ( Passage - 2 the There are reports that some of the - antibiotics sold in the market are fed to poultry and other livestock as growth promoters. Overusing these substances can : create superbugs, pathogens that are | resistant to multiple drugs and could be : passed along humans. Mindful of that, some 1 farming companies have stopped using the d drugs to make chickens gain weight faster. ‘ Since Denmark banned antibiotic growth r promoters in the 1990s, the major pork 4 exporter says it is producing more pigs — : and the animals get fewer diseases. d Js f _|22. Which one of the following statements best reflects the critical message conveyed by 2st by the passage given above ? ss (a) People should avoid consuming the nd| | products of animal farming. is (b) Foods of animal origin should be na, replaced with foods of plant origin. si (c) Using antibiotics on animals should be al, banned. SS “ak? (d) Antibiotics should only be used to treat diseases. 15—-A) Passage - 3 Policy makers and media have placed the blame for skyrocketing food prices on a variety of factors, including high fuel prices, bad weather in key food producing countries, and the diversion of land to non-food production. Increased emphasis, however, has been placed on a surge in demand for food from the most populous emerging economies. It seems highly probable that mass consumption in these countries. could be well poised to create a food crisis."
+   },
+   "options_normalized": {
+    "a": "India’s energy decision-making proce is ever more complex a interconnected.",
+    "b": "India’s energy and climate policy heavily tuned to sustainak development goals.",
+    "c": "India’s energy and climate actions a not compatible with its broader soci economic and environmental goals.",
+    "d": "India’s energy decision-making proce is straightforward supply-oriented a: ignores the demand side. BXC-B-GYLI ( Passage - 2 the There are reports that some of the - antibiotics sold in the market are fed to poultry and other livestock as growth promoters. Overusing these substances can : create superbugs, pathogens that are | resistant to multiple drugs and could be : passed along humans. Mindful of that, some 1 farming companies have stopped using the d drugs to make chickens gain weight faster. ‘ Since Denmark banned antibiotic growth r promoters in the 1990s, the major pork 4 exporter says it is producing more pigs — : and the animals get fewer diseases. d Js f _|22. Which one of the following statements best reflects the critical message conveyed by 2st by the passage given above ? ss (a) People should avoid consuming the nd| | products of animal farming. is (b) Foods of animal origin should be na, replaced with foods of plant origin. si (c) Using antibiotics on animals should be al, banned. SS “ak? (d) Antibiotics should only be used to treat diseases. 15—-A) Passage - 3 Policy makers and media have placed the blame for skyrocketing food prices on a variety of factors, including high fuel prices, bad weather in key food producing countries, and the diversion of land to non-food production. Increased emphasis, however, has been placed on a surge in demand for food from the most populous emerging economies. It seems highly probable that mass consumption in these countries. could be well poised to create a food crisis."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q023",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 23,
+   "text_ocr": "With reference to the above passage, th following assumptions have been made : i Oil producing countries are one of th reasons for high food prices. 2. If there is a food crisis in the world i the near future, it will be in th emerging economies. Which of the above assumptions is/a1 valid ?",
+   "text_normalized": "With reference to the above passage, th following assumptions have been made : i Oil producing countries are one of th reasons for high food prices. 2. If there is a food crisis in the world i the near future, it will be in th emerging economies. Which of the above assumptions is/a1 valid ?",
+   "options_ocr": {
+    "a": "lonly",
+    "b": "2only",
+    "c": "Both1land2",
+    "d": "Neither 1 nor 2 BXC-B-GYLI (7 Passage - 4 A central. message of modern development economics is the importance of income growth, by which is meant growth in Gross Domestic Product (GDP). In theory, rising GDP creates employment and investment opportunities. As incomes grow in a country where the level of GDP was once low, households, communities, and governments are increasingly able to set aside some funds for the production of things that make for a good life. Today GDP has assumed such a significant place e in the development lexicon, that if someone mentions “economic growth”, we know they mean growth in GDP."
+   },
+   "options_normalized": {
+    "a": "lonly",
+    "b": "2only",
+    "c": "Both1land2",
+    "d": "Neither 1 nor 2 BXC-B-GYLI (7 Passage - 4 A central. message of modern development economics is the importance of income growth, by which is meant growth in Gross Domestic Product (GDP). In theory, rising GDP creates employment and investment opportunities. As incomes grow in a country where the level of GDP was once low, households, communities, and governments are increasingly able to set aside some funds for the production of things that make for a good life. Today GDP has assumed such a significant place e in the development lexicon, that if someone mentions “economic growth”, we know they mean growth in GDP."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q024",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 24,
+   "text_ocr": "With reference to the above passage, the following assumptions have been made : n e 1. Rising GDP is essential for a country to be a developed country. = 2. Rising GDP guarantees a reasonable distribution of income to all households. Which of the above assumptions is/are valid ?",
+   "text_normalized": "With reference to the above passage, the following assumptions have been made : n e 1. Rising GDP is essential for a country to be a developed country. = 2. Rising GDP guarantees a reasonable distribution of income to all households. Which of the above assumptions is/are valid ?",
+   "options_ocr": {
+    "a": "lonly",
+    "b": "2only",
+    "c": "Both1and2",
+    "d": "Neither 1 nor 2 17 -A)"
+   },
+   "options_normalized": {
+    "a": "lonly",
+    "b": "2only",
+    "c": "Both1and2",
+    "d": "Neither 1 nor 2 17 -A)"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q025",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 25,
+   "text_ocr": "Seven books P, Q, R, S, T, U and V are plac side by side. R, Q and T have blue covers a other books have red covers. Only S and U ¢ new books and the rest are old. P, R and S ¢ law reports; the rest are Gazetteers. Books old Gazetteers with blue covers are",
+   "text_normalized": "Seven books P, Q, R, S, T, U and V are plac side by side. R, Q and T have blue covers a other books have red covers. Only S and U ¢ new books and the rest are old. P, R and S ¢ law reports; the rest are Gazetteers. Books old Gazetteers with blue covers are",
+   "options_ocr": {
+    "a": "QandR",
+    "b": "QandU",
+    "c": "QandT",
+    "d": "TandU"
+   },
+   "options_normalized": {
+    "a": "QandR",
+    "b": "QandU",
+    "c": "QandT",
+    "d": "TandU"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q026",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 26,
+   "text_ocr": "Replace the incorrect term by the correct te in the given sequence 3, 2, 7, 4, 18, 10, 21, 18, 31, 28, 43, 40 where odd terms and even terms follow t same pattern.",
+   "text_normalized": "Replace the incorrect term by the correct te in the given sequence 3, 2, 7, 4, 18, 10, 21, 18, 31, 28, 43, 40 where odd terms and even terms follow t same pattern.",
+   "options_ocr": {
+    "a": "0 (pb) (cs a3",
+    "b": "6"
+   },
+   "options_normalized": {
+    "a": "0 (pb) (cs a3",
+    "b": "6"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q027",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 27,
+   "text_ocr": "Following is a matrix of certain entries. T entries follow a certain trend row-wise. Choc the missing entry (?) accordingly. | sc_| 9B | GA_|",
+   "text_normalized": "Following is a matrix of certain entries. T entries follow a certain trend row-wise. Choc the missing entry (?) accordingly. | sc_| 9B | GA_|",
+   "options_ocr": {
+    "a": ": \"9B",
+    "b": "3A",
+    "c": "SB",
+    "d": "3C"
+   },
+   "options_normalized": {
+    "a": ": \"9B",
+    "b": "3A",
+    "c": "SB",
+    "d": "3C"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "table_in_stem_ocr_scrambled"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q028",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 28,
+   "text_ocr": "You are given two identical sequences in t rows : somuencets [8] 6 [6 [6 [506] 29038 Sequeneetl:|5|A|B|C|D| E What is the entry in the place of C for t Sequence-II ?",
+   "text_normalized": "You are given two identical sequences in t rows : somuencets [8] 6 [6 [6 [506] 29038 Sequeneetl:|5|A|B|C|D| E What is the entry in the place of C for t Sequence-II ?",
+   "options_ocr": {
+    "a": "25",
+    "b": "2- 5",
+    "c": "9:375",
+    "d": "32-8125 BXC-B-GYLI ( ne 29. A person X from a place A and another person = Y from a place B set out at the same time to ure walk towards each other. The places are of separated by a_ distance of 15 km. X walks with a uniform speed of 1:5 km/hr and Y walks with a uniform speed of 1 km/hr in the first hour, with a uniform speed of 1:25 km/hr in the second hour and with a uniform speed of 1:5 km/hr in the third hour rm and so on. Which of the following is/are correct ? he 1. They take 5 hours to meet. 2: They meet midway between A and B. Select the correct answer using the code given below : he se (a) lonly"
+   },
+   "options_normalized": {
+    "a": "25",
+    "b": "2- 5",
+    "c": "9:375",
+    "d": "32-8125 BXC-B-GYLI ( ne 29. A person X from a place A and another person = Y from a place B set out at the same time to ure walk towards each other. The places are of separated by a_ distance of 15 km. X walks with a uniform speed of 1:5 km/hr and Y walks with a uniform speed of 1 km/hr in the first hour, with a uniform speed of 1:25 km/hr in the second hour and with a uniform speed of 1:5 km/hr in the third hour rm and so on. Which of the following is/are correct ? he 1. They take 5 hours to meet. 2: They meet midway between A and B. Select the correct answer using the code given below : he se (a) lonly"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "table_in_stem_ocr_scrambled"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q030",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 30,
+   "text_ocr": "A student appeared in 6 papers. The maximum marks are the same for each paper. sh His marks in these papers are in the proportion of 5:6: 7: 8:9: 10. Overall he scored 60%. In how many number of papers did he score less than 60% of the maximum ha marks ?",
+   "text_normalized": "A student appeared in 6 papers. The maximum marks are the same for each paper. sh His marks in these papers are in the proportion of 5:6: 7: 8:9: 10. Overall he scored 60%. In how many number of papers did he score less than 60% of the maximum ha marks ?",
+   "options_ocr": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5 19-A) Directions for the following 4 (four) items: Read the following four passages and answer t items that follow. Your answers to these items shou be based on the passages only. Passage - 1 With respect to what are called denominations of religion, if everyone is left to be a judge of his own religion, there is no such thing as religion that is wrong; but if they are to be a judge of each other’s religion, there is no such thing as a religion that is right, and therefore all the world is right or all the world is wrong in the matter of religion."
+   },
+   "options_normalized": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5 19-A) Directions for the following 4 (four) items: Read the following four passages and answer t items that follow. Your answers to these items shou be based on the passages only. Passage - 1 With respect to what are called denominations of religion, if everyone is left to be a judge of his own religion, there is no such thing as religion that is wrong; but if they are to be a judge of each other’s religion, there is no such thing as a religion that is right, and therefore all the world is right or all the world is wrong in the matter of religion."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q031",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 31,
+   "text_ocr": "What is the most logical assumption th can be made from the passage given above ?",
+   "text_normalized": "What is the most logical assumption th can be made from the passage given above ?",
+   "options_ocr": {
+    "a": "No man can live without adhering some religious denomination.",
+    "b": "It is the duty of everyone to propaga one’s religious denomination.",
+    "c": "Religious denominations tend to igno the unity of man.",
+    "d": "Men do not understand their ov religious denomination. BXC-B-GYLI (3 Passage - 2 he It is certain, that seditions, wars, and d| contempt or breach of the laws are not so much to be imputed to the wickedness of the subjects, as to the bad state of a dominion. For men are not born fit for citizenship, but must be made so. Besides, men’s natural passions are everywhere the same; and if wickedness more prevails, and more offences are committed in _ one commonwealth than in another, it is certain that the former has neither enough pursued the end of unity, nor framed its laws with sufficient forethought; and that, therefore, it has failed in making quite good its right as a commonwealth."
+   },
+   "options_normalized": {
+    "a": "No man can live without adhering some religious denomination.",
+    "b": "It is the duty of everyone to propaga one’s religious denomination.",
+    "c": "Religious denominations tend to igno the unity of man.",
+    "d": "Men do not understand their ov religious denomination. BXC-B-GYLI (3 Passage - 2 he It is certain, that seditions, wars, and d| contempt or breach of the laws are not so much to be imputed to the wickedness of the subjects, as to the bad state of a dominion. For men are not born fit for citizenship, but must be made so. Besides, men’s natural passions are everywhere the same; and if wickedness more prevails, and more offences are committed in _ one commonwealth than in another, it is certain that the former has neither enough pursued the end of unity, nor framed its laws with sufficient forethought; and that, therefore, it has failed in making quite good its right as a commonwealth."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q032",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 32,
+   "text_ocr": "Which among the following is the most logical and rational inference that can be made from the passage given above ? at",
+   "text_normalized": "Which among the following is the most logical and rational inference that can be made from the passage given above ? at",
+   "options_ocr": {
+    "a": "Seditions, wars and breach of the laws - are inevitable in every dominion.",
+    "b": "It is not the people, but the sovereign who is responsible for all the problems of - any dominion.",
+    "c": "That dominion is the best which pursues ~~ the aim of unity and has laws for good citizenship. mn, (d) It is impossible for men to establish a good dominion. 21-A) Passage - 3 Inequality violates a basic democratic norm : the equal standing of citizens. Equality is a relation that obtains between persons in respect of some fundamental characteristic that they share in common. Equality is, morally speaking, a default principle. Therefore, persons should not be discriminated on grounds such as race, caste, gender, ethnicity, disability, or class. These features of human condition are morally irrelevant. The idea that one should treat persons with respect not only because some of these persons possess some special features or talent, for example skilled cricketers, gifted musicians, or literary giants, but because persons are human beings, is by now part of commonsense morality."
+   },
+   "options_normalized": {
+    "a": "Seditions, wars and breach of the laws - are inevitable in every dominion.",
+    "b": "It is not the people, but the sovereign who is responsible for all the problems of - any dominion.",
+    "c": "That dominion is the best which pursues ~~ the aim of unity and has laws for good citizenship. mn, (d) It is impossible for men to establish a good dominion. 21-A) Passage - 3 Inequality violates a basic democratic norm : the equal standing of citizens. Equality is a relation that obtains between persons in respect of some fundamental characteristic that they share in common. Equality is, morally speaking, a default principle. Therefore, persons should not be discriminated on grounds such as race, caste, gender, ethnicity, disability, or class. These features of human condition are morally irrelevant. The idea that one should treat persons with respect not only because some of these persons possess some special features or talent, for example skilled cricketers, gifted musicians, or literary giants, but because persons are human beings, is by now part of commonsense morality."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q033",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 33,
+   "text_ocr": "With reference to the above passage, th following assumptions have been made : 1. Equality is a prerequisite for people 1 participate in the multiple transactior of society from a position of confidence. 2. Occurrence of inequality is detriment: to the survival of democracy. . 8. Equal standing of all citizens is an ide that cannot actually be realised even i a democracy. 4. Right to equality should be incorporate into our values and day-to-day politic: vocabulary. Which of the above assumptions are valid ?",
+   "text_normalized": "With reference to the above passage, th following assumptions have been made : 1. Equality is a prerequisite for people 1 participate in the multiple transactior of society from a position of confidence. 2. Occurrence of inequality is detriment: to the survival of democracy. . 8. Equal standing of all citizens is an ide that cannot actually be realised even i a democracy. 4. Right to equality should be incorporate into our values and day-to-day politic: vocabulary. Which of the above assumptions are valid ?",
+   "options_ocr": {
+    "a": "land 2 only",
+    "b": "2and3 only",
+    "c": "land 4 only",
+    "d": "3and4 only BXC-B-GYLI (2 Passage - 4 , Aristocratic government ruins itself by limiting too narrowly the circle within which 3 power is confined; oligarchic government ruins : itself by the incautious scramble for 3 immediate wealth. But even democracy ruins | itself by excess of democracy. Its basic principle is the equal right of all to hold office and determine public policy. This is, at first glance, a delightful arrangement; it becomes disastrous because the people are not properly : equipped by education to select the best rulers and the wisest courses. The people have no understanding and only repeat what their rulers are pleased to tell them. Such a democracy is tyranny or autocracy. — Plato e|34, Which one of the following statements best reflects the crux of the passage given above ? 0) iS (a) Human societies experiment with different forms of governments. al - (b) Any form of government tends to . deteriorate by excess of its basic principle. d : ‘ il (c) Education of all citizens ensures a perfect, functional and _ sustainable democracy. because tyranny is inherent in any form of government. 3-A)"
+   },
+   "options_normalized": {
+    "a": "land 2 only",
+    "b": "2and3 only",
+    "c": "land 4 only",
+    "d": "3and4 only BXC-B-GYLI (2 Passage - 4 , Aristocratic government ruins itself by limiting too narrowly the circle within which 3 power is confined; oligarchic government ruins : itself by the incautious scramble for 3 immediate wealth. But even democracy ruins | itself by excess of democracy. Its basic principle is the equal right of all to hold office and determine public policy. This is, at first glance, a delightful arrangement; it becomes disastrous because the people are not properly : equipped by education to select the best rulers and the wisest courses. The people have no understanding and only repeat what their rulers are pleased to tell them. Such a democracy is tyranny or autocracy. — Plato e|34, Which one of the following statements best reflects the crux of the passage given above ? 0) iS (a) Human societies experiment with different forms of governments. al - (b) Any form of government tends to . deteriorate by excess of its basic principle. d : ‘ il (c) Education of all citizens ensures a perfect, functional and _ sustainable democracy. because tyranny is inherent in any form of government. 3-A)"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q035",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 35,
+   "text_ocr": "In a group of 120 persons, 80 are Indians anc rest are foreigners. Further, 70 persons in th group can speak English. The number o Indians who can speak English is",
+   "text_normalized": "In a group of 120 persons, 80 are Indians anc rest are foreigners. Further, 70 persons in th group can speak English. The number o Indians who can speak English is",
+   "options_ocr": {
+    "a": "20",
+    "b": "30",
+    "c": "30orless",
+    "d": "80ormore 86. Consider all 3-digit numbers (withou repetition of digits) obtained using thre non-zero digits which are multiples of 3. Let | be their sum. Which of the following is/are correct ? if S is always divisible by 74. 2. S is always divisible by 9. Select the correct answer using the code give: below :"
+   },
+   "options_normalized": {
+    "a": "20",
+    "b": "30",
+    "c": "30orless",
+    "d": "80ormore 86. Consider all 3-digit numbers (withou repetition of digits) obtained using thre non-zero digits which are multiples of 3. Let | be their sum. Which of the following is/are correct ? if S is always divisible by 74. 2. S is always divisible by 9. Select the correct answer using the code give: below :"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q037",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 37,
+   "text_ocr": "There are two Classes A and B having 25 an 30 students respectively. In Class-A th highest score is 21 and lowest score is 17. I Class-B the highest score is 30 and lowe: score is 22. Four students are shifted fro1 Class-A to Class-B. Consider the following statements : 1. The average score of Class-B_ wi definitely decrease. 2. The average score of Class-A wi definitely increase. Which of the above statements is/a correct ?",
+   "text_normalized": "There are two Classes A and B having 25 an 30 students respectively. In Class-A th highest score is 21 and lowest score is 17. I Class-B the highest score is 30 and lowe: score is 22. Four students are shifted fro1 Class-A to Class-B. Consider the following statements : 1. The average score of Class-B_ wi definitely decrease. 2. The average score of Class-A wi definitely increase. Which of the above statements is/a correct ?",
+   "options_ocr": {
+    "a": "lonly t answer the Question P (b) Statement-2 alone is not sufficient to =) answer the Question (6). 8 (eye Te iG) 38 5 — A) Directions for the following 4 (four) items: Read the following four passages and answer th items that follow. Your answers to these items shoul be based on the passages only. Passage - 1 Nothing can exist in a natural state which can be called good or bad by common assent, since every man who is in a natural state consults only his own advantage, and determines what is good or bad according to his own fancy and insofar as he has regard for his own advantage alone, and holds himself responsible to no one save himself by any law; and therefore sin cannot be conceived in a natural state, but only in a civil state, which is decreed by common consent what is good or bad, and each one holds himself responsible to the state.",
+    "b": "2only",
+    "c": "Both1and2 Statement-2 alone is sufficient to answer the Question required to answer the Question il (d) Neither Statement-1 alone nor Statement-2 alone is sufficient to answer the Question 11|40. In the English alphabet, the first 4 letters are written in opposite order; and the next 4 letters are written in opposite order and so i on; and at the end Y and Z are interchanged. Which will be the fourth letter to the right of the 13 letter ?",
+    "d": "Neither 1 nor 2 BXC-B-GYLI (4 1/38. Consider two Statements and a Question : > Statement-1: Priya is 4 ranks below Seema f and is 31°\" from the bottom. Statement-2: Ena is 2 ranks above Seema and is 37\" from the bottom. Question: | What is Seema’s rank from the top in the class of 40 students ? Which one of the following is correct in respect of the Statements and the Question ? required to answer the Question 0/39. Consider two Statements and a Question : Statement-1: Each of A and D is heavier than each of B, E and F, but none of them is the heaviest. Statement-2: A is heavier than D, but is lighter than C. Question : Who is the heaviest among A,B,C, DandE? d Which one of the following is correct in respect of the Statements and the Question ? : (a) Statement-1 alone is. sufficient to answer the Question t (b) Statement-2 alone is sufficient to es answer the Question"
+   },
+   "options_normalized": {
+    "a": "lonly t answer the Question P (b) Statement-2 alone is not sufficient to =) answer the Question (6). 8 (eye Te iG) 38 5 — A) Directions for the following 4 (four) items: Read the following four passages and answer th items that follow. Your answers to these items shoul be based on the passages only. Passage - 1 Nothing can exist in a natural state which can be called good or bad by common assent, since every man who is in a natural state consults only his own advantage, and determines what is good or bad according to his own fancy and insofar as he has regard for his own advantage alone, and holds himself responsible to no one save himself by any law; and therefore sin cannot be conceived in a natural state, but only in a civil state, which is decreed by common consent what is good or bad, and each one holds himself responsible to the state.",
+    "b": "2only",
+    "c": "Both1and2 Statement-2 alone is sufficient to answer the Question required to answer the Question il (d) Neither Statement-1 alone nor Statement-2 alone is sufficient to answer the Question 11|40. In the English alphabet, the first 4 letters are written in opposite order; and the next 4 letters are written in opposite order and so i on; and at the end Y and Z are interchanged. Which will be the fourth letter to the right of the 13 letter ?",
+    "d": "Neither 1 nor 2 BXC-B-GYLI (4 1/38. Consider two Statements and a Question : > Statement-1: Priya is 4 ranks below Seema f and is 31°\" from the bottom. Statement-2: Ena is 2 ranks above Seema and is 37\" from the bottom. Question: | What is Seema’s rank from the top in the class of 40 students ? Which one of the following is correct in respect of the Statements and the Question ? required to answer the Question 0/39. Consider two Statements and a Question : Statement-1: Each of A and D is heavier than each of B, E and F, but none of them is the heaviest. Statement-2: A is heavier than D, but is lighter than C. Question : Who is the heaviest among A,B,C, DandE? d Which one of the following is correct in respect of the Statements and the Question ? : (a) Statement-1 alone is. sufficient to answer the Question t (b) Statement-2 alone is sufficient to es answer the Question"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q041",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 41,
+   "text_ocr": "Which one of the following statements bes reflects the central idea of the passag given above ?",
+   "text_normalized": "Which one of the following statements bes reflects the central idea of the passag given above ?",
+   "options_ocr": {
+    "a": "The conceptions of what is right o wrong exist due to the formation of | state.",
+    "b": "Unless a ruling authority decides as t what is right or wrong, no man would b morally right.",
+    "c": "Man is inherently immoral and selfisl in a natural state.",
+    "d": "The idea of what is right or wrong i necessary for the survival of humar species. BXC-B-GYLI (2 Passage — 2 e In the immediate future, we will see the j| increasing commodification of many new technologies — artificial intelligence and robotics, 3D manufacturing, custom made biological and pharmaceutical products, lethal autonomous weapons and driverless cars. This will pose conundrums. The moral question of how a driverless car will decide between hitting a jaywalker and swerving and damaging the car has often been debated. The answer is both simple — save the human life — and complex. At which angle should the car swerve — just enough to save the jaywalker or more than enough ? If the driverless car is in Dublin, who would take the decision ? The Irish Government, or the car’s original code writer in California, or a software programmer in Hyderabad to whom maintenance is outsourced ? If different national jurisdictions have different fine print on prioritising a human life, how will it affect insurance and investment decisions, including transnational ones ?"
+   },
+   "options_normalized": {
+    "a": "The conceptions of what is right o wrong exist due to the formation of | state.",
+    "b": "Unless a ruling authority decides as t what is right or wrong, no man would b morally right.",
+    "c": "Man is inherently immoral and selfisl in a natural state.",
+    "d": "The idea of what is right or wrong i necessary for the survival of humar species. BXC-B-GYLI (2 Passage — 2 e In the immediate future, we will see the j| increasing commodification of many new technologies — artificial intelligence and robotics, 3D manufacturing, custom made biological and pharmaceutical products, lethal autonomous weapons and driverless cars. This will pose conundrums. The moral question of how a driverless car will decide between hitting a jaywalker and swerving and damaging the car has often been debated. The answer is both simple — save the human life — and complex. At which angle should the car swerve — just enough to save the jaywalker or more than enough ? If the driverless car is in Dublin, who would take the decision ? The Irish Government, or the car’s original code writer in California, or a software programmer in Hyderabad to whom maintenance is outsourced ? If different national jurisdictions have different fine print on prioritising a human life, how will it affect insurance and investment decisions, including transnational ones ?"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q042",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 42,
+   "text_ocr": "Which of the following statements best reflect the rational, plausible and practical : implications that can be derived from the y passage given above ? iB Too much globalization is not in the best . interests of any country. 2. Modern technologies are increasingly . blurring the economic borders. 3. Innovation and capital have impinged on the domain of the State. . 4, Public policy of every country should : focus on developing its own supply chains. 5% Geopolitics will have to reconcile to 1 many ambiguities and uncertainties. Select the correct answer using the code given below : 3 (a) 1,4 and 5 only 1 (b) 1,2, 3 and 4 only",
+   "text_normalized": "Which of the following statements best reflect the rational, plausible and practical : implications that can be derived from the y passage given above ? iB Too much globalization is not in the best . interests of any country. 2. Modern technologies are increasingly . blurring the economic borders. 3. Innovation and capital have impinged on the domain of the State. . 4, Public policy of every country should : focus on developing its own supply chains. 5% Geopolitics will have to reconcile to 1 many ambiguities and uncertainties. Select the correct answer using the code given below : 3 (a) 1,4 and 5 only 1 (b) 1,2, 3 and 4 only",
+   "options_ocr": {
+    "a": "2,3 and 5 only",
+    "b": "; =4;2°3: 4 ana.5 Fm) Passage - 3 The resolution of bankruptcy cases of Indian banks under the Insolvency and Bankruptcy Code should help bring non-performing assets (NPA) situation under some control. Despite the slow pace of resolutions by the National Company Law Tribunal, the Code can be helpful in cleaning up bank books in future credit cycles. The recapitalisation of public sector banks too can help increase the capital cushion of banks and induce them to lend more and_ boost economic activity. But bad debt resolution and recapitalisation are only a part of the solution as they, by themselves, can do very little to rein in reckless lending that has pushed the Indian banking system to its current sorry state. Unless there are systemic reforms that address the problem of unsustainable lending, future credit cycles will continue to stress the banking system."
+   },
+   "options_normalized": {
+    "a": "2,3 and 5 only",
+    "b": "; =4;2°3: 4 ana.5 Fm) Passage - 3 The resolution of bankruptcy cases of Indian banks under the Insolvency and Bankruptcy Code should help bring non-performing assets (NPA) situation under some control. Despite the slow pace of resolutions by the National Company Law Tribunal, the Code can be helpful in cleaning up bank books in future credit cycles. The recapitalisation of public sector banks too can help increase the capital cushion of banks and induce them to lend more and_ boost economic activity. But bad debt resolution and recapitalisation are only a part of the solution as they, by themselves, can do very little to rein in reckless lending that has pushed the Indian banking system to its current sorry state. Unless there are systemic reforms that address the problem of unsustainable lending, future credit cycles will continue to stress the banking system."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q043",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 43,
+   "text_ocr": "Which one of the following statements bes reflects the most logical, rational ani practical suggestion implied by th passage given above ?",
+   "text_normalized": "Which one of the following statements bes reflects the most logical, rational ani practical suggestion implied by th passage given above ?",
+   "options_ocr": {
+    "a": "Lending by the banks should be closel monitored and regulated by the Centra Government.",
+    "b": "Interest rates should be kept low so as t induce banks to lend more, promot credit growth and _ thereby boos economic activity.",
+    "c": "Merger of many banks into a few larg banks alone is the long-term solution t make them viable and prevent their bas performance.",
+    "d": "Indian banking system require structural reforms as a_ long-tern solution for bad loans problem. BXC-B-GYLI (2 Passage - 4 In India, the objective of macroeconomic policy is to enhance the economic welfare of the people, and any one wing of such macro policy, monetary or ffiscal, cannot independently work without active support of another."
+   },
+   "options_normalized": {
+    "a": "Lending by the banks should be closel monitored and regulated by the Centra Government.",
+    "b": "Interest rates should be kept low so as t induce banks to lend more, promot credit growth and _ thereby boos economic activity.",
+    "c": "Merger of many banks into a few larg banks alone is the long-term solution t make them viable and prevent their bas performance.",
+    "d": "Indian banking system require structural reforms as a_ long-tern solution for bad loans problem. BXC-B-GYLI (2 Passage - 4 In India, the objective of macroeconomic policy is to enhance the economic welfare of the people, and any one wing of such macro policy, monetary or ffiscal, cannot independently work without active support of another."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q044",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 44,
+   "text_ocr": "Which one of the following statements best reflects the corollary to the passage given above ? t Ad (a) The central bank cannot work e independently of the Government. y: v1 (b) Government should regulate financial markets and institutions closely. O e t (c) Market economy is not compatible with the socialist policies of the Government. e *) 1 (d) Financial sector reforms are required for enhancing the economic welfare of the S 1 people. 9-A)",
+   "text_normalized": "Which one of the following statements best reflects the corollary to the passage given above ? t Ad (a) The central bank cannot work e independently of the Government. y: v1 (b) Government should regulate financial markets and institutions closely. O e t (c) Market economy is not compatible with the socialist policies of the Government. e *) 1 (d) Financial sector reforms are required for enhancing the economic welfare of the S 1 people. 9-A)",
+   "options_ocr": {},
+   "options_normalized": {},
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q045",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 45,
+   "text_ocr": "Consider the following Table : Runs Balls Runs __ [Balls facec Paver scored in| faced in| scoredin | inthe the First|the First ithe Second} Second Innings | Innings | Innings | Innings ee) 86 a |e 2 Mes a hea 2 See ee ee Bee he ee Who is the fastest run scorer in the Tes Match ?",
+   "text_normalized": "Consider the following Table : Runs Balls Runs __ [Balls facec Paver scored in| faced in| scoredin | inthe the First|the First ithe Second} Second Innings | Innings | Innings | Innings ee) 86 a |e 2 Mes a hea 2 See ee ee Bee he ee Who is the fastest run scorer in the Tes Match ?",
+   "options_ocr": {
+    "a": "A (BB",
+    "b": "©",
+    "c": "D"
+   },
+   "options_normalized": {
+    "a": "A (BB",
+    "b": "©",
+    "c": "D"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "table_in_stem_ocr_scrambled",
+    "option_label_ocr_ec_read_as_b",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q046",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 46,
+   "text_ocr": "Half of the villagers of a certain village hav their own houses. One-fifth of the villager cultivate paddy. One-third of the villagers ar literate. Four-fifth of the villagers are unde 25 years of age. Which one of the followin statements is certainly correct ?",
+   "text_normalized": "Half of the villagers of a certain village hav their own houses. One-fifth of the villager cultivate paddy. One-third of the villagers ar literate. Four-fifth of the villagers are unde 25 years of age. Which one of the followin statements is certainly correct ?",
+   "options_ocr": {
+    "a": "All the villagers who have their ow houses are literate.",
+    "b": "Some villagers under 25 years of age ar literate.",
+    "c": "Only half of the villagers who cultivat paddy are literate.",
+    "d": "No villager under 25 years of age has hi own house."
+   },
+   "options_normalized": {
+    "a": "All the villagers who have their ow houses are literate.",
+    "b": "Some villagers under 25 years of age ar literate.",
+    "c": "Only half of the villagers who cultivat paddy are literate.",
+    "d": "No villager under 25 years of age has hi own house."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q047",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 47,
+   "text_ocr": "Consider two Statements and a Question : Statement-1:The last day of the month is Wednesday. Statement-2 : The third Saturday of the mont was the seventeenth day. Question: What day is the fourteenth of th given month ? Which one of the following is correct in respec of the Statements and the Question ?",
+   "text_normalized": "Consider two Statements and a Question : Statement-1:The last day of the month is Wednesday. Statement-2 : The third Saturday of the mont was the seventeenth day. Question: What day is the fourteenth of th given month ? Which one of the following is correct in respec of the Statements and the Question ?",
+   "options_ocr": {
+    "a": "Statement-1 alone is sufficient t answer the Question",
+    "b": "Statement-2 alone is sufficient t answer the Question",
+    "c": "Both Statement-1 and Statement-2 a1 required to answer the Question",
+    "d": "Neither Statement-1 alone mm Statement-2 alone is sufficient t answer the Question BXC-B-GYLI (2"
+   },
+   "options_normalized": {
+    "a": "Statement-1 alone is sufficient t answer the Question",
+    "b": "Statement-2 alone is sufficient t answer the Question",
+    "c": "Both Statement-1 and Statement-2 a1 required to answer the Question",
+    "d": "Neither Statement-1 alone mm Statement-2 alone is sufficient t answer the Question BXC-B-GYLI (2"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q048",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 48,
+   "text_ocr": "Which day is 10\" October, 2027 ? | (a) Sunday",
+   "text_normalized": "Which day is 10\" October, 2027 ? | (a) Sunday",
+   "options_ocr": {
+    "a": "Monday",
+    "b": "Tuesday h (c) Conclusion-3 and Conclusion-4 only e (d) Neither Conclusion 1 nor 2 nor 3 nor 4 t",
+    "c": "Saturday t 49. Consider two Statements and _ four Conclusions given below. You have to take the Statements to be true even if they seem to be at variance from the commonly known facts. Read all Conclusions and then decide which of e the given Conclusion(s) logically follows/follow 8 from the Statements, disregarding the e . commonly known facts. g Statement-1: Some greens are blues. Statement-2: Some blues are blacks. n Conclusion-1: Some greens are blacks. : Conclusion-2 : No green is black. ; Conclusion-3 : All greens are blacks. Conclusion-4: All blacks are greens. s Which one of the following is correct ?",
+    "d": "Conclusion-1 and Conclusion-2 only a"
+   },
+   "options_normalized": {
+    "a": "Monday",
+    "b": "Tuesday h (c) Conclusion-3 and Conclusion-4 only e (d) Neither Conclusion 1 nor 2 nor 3 nor 4 t",
+    "c": "Saturday t 49. Consider two Statements and _ four Conclusions given below. You have to take the Statements to be true even if they seem to be at variance from the commonly known facts. Read all Conclusions and then decide which of e the given Conclusion(s) logically follows/follow 8 from the Statements, disregarding the e . commonly known facts. g Statement-1: Some greens are blues. Statement-2: Some blues are blacks. n Conclusion-1: Some greens are blacks. : Conclusion-2 : No green is black. ; Conclusion-3 : All greens are blacks. Conclusion-4: All blacks are greens. s Which one of the following is correct ?",
+    "d": "Conclusion-1 and Conclusion-2 only a"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q049",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 49,
+   "text_ocr": "Consider two Statements and _ four : Conclusions given below. You have to take the Statements to be true even if they seem to be at variance from the commonly known facts. Read all Conclusions and then decide which of e the given Conclusion(s) logically follows/follow 8 from the Statements, disregarding the commonly known facts. g Statement-1: Some greens are blues. Statement-2: Some blues are blacks. Conclusion-1: Some greens are blacks. : Conclusion-2 : No green is black. ; Conclusion-3 : All greens are blacks. Conclusion-4: All blacks are greens. ‘ Which one of the following is correct ?",
+   "text_normalized": "Consider two Statements and _ four : Conclusions given below. You have to take the Statements to be true even if they seem to be at variance from the commonly known facts. Read all Conclusions and then decide which of e the given Conclusion(s) logically follows/follow 8 from the Statements, disregarding the commonly known facts. g Statement-1: Some greens are blues. Statement-2: Some blues are blacks. Conclusion-1: Some greens are blacks. : Conclusion-2 : No green is black. ; Conclusion-3 : All greens are blacks. Conclusion-4: All blacks are greens. ‘ Which one of the following is correct ?",
+   "options_ocr": {
+    "a": "Conclusion-1 and Conclusion-2 only . (b) | Conclusion-2 and Conclusion-3 only h (c) Conclusion-3 and Conclusion-4 only e (d) Neither Conclusion 1 nor 2 nor 3 nor 4 t"
+   },
+   "options_normalized": {
+    "a": "Conclusion-1 and Conclusion-2 only . (b) | Conclusion-2 and Conclusion-3 only h (c) Conclusion-3 and Conclusion-4 only e (d) Neither Conclusion 1 nor 2 nor 3 nor 4 t"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "single_ocr_pass",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q050",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 50,
+   "text_ocr": "What is the value of %’ in the sequence 2,1, 22,.67; 202,'X, 1822? 0)",
+   "text_normalized": "What is the value of %’ in the sequence 2,1, 22,.67; 202,'X, 1822? 0)",
+   "options_ocr": {
+    "a": "603 . (b) 605 r Ko): = 607 (0)",
+    "b": "608 1—-A) Directions for the following 2 (two) items: Read the following two passages and answer tl items that follow. Your answers to these items shoul be based on the passages only. Passage - 1 The best universities like Harvard and MIT, despite having the luxury of having some truly excellent teachers on their payroll, are increasingly embracing the “flipped classroom” format, where students listen to video lectures at home, and spend class time applying their knowledge, solving problems, discussing examples, etc. Professors guide that discussion and fill in wherever necessary, explaining those bits that seem to be eluding the students and throwing in advanced ideas that happen to be topical. These universities have made their video lectures available free for anyone in the world. They are also encouraging colleges and universities all over the world to integrate these online courses into their own pedagogy, picking the pieces that are appropriate for their needs and building a package around them."
+   },
+   "options_normalized": {
+    "a": "603 . (b) 605 r Ko): = 607 (0)",
+    "b": "608 1—-A) Directions for the following 2 (two) items: Read the following two passages and answer tl items that follow. Your answers to these items shoul be based on the passages only. Passage - 1 The best universities like Harvard and MIT, despite having the luxury of having some truly excellent teachers on their payroll, are increasingly embracing the “flipped classroom” format, where students listen to video lectures at home, and spend class time applying their knowledge, solving problems, discussing examples, etc. Professors guide that discussion and fill in wherever necessary, explaining those bits that seem to be eluding the students and throwing in advanced ideas that happen to be topical. These universities have made their video lectures available free for anyone in the world. They are also encouraging colleges and universities all over the world to integrate these online courses into their own pedagogy, picking the pieces that are appropriate for their needs and building a package around them."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q051",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 51,
+   "text_ocr": "Which one of the following statements bes reflects the central idea of the passag given above ?",
+   "text_normalized": "Which one of the following statements bes reflects the central idea of the passag given above ?",
+   "options_ocr": {
+    "a": "Efficacy of universities would be bette in online mode of conducting classroon tuition as compared to conventiona ‘ method.",
+    "b": "Availability of higher education can b made easier and cheaper withou diluting the content.",
+    "c": "We need not invest much i infrastructure related to highe: education and yet develop better humar and social capital.",
+    "d": "Private sector institutions in highe education as well as coaching institute: can take advantage of this opportunity and thrive well. BXC-B-GYLI (3 Passage — 2 a Our cities are extremely vulnerable to climate change because of large concentrations of populations and poor infrastructure. Moreover, population densities are increasing in them but we have not yet developed the systems to address climate change impacts. Our cities contribute to 65 per cent of the GDP, but there are not enough facilities to cater to the needs of the people. It is important to address the issues of air quality, transport, etc., that are vital to identifying sustainable solutions. We need to involve citizens in city planning and create an ecosystem that meets the needs of the people."
+   },
+   "options_normalized": {
+    "a": "Efficacy of universities would be bette in online mode of conducting classroon tuition as compared to conventiona ‘ method.",
+    "b": "Availability of higher education can b made easier and cheaper withou diluting the content.",
+    "c": "We need not invest much i infrastructure related to highe: education and yet develop better humar and social capital.",
+    "d": "Private sector institutions in highe education as well as coaching institute: can take advantage of this opportunity and thrive well. BXC-B-GYLI (3 Passage — 2 a Our cities are extremely vulnerable to climate change because of large concentrations of populations and poor infrastructure. Moreover, population densities are increasing in them but we have not yet developed the systems to address climate change impacts. Our cities contribute to 65 per cent of the GDP, but there are not enough facilities to cater to the needs of the people. It is important to address the issues of air quality, transport, etc., that are vital to identifying sustainable solutions. We need to involve citizens in city planning and create an ecosystem that meets the needs of the people."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q052",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 52,
+   "text_ocr": "Which among the following is the most logical and rational inference that can be made from the passage given above ? t e (a) Our cities need to have well-defined administrative set-up with sufficient r autonomy. a ] (b) Ever increasing population densities is a hindrance in our efforts to achieve ° sustainable development. t",
+   "text_normalized": "Which among the following is the most logical and rational inference that can be made from the passage given above ? t e (a) Our cities need to have well-defined administrative set-up with sufficient r autonomy. a ] (b) Ever increasing population densities is a hindrance in our efforts to achieve ° sustainable development. t",
+   "options_ocr": {
+    "a": "To maintain and develop our cities we 1 need to adopt sustainability related r interventions. 1",
+    "b": "Public-Private Partnership mode of c development is the viable long-term solution for the infrastructure and sustainability problems of India. 3A)"
+   },
+   "options_normalized": {
+    "a": "To maintain and develop our cities we 1 need to adopt sustainability related r interventions. 1",
+    "b": "Public-Private Partnership mode of c development is the viable long-term solution for the infrastructure and sustainability problems of India. 3A)"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q053",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 53,
+   "text_ocr": "Jay and Vijay spent an equal amount c money to buy some pens and special pencils ¢ the same quality from the same store. If Ja: bought 3 pens and 5 pencils, and Vijay bough 2 pens and 7 pencils, then which one of th following is correct ?",
+   "text_normalized": "Jay and Vijay spent an equal amount c money to buy some pens and special pencils ¢ the same quality from the same store. If Ja: bought 3 pens and 5 pencils, and Vijay bough 2 pens and 7 pencils, then which one of th following is correct ?",
+   "options_ocr": {
+    "a": "Apencil costs more than a pen",
+    "b": "The price of a pencil is equal to that of : pen",
+    "c": "The price of a pen is two times the pric of a pencil",
+    "d": "The price of a pen is three times the price of a pencil"
+   },
+   "options_normalized": {
+    "a": "Apencil costs more than a pen",
+    "b": "The price of a pencil is equal to that of : pen",
+    "c": "The price of a pen is two times the pric of a pencil",
+    "d": "The price of a pen is three times the price of a pencil"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q054",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 54,
+   "text_ocr": "P scored 40 marks more than Q in ar examination. If Q scored 10% less marks thar P, then how much did Q score ?",
+   "text_normalized": "P scored 40 marks more than Q in ar examination. If Q scored 10% less marks thar P, then how much did Q score ?",
+   "options_ocr": {
+    "a": "360",
+    "b": "380",
+    "c": "400",
+    "d": "420"
+   },
+   "options_normalized": {
+    "a": "360",
+    "b": "380",
+    "c": "400",
+    "d": "420"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q055",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 55,
+   "text_ocr": "A person P asks one of his three friends X as to how much money he had. X replied, “If Y gives me = 40, then Y will have half of as much as Z, but if Z gives me & 40, then three of us will have equal amount.” What is the total amount of money that X, Y and Z have ?",
+   "text_normalized": "A person P asks one of his three friends X as to how much money he had. X replied, “If Y gives me = 40, then Y will have half of as much as Z, but if Z gives me & 40, then three of us will have equal amount.” What is the total amount of money that X, Y and Z have ?",
+   "options_ocr": {
+    "a": "420",
+    "b": "=& 360",
+    "c": "300",
+    "d": "270"
+   },
+   "options_normalized": {
+    "a": "420",
+    "b": "=& 360",
+    "c": "300",
+    "d": "270"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q056",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 56,
+   "text_ocr": "In a code language ‘MATHEMATICS’ is written as ‘LBSIDNZUHDR’. How is ‘CHEMISTRY written in that code language ?",
+   "text_normalized": "In a code language ‘MATHEMATICS’ is written as ‘LBSIDNZUHDR’. How is ‘CHEMISTRY written in that code language ?",
+   "options_ocr": {
+    "a": "DIDLHRSSX",
+    "b": "BIDNHTSSX",
+    "c": "BIDLHTSSx",
+    "d": "DGFLIRUQZ BXC-B-GYLI (35- At which one of the following times, do the hour hand and the minute hand of the clock make an angle of 180° with each other ? In an objective type test of 90 questions, 5 marks are allotted for every correct answer and 2 marks are deducted for every wrong answer. After attempting all the 90 questions, a student got a total of 387 marks. What is the number of incorrect responses ? Consider the following addition problem : 3P + 4P + PP + PP = RQ2; where P, Q andR are different digits. What is the arithmetic mean of all such possible sums ? Consider the following multiplication problem : (PQ) x 3=RQQ, where P, Q and R are different digits and R = 0. What is the value of (P+ R) + Q? Ch a: (Hh) 2 (C225 insufficient data Directions for the following 2 (two) items : Read the following two passages and answer th items that follow. Your answers to these items shoul be based on the passages only. Passage - 1 Can a democracy avoid being a welfare state for long ? Why cannot mass welfare be left entirely to the markets ? There is a built-in tension between markets and democracy. Markets do not work on a one-person-one-vote principle as democracies do. What one gets out of the market place depends on one’s endowments, skills, purchasing power and the forces of demand and supply. Markets reward individual initiative and skill, and may also lift many from the bottom rungs of society, but some people never get the opportunity to develop skills that markets demand; they are simply too poor and too handicapped; or skill formation takes too long. By creating jobs, markets may be able to help even unskilled people, but capitalism has always witnessed bursts of unemployment."
+   },
+   "options_normalized": {
+    "a": "DIDLHRSSX",
+    "b": "BIDNHTSSX",
+    "c": "BIDLHTSSx",
+    "d": "DGFLIRUQZ BXC-B-GYLI (35- At which one of the following times, do the hour hand and the minute hand of the clock make an angle of 180° with each other ? In an objective type test of 90 questions, 5 marks are allotted for every correct answer and 2 marks are deducted for every wrong answer. After attempting all the 90 questions, a student got a total of 387 marks. What is the number of incorrect responses ? Consider the following addition problem : 3P + 4P + PP + PP = RQ2; where P, Q andR are different digits. What is the arithmetic mean of all such possible sums ? Consider the following multiplication problem : (PQ) x 3=RQQ, where P, Q and R are different digits and R = 0. What is the value of (P+ R) + Q? Ch a: (Hh) 2 (C225 insufficient data Directions for the following 2 (two) items : Read the following two passages and answer th items that follow. Your answers to these items shoul be based on the passages only. Passage - 1 Can a democracy avoid being a welfare state for long ? Why cannot mass welfare be left entirely to the markets ? There is a built-in tension between markets and democracy. Markets do not work on a one-person-one-vote principle as democracies do. What one gets out of the market place depends on one’s endowments, skills, purchasing power and the forces of demand and supply. Markets reward individual initiative and skill, and may also lift many from the bottom rungs of society, but some people never get the opportunity to develop skills that markets demand; they are simply too poor and too handicapped; or skill formation takes too long. By creating jobs, markets may be able to help even unskilled people, but capitalism has always witnessed bursts of unemployment."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q058",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 58,
+   "text_ocr": "In an objective type test of 90 questions, } 5 marks are allotted for every correct answer and 2 marks are deducted for every wrong , answer. After attempting all the 90 questions, a student got a total of 387 marks. What is the number of incorrect responses ? } : (a) 9",
+   "text_normalized": "In an objective type test of 90 questions, } 5 marks are allotted for every correct answer and 2 marks are deducted for every wrong , answer. After attempting all the 90 questions, a student got a total of 387 marks. What is the number of incorrect responses ? } : (a) 9",
+   "options_ocr": {
+    "a": "138",
+    "b": "27",
+    "c": "43"
+   },
+   "options_normalized": {
+    "a": "138",
+    "b": "27",
+    "c": "43"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm6"
+   ],
+   "flags": [
+    "single_ocr_pass",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q059",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 59,
+   "text_ocr": "Consider the following addition problem : 3P + 4P + PP + PP = RQ2; where P, Q andR are different digits. What is the arithmetic mean of all such possible sums ?",
+   "text_normalized": "Consider the following addition problem : 3P + 4P + PP + PP = RQ2; where P, Q andR are different digits. What is the arithmetic mean of all such possible sums ?",
+   "options_ocr": {
+    "a": "102",
+    "b": "- 120",
+    "c": "202",
+    "d": "220"
+   },
+   "options_normalized": {
+    "a": "102",
+    "b": "- 120",
+    "c": "202",
+    "d": "220"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm6"
+   ],
+   "flags": [
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q060",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 60,
+   "text_ocr": "Consider the following multiplication problem : (PQ) x 3=RQQ, where P, Q and R are different digits and R = 0. What is the value of (P+ R) + Q? ym",
+   "text_normalized": "Consider the following multiplication problem : (PQ) x 3=RQQ, where P, Q and R are different digits and R = 0. What is the value of (P+ R) + Q? ym",
+   "options_ocr": {
+    "a": "2 qs",
+    "b": "Cannot be determined due to insufficient data -A) Directions for the following 2 (two) items : : Read the following two passages and answer th items that follow. Your answers to these items shoul be based on the passages only. Passage - 1 Can a democracy avoid being a welfare state for long ? Why cannot mass welfare be left entirely to the markets ? There is a built-in tension between markets and democracy. Markets do not work on a one-person-one-vote principle as democracies do. What one gets out of the market place depends on one’s endowments, skills, purchasing power and the forces of demand and supply. Markets reward individual initiative and skill, and may also lift many from the bottom rungs of society, but some people never get the opportunity to develop skills that markets demand; they are simply too poor and too handicapped; or skill formation takes too long. By creating jobs, markets may be able to help even unskilled people, but capitalism has always witnessed bursts of unemployment."
+   },
+   "options_normalized": {
+    "a": "2 qs",
+    "b": "Cannot be determined due to insufficient data -A) Directions for the following 2 (two) items : : Read the following two passages and answer th items that follow. Your answers to these items shoul be based on the passages only. Passage - 1 Can a democracy avoid being a welfare state for long ? Why cannot mass welfare be left entirely to the markets ? There is a built-in tension between markets and democracy. Markets do not work on a one-person-one-vote principle as democracies do. What one gets out of the market place depends on one’s endowments, skills, purchasing power and the forces of demand and supply. Markets reward individual initiative and skill, and may also lift many from the bottom rungs of society, but some people never get the opportunity to develop skills that markets demand; they are simply too poor and too handicapped; or skill formation takes too long. By creating jobs, markets may be able to help even unskilled people, but capitalism has always witnessed bursts of unemployment."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm6"
+   ],
+   "flags": [
+    "single_ocr_pass",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q061",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 61,
+   "text_ocr": "With reference to the above passage, the following assumptions have been made : 1. Modern democracies rely on the marke: forces to enable them to be welfare states. 2. Markets ensure sufficient economic growth necessary for democracies to be effective. 3. Government programmes are needed fo1 those left behind in economic growth. Which of the above assumptions _ is/are valid ?",
+   "text_normalized": "With reference to the above passage, the following assumptions have been made : 1. Modern democracies rely on the marke: forces to enable them to be welfare states. 2. Markets ensure sufficient economic growth necessary for democracies to be effective. 3. Government programmes are needed fo1 those left behind in economic growth. Which of the above assumptions _ is/are valid ?",
+   "options_ocr": {
+    "a": "land 3 only the expectations of children and parents. , ,",
+    "b": "3only does give time for development of personality and skills.",
+    "c": "2and 8 only citizens should be the responsibility of the education system.",
+    "d": "1,2and3 BXC-B-GYLI (37 Passage - 2 In our schools; we teach our children all that is there to know about physics, maths and history and what-have-you. But do we teach them about the bitter caste divide that plagues the country, about the spectre of famine that stalks large parts of our land, about gender sensitivity, about the possibility of atheism as a choice, etc. ? Equally important, do we teach them to ask questions, or do we teach them only to passively receive our wisdom ? From the cocooned world of school, suddenly, the adolescent finds himself/herself in the unfettered © world of university. Here he/she is swept up in a turmoil of ideas, influences and ideologies. For someone who has been discouraged from asking questions and forming an opinion, this transition can be painful. 162. Which one of the following statements best reflects the central idea of the passage given above ? order demands societal and life-coping skills in addition to academic content. oe"
+   },
+   "options_normalized": {
+    "a": "land 3 only the expectations of children and parents. , ,",
+    "b": "3only does give time for development of personality and skills.",
+    "c": "2and 8 only citizens should be the responsibility of the education system.",
+    "d": "1,2and3 BXC-B-GYLI (37 Passage - 2 In our schools; we teach our children all that is there to know about physics, maths and history and what-have-you. But do we teach them about the bitter caste divide that plagues the country, about the spectre of famine that stalks large parts of our land, about gender sensitivity, about the possibility of atheism as a choice, etc. ? Equally important, do we teach them to ask questions, or do we teach them only to passively receive our wisdom ? From the cocooned world of school, suddenly, the adolescent finds himself/herself in the unfettered © world of university. Here he/she is swept up in a turmoil of ideas, influences and ideologies. For someone who has been discouraged from asking questions and forming an opinion, this transition can be painful. 162. Which one of the following statements best reflects the central idea of the passage given above ? order demands societal and life-coping skills in addition to academic content. oe"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q063",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 63,
+   "text_ocr": "There are three points P, Q and R on straight line such that PQ: QR =3:5.Ifn the number of possible values of PQ : PR, thx what is n equal to ?",
+   "text_normalized": "There are three points P, Q and R on straight line such that PQ: QR =3:5.Ifn the number of possible values of PQ : PR, thx what is n equal to ?",
+   "options_ocr": {
+    "a": "1",
+    "b": "2",
+    "c": "anz6",
+    "d": "4"
+   },
+   "options_normalized": {
+    "a": "1",
+    "b": "2",
+    "c": "anz6",
+    "d": "4"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q064",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 64,
+   "text_ocr": "Ona chess board, in how many different wa can 6 consecutive squares be chosen on tl diagonals along a straight path ? (qo 4",
+   "text_normalized": "Ona chess board, in how many different wa can 6 consecutive squares be chosen on tl diagonals along a straight path ? (qo 4",
+   "options_ocr": {
+    "a": "6 (6)28",
+    "b": "-;: 12"
+   },
+   "options_normalized": {
+    "a": "6 (6)28",
+    "b": "-;: 12"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q065",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 65,
+   "text_ocr": "In the series _b_a_ba_b_abab_aab; fill in tl six blanks ( _ ) using one of the following give four choices such that the series follows specific order.",
+   "text_normalized": "In the series _b_a_ba_b_abab_aab; fill in tl six blanks ( _ ) using one of the following give four choices such that the series follows specific order.",
+   "options_ocr": {
+    "a": "bababa",
+    "b": "baabba",
+    "c": "bbaabb",
+    "d": "ababab"
+   },
+   "options_normalized": {
+    "a": "bababa",
+    "b": "baabba",
+    "c": "bbaabb",
+    "d": "ababab"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q066",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 66,
+   "text_ocr": "Using 2, 2, 3, 3, 3 as digits, how many distin numbers greater than 30000 can be formed ?",
+   "text_normalized": "Using 2, 2, 3, 3, 3 as digits, how many distin numbers greater than 30000 can be formed ?",
+   "options_ocr": {
+    "a": "3",
+    "b": "6 (eye @",
+    "c": "AZ,"
+   },
+   "options_normalized": {
+    "a": "3",
+    "b": "6 (eye @",
+    "c": "AZ,"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_c",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q067",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 67,
+   "text_ocr": "Consider the following statements : : 1. The sum of 5 consecutive integers can k 100. iz. The product of three consecutive naturs numbers can be equal to their sum. Which of the above statements is/ar correct ?",
+   "text_normalized": "Consider the following statements : : 1. The sum of 5 consecutive integers can k 100. iz. The product of three consecutive naturs numbers can be equal to their sum. Which of the above statements is/ar correct ?",
+   "options_ocr": {
+    "a": "lonly",
+    "b": "2only",
+    "c": "Both 1 and 2 és (d) 1000000 1e",
+    "d": "Neither 1 nor 2 BXC-B-GYLI (3 a|68. A cubical vessel of side 1 m is filled completely is with water. How many millilitres of water on is contained in it (neglect thickness of the vessel) ?"
+   },
+   "options_normalized": {
+    "a": "lonly",
+    "b": "2only",
+    "c": "Both 1 and 2 és (d) 1000000 1e",
+    "d": "Neither 1 nor 2 BXC-B-GYLI (3 a|68. A cubical vessel of side 1 m is filled completely is with water. How many millilitres of water on is contained in it (neglect thickness of the vessel) ?"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q069",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 69,
+   "text_ocr": "There are 6 persons arranged in a row. Another person has to shake hands with 3 of them so that he should not shake hands with two consecutive persons. In how many distinct 1e possible combinations can the handshakes mn. take place ? a",
+   "text_normalized": "There are 6 persons arranged in a row. Another person has to shake hands with 3 of them so that he should not shake hands with two consecutive persons. In how many distinct 1e possible combinations can the handshakes mn. take place ? a",
+   "options_ocr": {
+    "a": "3",
+    "b": "4 (C55",
+    "c": "6 4H"
+   },
+   "options_normalized": {
+    "a": "3",
+    "b": "4 (C55",
+    "c": "6 4H"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q070",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 70,
+   "text_ocr": "An amount of money was distributed among A, B and C in the ratio p: q:r. Consider the following statements : 1.. A gets the maximum share if p is greater than (q +r). e 2. C gets the minimum share if r is less than (p + q). ul Which of the above statements is/are correct ? e",
+   "text_normalized": "An amount of money was distributed among A, B and C in the ratio p: q:r. Consider the following statements : 1.. A gets the maximum share if p is greater than (q +r). e 2. C gets the minimum share if r is less than (p + q). ul Which of the above statements is/are correct ? e",
+   "options_ocr": {
+    "a": "lonly",
+    "b": "2only",
+    "c": "Bothland 2",
+    "d": "Neither 1 nor 2 9-A) Directions for the following 3 (three) items: Read the following two passages and answer th items that follow. Your answers to these items shoulc be based on the passages only. Passage - 1 Medieval merchants risked the hazards of the Silk Road to reach the markets of China; 5 century sailed Portuguese caravels in the 1 beyond the bounds of the known world, searching less for knowledge than for gold and spices. Historically, the driver for opening frontiers has always been the search for resources. Science and curiosity are weaker drivers. The only way to open up space, whether the space of solar system or interstellar space is to create an economic engine and that engine is resource extraction."
+   },
+   "options_normalized": {
+    "a": "lonly",
+    "b": "2only",
+    "c": "Bothland 2",
+    "d": "Neither 1 nor 2 9-A) Directions for the following 3 (three) items: Read the following two passages and answer th items that follow. Your answers to these items shoulc be based on the passages only. Passage - 1 Medieval merchants risked the hazards of the Silk Road to reach the markets of China; 5 century sailed Portuguese caravels in the 1 beyond the bounds of the known world, searching less for knowledge than for gold and spices. Historically, the driver for opening frontiers has always been the search for resources. Science and curiosity are weaker drivers. The only way to open up space, whether the space of solar system or interstellar space is to create an economic engine and that engine is resource extraction."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q071",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 71,
+   "text_ocr": "Which one of the following statements bes sums up the passage given above ?",
+   "text_normalized": "Which one of the following statements bes sums up the passage given above ?",
+   "options_ocr": {
+    "a": "Wealth generation is the primary motiv for any human endeavour.",
+    "b": "Space, whether space in solar system o interstellar space, will govern our futur economy.",
+    "c": "Human beings are motivated to explor new frontiers principally by economi considerations.",
+    "d": "Wealth generation is based on th risk-taking behaviour of some men. BXC-B-GYLI (4 Passage —- 2 s most people would agree that telling deliberate lies is wrong, except perhaps in certain special situations where more harm will be done by telling the truth. Even the most truthful people probably tell a good many more lies that might be regarded as semantic lies; their use of words contains some measure of falsehood, more or less deliberate.”"
+   },
+   "options_normalized": {
+    "a": "Wealth generation is the primary motiv for any human endeavour.",
+    "b": "Space, whether space in solar system o interstellar space, will govern our futur economy.",
+    "c": "Human beings are motivated to explor new frontiers principally by economi considerations.",
+    "d": "Wealth generation is based on th risk-taking behaviour of some men. BXC-B-GYLI (4 Passage —- 2 s most people would agree that telling deliberate lies is wrong, except perhaps in certain special situations where more harm will be done by telling the truth. Even the most truthful people probably tell a good many more lies that might be regarded as semantic lies; their use of words contains some measure of falsehood, more or less deliberate.”"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q072",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 72,
+   "text_ocr": "The idea which the first part of the passage mentions is",
+   "text_normalized": "The idea which the first part of the passage mentions is",
+   "options_ocr": {
+    "a": "agreement about telling lies. e . (b) Intentional mixing up of truth with the false",
+    "b": "disagreement about telling lies.",
+    "c": "disagreement about telling the truth. e",
+    "d": "disagreement about the harm in telling . the truth. '!173. Which one of the following habits is found more often in good people ? 1-A)"
+   },
+   "options_normalized": {
+    "a": "agreement about telling lies. e . (b) Intentional mixing up of truth with the false",
+    "b": "disagreement about telling lies.",
+    "c": "disagreement about telling the truth. e",
+    "d": "disagreement about the harm in telling . the truth. '!173. Which one of the following habits is found more often in good people ? 1-A)"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q074",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 74,
+   "text_ocr": "A’ pie diagram shows the _percentag distribution of proteins, water and other dr elements in the human body. Given tha proteins correspond to 16% and _ wate corresponds to 70%. If both proteins and th other dry elements correspond to p%, the what is the central angle of the secto representing p on the pie diagram ?",
+   "text_normalized": "A’ pie diagram shows the _percentag distribution of proteins, water and other dr elements in the human body. Given tha proteins correspond to 16% and _ wate corresponds to 70%. If both proteins and th other dry elements correspond to p%, the what is the central angle of the secto representing p on the pie diagram ?",
+   "options_ocr": {
+    "a": "54°",
+    "b": "96°",
+    "c": "108°",
+    "d": "120°"
+   },
+   "options_normalized": {
+    "a": "54°",
+    "b": "96°",
+    "c": "108°",
+    "d": "120°"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q075",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 75,
+   "text_ocr": "Joseph visits the club on every 5th day, Hars! visits on every 24‘ day, while Sumit visits 01 every 9\" day. If all three of them met at th club on a Sunday, then on which day will al three of them meet again ?",
+   "text_normalized": "Joseph visits the club on every 5th day, Hars! visits on every 24‘ day, while Sumit visits 01 every 9\" day. If all three of them met at th club on a Sunday, then on which day will al three of them meet again ?",
+   "options_ocr": {
+    "a": "Monday",
+    "b": "Wednesday",
+    "c": "Thursday",
+    "d": "Sunday"
+   },
+   "options_normalized": {
+    "a": "Monday",
+    "b": "Wednesday",
+    "c": "Thursday",
+    "d": "Sunday"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q076",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 76,
+   "text_ocr": "The difference between a 2-digit number anc the number obtained by interchanging ths positions of the digits is 54. Consider the following statements : ie The sum of the two digits of the numbe: can be determined only if the product o the two digits is known. 2. The difference between the two digits o: the number can be determined. .. Which of the above statements is/are correct ?",
+   "text_normalized": "The difference between a 2-digit number anc the number obtained by interchanging ths positions of the digits is 54. Consider the following statements : ie The sum of the two digits of the numbe: can be determined only if the product o the two digits is known. 2. The difference between the two digits o: the number can be determined. .. Which of the above statements is/are correct ?",
+   "options_ocr": {
+    "a": "lonly",
+    "b": "2only",
+    "c": "Both1and2",
+    "d": "Neither 1 nor 2 BXC-B-GYLI (4: e|77. X said to Y, “At the time of your birth I was y twice as old as you are at present.” If the t present age of X is 42 years, then consider the m following statements : - A 8 years ago, the age of X was five times . the age of Y. ‘: 2. After 14 years, the age of X would be two times the age of Y. Which of the above statements is/are correct ? 1 ,|78. If the price of an article is decreased by 20% > and then the new price is increased by 25%, 1 then what is the net change in the price ? insufficient data"
+   },
+   "options_normalized": {
+    "a": "lonly",
+    "b": "2only",
+    "c": "Both1and2",
+    "d": "Neither 1 nor 2 BXC-B-GYLI (4: e|77. X said to Y, “At the time of your birth I was y twice as old as you are at present.” If the t present age of X is 42 years, then consider the m following statements : - A 8 years ago, the age of X was five times . the age of Y. ‘: 2. After 14 years, the age of X would be two times the age of Y. Which of the above statements is/are correct ? 1 ,|78. If the price of an article is decreased by 20% > and then the new price is increased by 25%, 1 then what is the net change in the price ? insufficient data"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2021-P-CSAT-Q079",
+   "year": 2021,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 79,
+   "text_ocr": "When a certain number is multiplied by 7, the 1 product entirely comprises ones only (1111...). 5 What is the smallest such number ?",
+   "text_normalized": "When a certain number is multiplied by 7, the 1 product entirely comprises ones only (1111...). 5 What is the smallest such number ?",
+   "options_ocr": {
+    "a": "157138",
+    "b": "15723 P (c) 15783 f (d) 15873 f}80. A man completes 7/8 of a job in 21 days. How many more days will it take him to finish the job if quantum of work is further increased by 50% ?",
+    "c": "24 (dq) 15 oR)",
+    "d": "21"
+   },
+   "options_normalized": {
+    "a": "157138",
+    "b": "15723 P (c) 15783 f (d) 15873 f}80. A man completes 7/8 of a job in 21 days. How many more days will it take him to finish the job if quantum of work is further increased by 50% ?",
+    "c": "24 (dq) 15 oR)",
+    "d": "21"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-ii-9-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_c"
+   ],
+   "status": "ocr_unverified"
+  }
+ ]
+}

@@ -1,0 +1,2900 @@
+{
+ "expected": 80,
+ "found": 79,
+ "missing": [
+  5
+ ],
+ "validator_passed": false,
+ "questions": [
+  {
+   "qid": "2017-P-CSAT-Q001",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 1,
+   "text_ocr": "What does the above passage imply?",
+   "text_normalized": "What does the above passage imply?",
+   "options_ocr": {
+    "a": "Resource-based conflicts are always politically motivated.",
+    "b": "There are no political solutions to resolve environmental and resource- based conflicts.",
+    "c": "Environmental issues contribute to resource stresses and political conflict.",
+    "d": "Political conflict based on identity or ideology cannot be resolved. Passage—2 4 The man who is perpetually hesitating which of the two things he will do first, will do neither. The man who resolves, but suffers his resolution to be changed by the first counter- suggestion of a friend—who fluctuates from opinion to opinion and veers from plan to plan—can never accomplish anything. He will at best be stationary and probably retrograde in all. It is only the man who first consults wisely, then resolves firmly and then executes his purpose with inflexible perseverance, undismayed by those petty difficulties which AMC-D-CLYS/71A daunt a weaker spirit—that can advance to eminence in any line."
+   },
+   "options_normalized": {
+    "a": "Resource-based conflicts are always politically motivated.",
+    "b": "There are no political solutions to resolve environmental and resource- based conflicts.",
+    "c": "Environmental issues contribute to resource stresses and political conflict.",
+    "d": "Political conflict based on identity or ideology cannot be resolved. Passage—2 4 The man who is perpetually hesitating which of the two things he will do first, will do neither. The man who resolves, but suffers his resolution to be changed by the first counter- suggestion of a friend—who fluctuates from opinion to opinion and veers from plan to plan—can never accomplish anything. He will at best be stationary and probably retrograde in all. It is only the man who first consults wisely, then resolves firmly and then executes his purpose with inflexible perseverance, undismayed by those petty difficulties which"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q002",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 2,
+   "text_ocr": "The keynote that seems to be emerging from the passage is that :",
+   "text_normalized": "The keynote that seems to be emerging from the passage is that :",
+   "options_ocr": {
+    "a": "we should first consult wisely and then resolve firmly",
+    "b": "we should reject suggestions of friends and remain unchanged",
+    "c": "we should always remain broad- minded",
+    "d": "we should be resolute and achievement-oriented Passage—3 : During the summer in the Arctic Ocean, sea ice has been melting earlier and faster, and the winter freeze has been coming later. In the last three decades, the extent of summer ice has declined by about 30 per cent. The lengthening period of summer melt threatens to undermine the whole Arctic food web, atop which stand polar bears."
+   },
+   "options_normalized": {
+    "a": "we should first consult wisely and then resolve firmly",
+    "b": "we should reject suggestions of friends and remain unchanged",
+    "c": "we should always remain broad- minded",
+    "d": "we should be resolute and achievement-oriented Passage—3 : During the summer in the Arctic Ocean, sea ice has been melting earlier and faster, and the winter freeze has been coming later. In the last three decades, the extent of summer ice has declined by about 30 per cent. The lengthening period of summer melt threatens to undermine the whole Arctic food web, atop which stand polar bears."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q003",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 3,
+   "text_ocr": "Which among the following is the most crucial message conveyed by the above passage?",
+   "text_normalized": "Which among the following is the most crucial message conveyed by the above passage?",
+   "options_ocr": {
+    "a": "Climate change has caused Arctic summer to be short but temperature to be high.",
+    "b": "Polar bears can be shifted to South Pole to ensure their survival.",
+    "c": "Without the presence of polar bears, the food chains in Arctic region will disappear. u (d) Climate change poses a threat to _ the survival of polar bears. [ P.T.O. Passage—4 Why do people prefer open defecation and not want toilets or, if they have them, only use them sometimes? Recent research has shown two critical elements : ideas of purity and pollution, and not wanting pits or septic tanks to fill because they have to be emptied. These are the issues that nobody wants to talk about, but if we want to eradicate the practice of open defecation, they have to be confronted and dealt properly."
+   },
+   "options_normalized": {
+    "a": "Climate change has caused Arctic summer to be short but temperature to be high.",
+    "b": "Polar bears can be shifted to South Pole to ensure their survival.",
+    "c": "Without the presence of polar bears, the food chains in Arctic region will disappear. u (d) Climate change poses a threat to _ the survival of polar bears."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q004",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 4,
+   "text_ocr": "Which among the following is the most . crucial message conveyed by the above passage? , (a) The ideas of purity and pollution are so deep-rooted that they cannot be removed from the minds of the people.",
+   "text_normalized": "Which among the following is the most . crucial message conveyed by the above passage? , (a) The ideas of purity and pollution are so deep-rooted that they cannot be removed from the minds of the people.",
+   "options_ocr": {
+    "a": "People have to perceive toilet use and pit-emptying as clean and not polluting. capital under the present circumstances. Passage—6 By 2020, when the global economy is expected to run short of 56 million young people, India, with its youth surplus of 47 million, could fill the gap. It is in this context that labour reforms are often cited as the way to unlock double-digit growth in India. In 2014, India’s labour force was estimated to be about 40 per cent of the population, but 93 per cent of this force was in unorganized sector. Over the last decade, the compound annual growth rate (CAGR) of employment has slowed to 0:S per cent, with about 14 million jobs created > [P:m:0: during last year when the labour force increased by about 15 million.",
+    "b": "People cannot change their old habits. : (ad) People have neither civic sense nor sense of privacy. Passage—5 In the last two decades, the world’s gross domestic product (GDP) has increased by 50 per cent, whereas inclusive wealth has incrcascd by a mere 6 per cent. In recent decades, GDP-driven economic performance has only harmed inclusive wealth like human capital; and natural capital like forests, land AMC-D-CLYS/71A | and water. While the world’s human capital which stands at 57 per cent of total inclusive wealth grew by only 8 per cent, the natural capital which is 23 per cent of total inclusive wealth declined by 30 per cent worldwide in the last two decades. ; S. Which of the following is the most crucial inference from the above passage?",
+    "c": "More emphasis should be laid on the development of natural capital. the countries of the world is not satisfactory.",
+    "d": "The growth driven by GDP only is neither desirable nor sustainable."
+   },
+   "options_normalized": {
+    "a": "People have to perceive toilet use and pit-emptying as clean and not polluting. capital under the present circumstances. Passage—6 By 2020, when the global economy is expected to run short of 56 million young people, India, with its youth surplus of 47 million, could fill the gap. It is in this context that labour reforms are often cited as the way to unlock double-digit growth in India. In 2014, India’s labour force was estimated to be about 40 per cent of the population, but 93 per cent of this force was in unorganized sector. Over the last decade, the compound annual growth rate (CAGR) of employment has slowed to 0:S per cent, with about 14 million jobs created > [P:m:0: during last year when the labour force increased by about 15 million.",
+    "b": "People cannot change their old habits. : (ad) People have neither civic sense nor sense of privacy. Passage—5 In the last two decades, the world’s gross domestic product (GDP) has increased by 50 per cent, whereas inclusive wealth has incrcascd by a mere 6 per cent. In recent decades, GDP-driven economic performance has only harmed inclusive wealth like human capital; and natural capital like forests, land",
+    "c": "More emphasis should be laid on the development of natural capital. the countries of the world is not satisfactory.",
+    "d": "The growth driven by GDP only is neither desirable nor sustainable."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_c"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q006",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 6,
+   "text_ocr": "Which of the following is the most rational inference from the above passage?",
+   "text_normalized": "Which of the following is the most rational inference from the above passage?",
+   "options_ocr": {
+    "a": "India must control its population growth so as to reduce its unemployment rate.",
+    "b": "Labour reforms are required in India to make optimum use of its vast labour force productively.",
+    "c": "India is poised to achieve the double-digit growth very soon.",
+    "d": "India is capable of supplying the skilled young people to other countries. Passage—7 The very first lesson that should be taught to us when we are old enough to understand it, is that complete freedom from the. obligation to work is unnatural, and ought to be illegal, as we can escape our share of the burden of work only by throwing it on someone else’s shoulders. Nature ordains that the human race shall perish of famine if it stops working, We cannot escape from this tyranny. The question we have to settle is how much leisure we can afford to allow ourselves."
+   },
+   "options_normalized": {
+    "a": "India must control its population growth so as to reduce its unemployment rate.",
+    "b": "Labour reforms are required in India to make optimum use of its vast labour force productively.",
+    "c": "India is poised to achieve the double-digit growth very soon.",
+    "d": "India is capable of supplying the skilled young people to other countries. Passage—7 The very first lesson that should be taught to us when we are old enough to understand it, is that complete freedom from the. obligation to work is unnatural, and ought to be illegal, as we can escape our share of the burden of work only by throwing it on someone else’s shoulders. Nature ordains that the human race shall perish of famine if it stops working, We cannot escape from this tyranny. The question we have to settle is how much leisure we can afford to allow ourselves."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q007",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 7,
+   "text_ocr": "The main idea of the passage is that",
+   "text_normalized": "The main idea of the passage is that",
+   "options_ocr": {
+    "a": "it is essential for human beings to work",
+    "b": "there should be a balance between work and leisure",
+    "c": "working is a tyranny which we have to face",
+    "d": "human’s understanding of the nature of work is essential AMC-D-CLYS/71A Passage—8 There is no harm in cultivating habits so long as they are not injurious. Indeed, most of us are little more than bundle of habits. Take away our habits and the residuum would hardly be worth bothering about. We could not get on without them. They simplify the mechanism of life. They enable us to do a multitude of things automatically, which, if we had to give fresh and original thought to them each time, would make existence an impossible confusion."
+   },
+   "options_normalized": {
+    "a": "it is essential for human beings to work",
+    "b": "there should be a balance between work and leisure",
+    "c": "working is a tyranny which we have to face",
+    "d": "human’s understanding of the nature of work is essential"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q008",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 8,
+   "text_ocr": "The author suggests that habits",
+   "text_normalized": "The author suggests that habits",
+   "options_ocr": {
+    "a": "tend to make our lives difficult",
+    "b": "add precision to our lives",
+    "c": "make it easier for us to live",
+    "d": "tend to mechanize our lives Directions for the following 2 (two) items : Consider the given information and answer the two items that follow, No supporters of ‘party X’, who knew Z and supported his campaign strategy, agreed for the alliance with ‘party Y’; but some of them had friends in ‘party Y’."
+   },
+   "options_normalized": {
+    "a": "tend to make our lives difficult",
+    "b": "add precision to our lives",
+    "c": "make it easier for us to live",
+    "d": "tend to mechanize our lives Directions for the following 2 (two) items : Consider the given information and answer the two items that follow, No supporters of ‘party X’, who knew Z and supported his campaign strategy, agreed for the alliance with ‘party Y’; but some of them had friends in ‘party Y’."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q009",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 9,
+   "text_ocr": "With reference to the above information, which one among the following statements must be true?",
+   "text_normalized": "With reference to the above information, which one among the following statements must be true?",
+   "options_ocr": {
+    "a": "Some supporters of ‘party Y’ did not agree for the alliance with the ‘party x,",
+    "b": "There is at least one supporter of ‘party Y’ who knew some supporters of ‘party X’ as a friend.",
+    "c": "No supporters of ‘party xX’ supported Z’s campaign strategy.",
+    "d": "No supporters of ‘party X’ knew Z. [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Some supporters of ‘party Y’ did not agree for the alliance with the ‘party x,",
+    "b": "There is at least one supporter of ‘party Y’ who knew some supporters of ‘party X’ as a friend.",
+    "c": "No supporters of ‘party xX’ supported Z’s campaign strategy.",
+    "d": "No supporters of ‘party X’ knew Z."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q010",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 10,
+   "text_ocr": "With reference to the above information, consider the following statements : 1. Some supporters of ‘party X\" knew Z. = z 2. Some supporters of ‘party xX’, who opposed Z’s campaign strategy, knew Z. 3. No supporters of ‘party 4X’ supported Z’s campaign strategy. Which of the statements given above is/are not correct?",
+   "text_normalized": "With reference to the above information, consider the following statements : 1. Some supporters of ‘party X\" knew Z. = z 2. Some supporters of ‘party xX’, who opposed Z’s campaign strategy, knew Z. 3. No supporters of ‘party 4X’ supported Z’s campaign strategy. Which of the statements given above is/are not correct?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "3 only",
+    "d": "1, 2 and 3"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "3 only",
+    "d": "1, 2 and 3"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q011",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 11,
+   "text_ocr": "If second and fourth Saturdays and all the Sundays are taken as only holidays for an office, what would be the minimum number of possible working days of any month of any year?",
+   "text_normalized": "If second and fourth Saturdays and all the Sundays are taken as only holidays for an office, what would be the minimum number of possible working days of any month of any year?",
+   "options_ocr": {
+    "a": "23",
+    "b": "22",
+    "c": "21",
+    "d": "20"
+   },
+   "options_normalized": {
+    "a": "23",
+    "b": "22",
+    "c": "21",
+    "d": "20"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q012",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 12,
+   "text_ocr": "If there is a policy that 1/3rd of a population of a community has migrated every year from one place to some other place, what is. the leftover population of that community after the sixth year, if there is no further growth in the population during this period?",
+   "text_normalized": "If there is a policy that 1/3rd of a population of a community has migrated every year from one place to some other place, what is. the leftover population of that community after the sixth year, if there is no further growth in the population during this period?",
+   "options_ocr": {
+    "a": "16/243rd part of the population",
+    "b": "32/243rd part of the population AMC-=D-CLYS/71A",
+    "c": "32/729th part of the population’",
+    "d": "64/729th part of the population"
+   },
+   "options_normalized": {
+    "a": "16/243rd part of the population",
+    "b": "32/243rd part of the population AMC-=D-CLYS/71A",
+    "c": "32/729th part of the population’",
+    "d": "64/729th part of the population"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q013",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 13,
+   "text_ocr": "Four tests—Physics, Chemistry, Mathe- matics and Biology arc to be conducted on four consecutive days, not necessarily in the same order. The Physics test is held before the test which is conducted after Biology. Chemistry is conducted exactly after two tests are held. Which is the last test held?",
+   "text_normalized": "Four tests—Physics, Chemistry, Mathe- matics and Biology arc to be conducted on four consecutive days, not necessarily in the same order. The Physics test is held before the test which is conducted after Biology. Chemistry is conducted exactly after two tests are held. Which is the last test held?",
+   "options_ocr": {
+    "a": "Physics",
+    "b": "Biology",
+    "c": "Mathematics",
+    "d": "Chemistry"
+   },
+   "options_normalized": {
+    "a": "Physics",
+    "b": "Biology",
+    "c": "Mathematics",
+    "d": "Chemistry"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q014",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 14,
+   "text_ocr": "The sum of ineurue of A aud Bis invre than that of C and D taken together. The sum of income of A and C is the same as that of Band D taken together. Moreover, A earns half as much as the sum of the income of B and D. Whose income is the highest?",
+   "text_normalized": "The sum of ineurue of A aud Bis invre than that of C and D taken together. The sum of income of A and C is the same as that of Band D taken together. Moreover, A earns half as much as the sum of the income of B and D. Whose income is the highest?",
+   "options_ocr": {
+    "a": "A",
+    "b": "B",
+    "c": "C",
+    "d": "D [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "A",
+    "b": "B",
+    "c": "C",
+    "d": "D"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q015",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 15,
+   "text_ocr": "Consider the following : Statement ; Good voice is a natural gift but one has to keep practising to improve and excel well in the field of music. Conclusions : I. Natural gifts meed nurluring aid care. II. Even though one’s voice is not good, one can keep practising. Which one of the following is correct in respect of the above statement and conclusions?",
+   "text_normalized": "Consider the following : Statement ; Good voice is a natural gift but one has to keep practising to improve and excel well in the field of music. Conclusions : I. Natural gifts meed nurluring aid care. II. Even though one’s voice is not good, one can keep practising. Which one of the following is correct in respect of the above statement and conclusions?",
+   "options_ocr": {
+    "a": "Only conclusion I follows from the statement.",
+    "b": "Only conclusion II follows from the statement.",
+    "c": "Either conclusion I or conclusion II follows from the statement.",
+    "d": "Neither conclusion I nor conclusion II follows from the statement."
+   },
+   "options_normalized": {
+    "a": "Only conclusion I follows from the statement.",
+    "b": "Only conclusion II follows from the statement.",
+    "c": "Either conclusion I or conclusion II follows from the statement.",
+    "d": "Neither conclusion I nor conclusion II follows from the statement."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q016",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 16,
+   "text_ocr": "There are three pillars X, Y and Z of different heights. Three spiders A, DB and C start to climb on these pillars simultaneously. In one chance, A climbs on X by 6cm but slips down 1 cm. Bclimbs on Y by 7 cm but slips down 3cm. C climbs on Z by 65cm but slips down 2cm. If each of them requires 40 chances to reach the top of the pillars, what is the height of the shortest pillar?",
+   "text_normalized": "There are three pillars X, Y and Z of different heights. Three spiders A, DB and C start to climb on these pillars simultaneously. In one chance, A climbs on X by 6cm but slips down 1 cm. Bclimbs on Y by 7 cm but slips down 3cm. C climbs on Z by 65cm but slips down 2cm. If each of them requires 40 chances to reach the top of the pillars, what is the height of the shortest pillar?",
+   "options_ocr": {
+    "a": "161 cm",
+    "b": "163 cm",
+    "c": "182 cm",
+    "d": "210 cm"
+   },
+   "options_normalized": {
+    "a": "161 cm",
+    "b": "163 cm",
+    "c": "182 cm",
+    "d": "210 cm"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q017",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 17,
+   "text_ocr": "“Rights are certain advantageous conditions of social well-being indispensable to the true development of the citizen.” AMC-D-CLYS/71A 11 In the light of this statement, which one of the following is the correct understanding of rights?",
+   "text_normalized": "“Rights are certain advantageous conditions of social well-being indispensable to the true development of the citizen.”",
+   "options_ocr": {
+    "a": "Rights aim at individual good only.",
+    "b": "Rights aim at social good only.",
+    "c": "Rights aim at both individual and social good.",
+    "d": "Rights aim at individual good devoid of social well-being."
+   },
+   "options_normalized": {
+    "a": "Rights aim at individual good only.",
+    "b": "Rights aim at social good only.",
+    "c": "Rights aim at both individual and social good.",
+    "d": "Rights aim at individual good devoid of social well-being."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q018",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 18,
+   "text_ocr": "15 students failed in a class of 52. After removing the names of failed students, a merit order list has been prepared in which the position of Ramesh is 22nd from the top. What is his position from the bottom?",
+   "text_normalized": "15 students failed in a class of 52. After removing the names of failed students, a merit order list has been prepared in which the position of Ramesh is 22nd from the top. What is his position from the bottom?",
+   "options_ocr": {
+    "a": "18th",
+    "b": "17th",
+    "c": "16th",
+    "d": "15th"
+   },
+   "options_normalized": {
+    "a": "18th",
+    "b": "17th",
+    "c": "16th",
+    "d": "15th"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q019",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 19,
+   "text_ocr": "Consider the following : A+B means A is the son of B. A-B means A is the wife of B. What does the expression P+R-Q mean?",
+   "text_normalized": "Consider the following : A+B means A is the son of B. A-B means A is the wife of B. What does the expression P+R-Q mean?",
+   "options_ocr": {
+    "a": "QO is the son of P.",
+    "b": "Qis the wife of P.",
+    "c": "OQ is the father of P. (dq) None of the above"
+   },
+   "options_normalized": {
+    "a": "QO is the son of P.",
+    "b": "Qis the wife of P.",
+    "c": "OQ is the father of P. (dq) None of the above"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q020",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 20,
+   "text_ocr": "Gopal bought a cell phone and sold it to Ram at 10% profit. Then Ram wanted to sell it back to Gopal at 10% loss. What will be Gopal’s position if he agreed?",
+   "text_normalized": "Gopal bought a cell phone and sold it to Ram at 10% profit. Then Ram wanted to sell it back to Gopal at 10% loss. What will be Gopal’s position if he agreed?",
+   "options_ocr": {
+    "a": "Neither loss nor gain",
+    "b": "Loss 1%",
+    "c": "Gain 1%",
+    "d": "Gain 05% { P.T:0. Directions for the following 7 (seven) items : Read the following seven passages and answer the items that follow the passages. Your answers to these items should be based on the passages only. Passage—1 We have hard work ahead. There is no resting for any of us till we redeem our pledge in full, till we make all the people of India what destiny intends them to be. We are citizens ofa great country, on the verge of bold advance, and we have to live up to that high standard. All of us, to whatever religion we may belong, are equally the children of India with equal rights, privileges and obligations. We cannot encourage communalism or narrow- mindedness, for no nation can be great whose people are narrow in thought or action."
+   },
+   "options_normalized": {
+    "a": "Neither loss nor gain",
+    "b": "Loss 1%",
+    "c": "Gain 1%",
+    "d": "Gain 05% { P.T:0. Directions for the following 7 (seven) items : Read the following seven passages and answer the items that follow the passages. Your answers to these items should be based on the passages only. Passage—1 We have hard work ahead. There is no resting for any of us till we redeem our pledge in full, till we make all the people of India what destiny intends them to be. We are citizens ofa great country, on the verge of bold advance, and we have to live up to that high standard. All of us, to whatever religion we may belong, are equally the children of India with equal rights, privileges and obligations. We cannot encourage communalism or narrow- mindedness, for no nation can be great whose people are narrow in thought or action."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q021",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 21,
+   "text_ocr": "The challenge the author of the above passage throws to the public is to achieve",
+   "text_normalized": "The challenge the author of the above passage throws to the public is to achieve",
+   "options_ocr": {
+    "a": "a high standard of living, progress and privileges",
+    "b": "equal privileges, fulfilment of destiny and political tolerance",
+    "c": "spirit of adventure and economic parity (dq) hard work, brotherhood and national unity Passage—2 “The individual, according to Rousseau, puts his person and all his power in common under the supreme direction of the General Will and in AMC-D-CLYS/71A 13 our corporate capacity we receive each member as an indivisible part of the whole.”"
+   },
+   "options_normalized": {
+    "a": "a high standard of living, progress and privileges",
+    "b": "equal privileges, fulfilment of destiny and political tolerance",
+    "c": "spirit of adventure and economic parity (dq) hard work, brotherhood and national unity Passage—2 “The individual, according to Rousseau, puts his person and all his power in common under the supreme direction of the General Will and in"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q022",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 22,
+   "text_ocr": "In the light of the above passage, the nature of General Will is best described as fa) the sum total of the private wills of the individuals",
+   "text_normalized": "In the light of the above passage, the nature of General Will is best described as fa) the sum total of the private wills of the individuals",
+   "options_ocr": {
+    "a": "what is articulated by the elected representatives of the individuals",
+    "b": "the collective good as distinct from private wills of the individuals",
+    "c": "the material interests of the community Passage—3 In a democratic State, where a high degree of political maturity of the people obtains, the conflict between the will of the sovereign law- making body and the organized will of the people seldom occurs."
+   },
+   "options_normalized": {
+    "a": "what is articulated by the elected representatives of the individuals",
+    "b": "the collective good as distinct from private wills of the individuals",
+    "c": "the material interests of the community Passage—3 In a democratic State, where a high degree of political maturity of the people obtains, the conflict between the will of the sovereign law- making body and the organized will of the people seldom occurs."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q023",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 23,
+   "text_ocr": "What does the above passage imply?",
+   "text_normalized": "What does the above passage imply?",
+   "options_ocr": {
+    "a": "In a democracy, force is the main phenomenon in the actual exercise of sovereignty.",
+    "b": "In a mature democracy, force to a great extent is the main phenomenon in the actual exercise of sovereignty.",
+    "c": "Inamature democracy, use of force is irrelevant in the actual exercise of sovereignty. fa) In a mature democracy, force is narrowed down to a marginal phenomenon in the actual exercise of sovereignty. [ P.T:0. Passage—4 A successful democracy depends upon widespread interest and participation in politics, in which voting is an essential part. To deliberately refrain from taking such an interest, and from voting, is a kind of implied atuuichy; it is to refusc one’s political responsibility while enjoying the benefits of a free political society."
+   },
+   "options_normalized": {
+    "a": "In a democracy, force is the main phenomenon in the actual exercise of sovereignty.",
+    "b": "In a mature democracy, force to a great extent is the main phenomenon in the actual exercise of sovereignty.",
+    "c": "Inamature democracy, use of force is irrelevant in the actual exercise of sovereignty. fa) In a mature democracy, force is narrowed down to a marginal phenomenon in the actual exercise of sovereignty."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q024",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 24,
+   "text_ocr": "This passage relates to",
+   "text_normalized": "This passage relates to",
+   "options_ocr": {
+    "a": "duty to vote",
+    "b": "right to vote",
+    "c": "freedom to vote",
+    "d": "right to participate in politics Passage—5 In a free country, the man who reaches the position of leader is usually one of outstanding character and ability. Moreover, it is usually possible to foresee that he will reach such a position, since early in life one can see his qualities of character. But this is not always true in the case of a dictator; often he reaches his position of power through chance, very often through the unhappy state of his country."
+   },
+   "options_normalized": {
+    "a": "duty to vote",
+    "b": "right to vote",
+    "c": "freedom to vote",
+    "d": "right to participate in politics Passage—5 In a free country, the man who reaches the position of leader is usually one of outstanding character and ability. Moreover, it is usually possible to foresee that he will reach such a position, since early in life one can see his qualities of character. But this is not always true in the case of a dictator; often he reaches his position of power through chance, very often through the unhappy state of his country."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q025",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 25,
+   "text_ocr": "The passage seems to suggest that",
+   "text_normalized": "The passage seems to suggest that",
+   "options_ocr": {
+    "a": "a leader foresees his future position",
+    "b": "a leader is chosen only by a free country",
+    "c": "a leader must see that his country is free from despair",
+    "d": "despair in a country sometimes leads to dictatorship Passage—6 The greatest blessing that technological progress has in store for mankind is not, of course, an accumulation of material AMC-D-CLYS/71A LS possessions. The amount of these that can be effectively enjoyed by one individual in one lifetime is not great. But there is not the same narrow limit to the possibilities of the enjoyment of leisure. The gift of leisure may be abused by people who have had no experience of making use of it. Yet the creative use of leisure by a minority in societies has been the mainspring of all human progress beyond the primitive level."
+   },
+   "options_normalized": {
+    "a": "a leader foresees his future position",
+    "b": "a leader is chosen only by a free country",
+    "c": "a leader must see that his country is free from despair",
+    "d": "despair in a country sometimes leads to dictatorship Passage—6 The greatest blessing that technological progress has in store for mankind is not, of course, an accumulation of material"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q026",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 26,
+   "text_ocr": "With reference to the above passage, the following assumptions have been made : 1. People always see the leisure time as a gift and use it for acquiring more material possessions. 2. Use of leisure by some people to produce new and original things has been the chief source of human progress. Which of these assumptions is/are valid? fa) 1 only .",
+   "text_normalized": "With reference to the above passage, the following assumptions have been made : 1. People always see the leisure time as a gift and use it for acquiring more material possessions. 2. Use of leisure by some people to produce new and original things has been the chief source of human progress. Which of these assumptions is/are valid? fa) 1 only .",
+   "options_ocr": {
+    "a": "2 only",
+    "b": "Both 1 and 2",
+    "c": "Neither 1 nor 2 ' Passage—7 There is more than a modicum of truth in the assertion that “a working knowledge of ancient history is necessary to the intelligent interpretation of current events”. But the sage who uttered these words of wisdom might well have added something on the benefits of studying particularly the famous battles of history for the lessons they contain for those of us who lead or aspire to leadership. Such a study will reveal certain qualities and attributes which enabled the winners to win—and certain LS ae [| P.T-O: deficiencies which caused the losers to lose. And the student will see that the same pattern recurs consistently, again and _ again, throughout the centuries."
+   },
+   "options_normalized": {
+    "a": "2 only",
+    "b": "Both 1 and 2",
+    "c": "Neither 1 nor 2 ' Passage—7 There is more than a modicum of truth in the assertion that “a working knowledge of ancient history is necessary to the intelligent interpretation of current events”. But the sage who uttered these words of wisdom might well have added something on the benefits of studying particularly the famous battles of history for the lessons they contain for those of us who lead or aspire to leadership. Such a study will reveal certain qualities and attributes which enabled the winners to win—and certain LS ae [| P.T-O: deficiencies which caused the losers to lose. And the student will see that the same pattern recurs consistently, again and _ again, throughout the centuries."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q027",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 27,
+   "text_ocr": "With reference to the above passage, the following assumptions have been made : 1. A study of the famous battles of history would help us understand the modern warfare. 2. Studying the history is essential for . anyone who aspires to be a leader. Which of these assumptions is/are valid?",
+   "text_normalized": "With reference to the above passage, the following assumptions have been made : 1. A study of the famous battles of history would help us understand the modern warfare. 2. Studying the history is essential for . anyone who aspires to be a leader. Which of these assumptions is/are valid?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2—",
+    "d": "Neither 1 nor 2"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2—",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q028",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 28,
+   "text_ocr": "Suppose the average weight of 9 persons 3 is 50 kg. The average weight of the first 5 persons is 45 kg, whereas the average weight of the last 5 persons is 55 kg. ‘ Then the weight of the 5th person will be",
+   "text_normalized": "Suppose the average weight of 9 persons 3 is 50 kg. The average weight of the first 5 persons is 45 kg, whereas the average weight of the last 5 persons is 55 kg. ‘ Then the weight of the 5th person will be",
+   "options_ocr": {
+    "a": "45 kg",
+    "b": "47°5 kg",
+    "c": "50 kg",
+    "d": "52:5 kg AMC-D-CLYS/71A 7"
+   },
+   "options_normalized": {
+    "a": "45 kg",
+    "b": "47°5 kg",
+    "c": "50 kg",
+    "d": "52:5 kg"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q029",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 29,
+   "text_ocr": "In a group of six women, there are four tennis players, four postgraduates in Sociology, one postgraduate in Commerce and three bank employees. Vimala and Kamla are the bank . employees while Amala and Komala are unemployed. Komala and Nirmala are among the tennis players. Amala, Kamla, Komala and Nirmala are ' postgraduates in Sociology of whom two are bank employees. If Shyamala is a postgraduate in Commerce, who among the following is both a tennis player and a bank employee?",
+   "text_normalized": "In a group of six women, there are four tennis players, four postgraduates in Sociology, one postgraduate in Commerce and three bank employees. Vimala and Kamla are the bank . employees while Amala and Komala are unemployed. Komala and Nirmala are among the tennis players. Amala, Kamla, Komala and Nirmala are ' postgraduates in Sociology of whom two are bank employees. If Shyamala is a postgraduate in Commerce, who among the following is both a tennis player and a bank employee?",
+   "options_ocr": {
+    "a": "Amala",
+    "b": "Komala",
+    "c": "Nirmala",
+    "d": "Shyamala"
+   },
+   "options_normalized": {
+    "a": "Amala",
+    "b": "Komala",
+    "c": "Nirmala",
+    "d": "Shyamala"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q030",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 30,
+   "text_ocr": "P= (40% of A) + (65% of B) and QO = (50% of A)+(50% of B), where A is greater than B, In this context, which of the following statements is correct?",
+   "text_normalized": "P= (40% of A) + (65% of B) and QO = (50% of A)+(50% of B), where A is greater than B, In this context, which of the following statements is correct?",
+   "options_ocr": {
+    "a": "P is greater than Q.",
+    "b": "Q is greater than P.",
+    "c": "P is equal to Q.",
+    "d": "None of the above can be concluded with certainty. 7 > [P.O"
+   },
+   "options_normalized": {
+    "a": "P is greater than Q.",
+    "b": "Q is greater than P.",
+    "c": "P is equal to Q.",
+    "d": "None of the above can be concluded with certainty. 7 > [P.O"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q031",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 31,
+   "text_ocr": "A watch loses 2 minutes in every 24 hours while another watch gains 2 minutes in every 24 hours. At a particular instant, the two watches showed an identical time. Which of the following statements is correct if 24-hour clock is followed?",
+   "text_normalized": "A watch loses 2 minutes in every 24 hours while another watch gains 2 minutes in every 24 hours. At a particular instant, the two watches showed an identical time. Which of the following statements is correct if 24-hour clock is followed?",
+   "options_ocr": {
+    "a": "The two watches show the identical time again on completion of 30 days.",
+    "b": "The two watches show the identical time again on completion of 90 days.",
+    "c": "The two watches show the identical time again on completion of 120 days.",
+    "d": "None of the above statements is correct."
+   },
+   "options_normalized": {
+    "a": "The two watches show the identical time again on completion of 30 days.",
+    "b": "The two watches show the identical time again on completion of 90 days.",
+    "c": "The two watches show the identical time again on completion of 120 days.",
+    "d": "None of the above statements is correct."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q032",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 32,
+   "text_ocr": "In a city, 12% of households earn less than ® 30,000 per year, 6% households earn more than % 2,00,000 per year, . 22% households earn more than ' ? 1,00,000 per year and 990 house- holds earn between * 30,000 and ? 1,00,000 per year. How many . households earn between ® 1,00,000 and ? 2,00,000 per year?",
+   "text_normalized": "In a city, 12% of households earn less than ® 30,000 per year, 6% households earn more than % 2,00,000 per year, . 22% households earn more than ' ? 1,00,000 per year and 990 house- holds earn between * 30,000 and ? 1,00,000 per year. How many . households earn between ® 1,00,000 and ? 2,00,000 per year?",
+   "options_ocr": {
+    "a": "250",
+    "b": "240",
+    "c": "230",
+    "d": "225 AMC-D-CLYS/71A"
+   },
+   "options_normalized": {
+    "a": "250",
+    "b": "240",
+    "c": "230",
+    "d": "225"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q033",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 33,
+   "text_ocr": "Aclock strikes once at 1 o’clock, twice at 2 o’clock and thrice at 3 o’clock, and so on. If it takes 12 seconds to strike at 5 o’clock, what is the time taken by it to strike at 10 o’clock?",
+   "text_normalized": "Aclock strikes once at 1 o’clock, twice at 2 o’clock and thrice at 3 o’clock, and so on. If it takes 12 seconds to strike at 5 o’clock, what is the time taken by it to strike at 10 o’clock?",
+   "options_ocr": {
+    "a": "20 seconds",
+    "b": "24 seconds",
+    "c": "28 seconds",
+    "d": "30 seconds"
+   },
+   "options_normalized": {
+    "a": "20 seconds",
+    "b": "24 seconds",
+    "c": "28 seconds",
+    "d": "30 seconds"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q034",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 34,
+   "text_ocr": "Consider the given statement and the two conclusions that follow : Statement : Morning walk is good for health. Conclusions ; 1. All healthy people go for morning walk. 2. Morning walk is essential for maintaining good health. What is/are the valid conclusion/ conclusions? (aj) 1 only",
+   "text_normalized": "Consider the given statement and the two conclusions that follow : Statement : Morning walk is good for health. Conclusions ; 1. All healthy people go for morning walk. 2. Morning walk is essential for maintaining good health. What is/are the valid conclusion/ conclusions? (aj) 1 only",
+   "options_ocr": {
+    "a": "2 only",
+    "b": "Both 1 and 2",
+    "c": "Neither 1 nor 2 | P.T.O."
+   },
+   "options_normalized": {
+    "a": "2 only",
+    "b": "Both 1 and 2",
+    "c": "Neither 1 nor 2 |"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect",
+    "option_label_ocr_da_read_as_c",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q035",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 35,
+   "text_ocr": "There are thirteen 2-digit consecutive odd numbers. If 39 is the mean of the first five such numbers, then what is the mean of all the thirteen numbers?",
+   "text_normalized": "There are thirteen 2-digit consecutive odd numbers. If 39 is the mean of the first five such numbers, then what is the mean of all the thirteen numbers?",
+   "options_ocr": {
+    "a": "47",
+    "b": "49",
+    "c": "51",
+    "d": "45"
+   },
+   "options_normalized": {
+    "a": "47",
+    "b": "49",
+    "c": "51",
+    "d": "45"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q036",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 36,
+   "text_ocr": "Six boys A, B, C, D, E and F play a game of cards. Each has a pack of 10 cards. ‘ F borrows 2 cards from A and gives away 5 to C who in tum gives 3 to B while B gives 6 to D who passes on 1 to E. Then the number of cards possessed by D and E is equal to the number of cards possessed by",
+   "text_normalized": "Six boys A, B, C, D, E and F play a game of cards. Each has a pack of 10 cards. ‘ F borrows 2 cards from A and gives away 5 to C who in tum gives 3 to B while B gives 6 to D who passes on 1 to E. Then the number of cards possessed by D and E is equal to the number of cards possessed by",
+   "options_ocr": {
+    "a": "A, Band C",
+    "b": "B, C and F _{c) A, Band F",
+    "c": "A, Cand F . . { 5 37. There is a milk sample with 50% water in _ it. If 1/3rd of this milk is added to equal amount of pure milk, then water in the new mixture will fall down to fa) 25%",
+    "d": "30% AMC-D-CLYS/71A"
+   },
+   "options_normalized": {
+    "a": "A, Band C",
+    "b": "B, C and F _{c) A, Band F",
+    "c": "A, Cand F . . { 5 37. There is a milk sample with 50% water in _ it. If 1/3rd of this milk is added to equal amount of pure milk, then water in the new mixture will fall down to fa) 25%",
+    "d": "30%"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q037",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 37,
+   "text_ocr": "There is a milk sample with 50% water in _ it. If 1/3rd of this milk is added to equal amount of pure milk, then water in the new mixture will fall down to",
+   "text_normalized": "There is a milk sample with 50% water in _ it. If 1/3rd of this milk is added to equal amount of pure milk, then water in the new mixture will fall down to",
+   "options_ocr": {
+    "a": "25%",
+    "b": "30%",
+    "c": "35%",
+    "d": "40% AMC-D-CLYS/71A 21"
+   },
+   "options_normalized": {
+    "a": "25%",
+    "b": "30%",
+    "c": "35%",
+    "d": "40%"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q038",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 38,
+   "text_ocr": "There are 4 horizontal and 4 vertical lines, parallel and equidistant to one another on a board. What is the maximum number of rectangles and squares that can be formed?",
+   "text_normalized": "There are 4 horizontal and 4 vertical lines, parallel and equidistant to one another on a board. What is the maximum number of rectangles and squares that can be formed?",
+   "options_ocr": {
+    "a": "16",
+    "b": "24",
+    "c": "36",
+    "d": "42"
+   },
+   "options_normalized": {
+    "a": "16",
+    "b": "24",
+    "c": "36",
+    "d": "42"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q039",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 39,
+   "text_ocr": "A freight train left Delhi for Mumbai at an average speed of 40 km/hr. Two hours later, an express train left Delhi for Mumbai, following the freight train on a parallel track at an average speed of 60 km/hr. How far from Delhi would the express train meet the freight train?",
+   "text_normalized": "A freight train left Delhi for Mumbai at an average speed of 40 km/hr. Two hours later, an express train left Delhi for Mumbai, following the freight train on a parallel track at an average speed of 60 km/hr. How far from Delhi would the express train meet the freight train?",
+   "options_ocr": {
+    "a": "480 km",
+    "b": "260 km",
+    "c": "240 km",
+    "d": "120 km"
+   },
+   "options_normalized": {
+    "a": "480 km",
+    "b": "260 km",
+    "c": "240 km",
+    "d": "120 km"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q040",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 40,
+   "text_ocr": "In a test, Randhir obtained more marks , than the total marks obtained by Kunal and Debu. The total marks obtained by Kunal and Shankar are more than those of Randhir. Sonal obtained more marks than Shankar. Neha obtained more marks than Randhir. Who amongst them obtained highest marks?",
+   "text_normalized": "In a test, Randhir obtained more marks , than the total marks obtained by Kunal and Debu. The total marks obtained by Kunal and Shankar are more than those of Randhir. Sonal obtained more marks than Shankar. Neha obtained more marks than Randhir. Who amongst them obtained highest marks?",
+   "options_ocr": {
+    "a": "Randhir",
+    "b": "Neha",
+    "c": "Sonal",
+    "d": "Data are inadequate [ P.T.O. Directions for the following 8 (eight) items : Read the following seven passages and answer the items that follow the passages. Your answers to these items should be based on the passages only. Passage—1 Disruption of traditional institutions, identifica- tions and loyalties is likely to lead to ambivalent situations. It is possible that some people may renew their identification with traditional groups whereas others align themselves with new groups and symbols emergent from processes of political development. In addition, political development tends to foster group awareness of a variety of class, tribe, region, clan, language, religion, occupation and others."
+   },
+   "options_normalized": {
+    "a": "Randhir",
+    "b": "Neha",
+    "c": "Sonal",
+    "d": "Data are inadequate"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q041",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 41,
+   "text_ocr": "Which one of the following is the best ‘explanation of the above passage?",
+   "text_normalized": "Which one of the following is the best ‘explanation of the above passage?",
+   "options_ocr": {
+    "a": "Political development is not a . unilinear process for it involves both growth and decay.",
+    "b": "Traditional societies succeed in resisting positive aspects of political development.",
+    "c": "It is impossible for traditional societies to break away from lingering loyalties.",
+    "d": "Sustenance of traditional loyalties is conducive to political development. Passage—2 There has been a significant trend worldwide towards regionalism in government, resulting in a widespread transfer of powers downwards towards regions and communities since 1990s. This process, which involves the creation of new political entities and bodies at a sub-national level and an increase in their content ‘and AMC-D-CLYS/71A 23 powers, is known as devolution. Devolution has been characterized as being made up of three factors—political legitimacy, decentralization of authority and decentralization of resources. Political legitimacy here means a mass demand from below for the decentralization process, which is able to create a political force for it to take place. In many cases, decentralization is initiated by the upper tier of government without sufficient political mobilization for it at the grassroots level, and in such cases the decentralization process often does not fulfil its objectives. :"
+   },
+   "options_normalized": {
+    "a": "Political development is not a . unilinear process for it involves both growth and decay.",
+    "b": "Traditional societies succeed in resisting positive aspects of political development.",
+    "c": "It is impossible for traditional societies to break away from lingering loyalties.",
+    "d": "Sustenance of traditional loyalties is conducive to political development. Passage—2 There has been a significant trend worldwide towards regionalism in government, resulting in a widespread transfer of powers downwards towards regions and communities since 1990s. This process, which involves the creation of new political entities and bodies at a sub-national level and an increase in their content ‘and"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ec_read_as_c",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q042",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 42,
+   "text_ocr": "Which among the following is the most logical, rational and critical inference that can be made from the above passage?",
+   "text_normalized": "Which among the following is the most logical, rational and critical inference that can be made from the above passage?",
+   "options_ocr": {
+    "a": "Emergence of powerful mass leaders is essential to create sub-national political entities and thus ensure successful devolution and decentralization.",
+    "b": "The upper tier of government should impose devolution and decentralization on the regional communities by law or otherwise.",
+    "c": "Devolution, to be _ successful, requires a democracy in which there is free expression of the will .of the people at lower level and their active participation at the grassroots level.",
+    "d": "For devolution to take place, a strong feeling of regionalism in the masses is essential. Passage—3 We live in digital times. The digital is not just something we use strategically and specifically to do a few tasks. Our very perception of who we are, how we connect to the world around us, and the ways in which we define our domains of [ P-T.O. life, labour and language are hugely structured by the digital technologies. The digital is everywhere and, like air, invisible. We live within digital systems, we live with intimate gadgets, we interact through digital media, and the very presence and imagination of the digital has dramatically restructured our lives. The digital, far from being a tool, is a condition and context that defines the shapes and boundaries of our understanding of the self, the society, and the structure of governance."
+   },
+   "options_normalized": {
+    "a": "Emergence of powerful mass leaders is essential to create sub-national political entities and thus ensure successful devolution and decentralization.",
+    "b": "The upper tier of government should impose devolution and decentralization on the regional communities by law or otherwise.",
+    "c": "Devolution, to be _ successful, requires a democracy in which there is free expression of the will .of the people at lower level and their active participation at the grassroots level.",
+    "d": "For devolution to take place, a strong feeling of regionalism in the masses is essential. Passage—3 We live in digital times. The digital is not just something we use strategically and specifically to do a few tasks. Our very perception of who we are, how we connect to the world around us, and the ways in which we define our domains of [ P-T.O. life, labour and language are hugely structured by the digital technologies. The digital is everywhere and, like air, invisible. We live within digital systems, we live with intimate gadgets, we interact through digital media, and the very presence and imagination of the digital has dramatically restructured our lives. The digital, far from being a tool, is a condition and context that defines the shapes and boundaries of our understanding of the self, the society, and the structure of governance."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "single_ocr_pass",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q043",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 43,
+   "text_ocr": "Which among the following is the most logical and essential message conveyed by the above passage?",
+   "text_normalized": "Which among the following is the most logical and essential message conveyed by the above passage?",
+   "options_ocr": {
+    "a": "All problems of governance can be solved by using digital technologies.",
+    "b": "Speaking of digital technologies is speaking of our life and living.",
+    "c": "Our creativity and imagination cannot be expressed without digital media.",
+    "d": "Use of digital systems is imperative for the existence of mankind in future. Passage—4+ The IMF has pointed out that the fast growing economies of Asia face the risk of falling into ‘middle-income trap’. It means that average incomes in these countries, which till now have been growing rapidly, will stop growing beyond a point—a point that is well short of incomes in the developed West. The IMF identifies a number of causes of middle-income trap—none of which is surprising—from infrastructure to AMC-D-CLYS/71A weak institutions, to less than favourable macroeconomic conditions. But the broad, overall cause, says IMF, is a collapse in the growth of ‘productivity."
+   },
+   "options_normalized": {
+    "a": "All problems of governance can be solved by using digital technologies.",
+    "b": "Speaking of digital technologies is speaking of our life and living.",
+    "c": "Our creativity and imagination cannot be expressed without digital media.",
+    "d": "Use of digital systems is imperative for the existence of mankind in future. Passage—4+ The IMF has pointed out that the fast growing economies of Asia face the risk of falling into ‘middle-income trap’. It means that average incomes in these countries, which till now have been growing rapidly, will stop growing beyond a point—a point that is well short of incomes in the developed West. The IMF identifies a number of causes of middle-income trap—none of which is surprising—from infrastructure to"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q044",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 44,
+   "text_ocr": "Which among the following is the most logical, rational and eritical : inference that can be made from the above passage?",
+   "text_normalized": "Which among the following is the most logical, rational and eritical : inference that can be made from the above passage?",
+   "options_ocr": {
+    "a": "Once a country reaches middle- income stage, it runs the risk of falling productivity which leads to stagnant incomes.",
+    "b": "Falling into middle-income trap is a general characteristic of fast ' growing economies.",
+    "c": "_There is no hope at all for emerging Asian economies to sustain the growth momentum.",
+    "d": "As rcgardo growth of productivity, the performance ' of Asian economies is not satisfactory. ' Passage—5S : An innovative | India will be inclusive as ; well as technologically advanced, improving the lives of all Indians. Innovation and R&D can mitigate increases in social inequality and relieve the pressures created by rapid urbanization. The growing divergence in productivity between agriculture and knowledge-intensive manufacturing and services threatens to increase income inequalily. By encouraging India’s R&D labs and universities to focus on the needs of poor people and by improving the ability of informal firms to absorb 5 { P.T.O; knowledge, an innovation and research agenda can counter this effect. Inclusive innovation can lower the costs of goods and services and create income-earning opportunities for the poor people."
+   },
+   "options_normalized": {
+    "a": "Once a country reaches middle- income stage, it runs the risk of falling productivity which leads to stagnant incomes.",
+    "b": "Falling into middle-income trap is a general characteristic of fast ' growing economies.",
+    "c": "_There is no hope at all for emerging Asian economies to sustain the growth momentum.",
+    "d": "As rcgardo growth of productivity, the performance ' of Asian economies is not satisfactory. ' Passage—5S : An innovative | India will be inclusive as ; well as technologically advanced, improving the lives of all Indians. Innovation and R&D can mitigate increases in social inequality and relieve the pressures created by rapid urbanization. The growing divergence in productivity between agriculture and knowledge-intensive manufacturing and services threatens to increase income inequalily. By encouraging India’s R&D labs and universities to focus on the needs of poor people and by improving the ability of informal firms to absorb 5 {"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q045",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 45,
+   "text_ocr": "Which among the following is the most logical and rational assumption that can be made from the above passage?",
+   "text_normalized": "Which among the following is the most logical and rational assumption that can be made from the above passage?",
+   "options_ocr": {
+    "a": "Innovation and R&D is the only way to reduce rural to urban migration.",
+    "b": "Every rapidly growing country needs to minimize the divergence between productivity in agriculture and other sectors.",
+    "c": "Inclusive innovation and R&D can help create an egalitarian society.",
+    "d": "Rapid urbanization takes place viuily whel a country’s cconomic growth is rapid. Passage—6 Climate change is likely to expose a large number of people to increasing environmental risks forcing them to migrate. The international community is yet to recognize this new category of migrants. There is no consensus on the definition and status of climate refugees owing to the distinct meaning the term refugees carry under international laws. There are still gaps in understanding how climate change will work as the root cause of migration. Kven if there is recognition of climate refugees, who is going to provide protection? More emphasis has been given to international migration due to climate AMC-D-CLYS/71A 27 change. But there is a need to recognize the migration of such people within the countries also so that their problems can be addressed properly."
+   },
+   "options_normalized": {
+    "a": "Innovation and R&D is the only way to reduce rural to urban migration.",
+    "b": "Every rapidly growing country needs to minimize the divergence between productivity in agriculture and other sectors.",
+    "c": "Inclusive innovation and R&D can help create an egalitarian society.",
+    "d": "Rapid urbanization takes place viuily whel a country’s cconomic growth is rapid. Passage—6 Climate change is likely to expose a large number of people to increasing environmental risks forcing them to migrate. The international community is yet to recognize this new category of migrants. There is no consensus on the definition and status of climate refugees owing to the distinct meaning the term refugees carry under international laws. There are still gaps in understanding how climate change will work as the root cause of migration. Kven if there is recognition of climate refugees, who is going to provide protection? More emphasis has been given to international migration due to climate"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q046",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 46,
+   "text_ocr": "Which of the following is the most rational inference from the above passage?",
+   "text_normalized": "Which of the following is the most rational inference from the above passage?",
+   "options_ocr": {
+    "a": "The world will not be able to cope with large-scale migration of climate refugees.",
+    "b": "We must find the ways and means to stop further climate change.",
+    "c": "Climate change will be the most important reason for the migration of people in the future.",
+    "d": "Relation between climate change and migration is not yet properly understood. Passage—7 Many farmers use synthetic pesticides to kill infesting insects. The consumption of pesticides in some of the developed countries is touching 30UU grams/hectare. Unfortunately, there ate reports that these compounds possess inherent toxicities that endanger the health of the farm operators, consumers and the environment. Synthetic pesticides are generally persistent in environment. Entering in food chain they destroy the microbial diversity and cause ecological imbalance. Their indiscriminate use has resulted in development of resistance among insects to insecticides, upsetting of balance in nature and resurgence of treated populations. Natural pest control using the botanical pesticides is safer to the user and the environment because they break down into harmless compounds within hours or days in the presence of sunlight. Plants with pesticidal properties have been in nature for millions of years without any ill or adverse effects on the ecosystem. They are easily decomposed by [ P.T.O. many microbes common in most soils. They help in the maintenance of biological diversity of predators and the reduction of environmental contamination and human health hazards. Botanical pesticides formulated from plants are biodegradable and their use in crop protection is a practical sustainable alternative."
+   },
+   "options_normalized": {
+    "a": "The world will not be able to cope with large-scale migration of climate refugees.",
+    "b": "We must find the ways and means to stop further climate change.",
+    "c": "Climate change will be the most important reason for the migration of people in the future.",
+    "d": "Relation between climate change and migration is not yet properly understood. Passage—7 Many farmers use synthetic pesticides to kill infesting insects. The consumption of pesticides in some of the developed countries is touching 30UU grams/hectare. Unfortunately, there ate reports that these compounds possess inherent toxicities that endanger the health of the farm operators, consumers and the environment. Synthetic pesticides are generally persistent in environment. Entering in food chain they destroy the microbial diversity and cause ecological imbalance. Their indiscriminate use has resulted in development of resistance among insects to insecticides, upsetting of balance in nature and resurgence of treated populations. Natural pest control using the botanical pesticides is safer to the user and the environment because they break down into harmless compounds within hours or days in the presence of sunlight. Plants with pesticidal properties have been in nature for millions of years without any ill or adverse effects on the ecosystem. They are easily decomposed by"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q047",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 47,
+   "text_ocr": "On the basis of the above passage, the following assumptions have been made : 1. Synthetic pesticides should never be used in modern agriculture. ¥ 2. One of the aims of sustainable agriculture is to ensure minimal ecological imbalance. ‘ 3. Botanical pesticides are more effective as compared to synthetic pesticides. Which of the assumptions given above is/are correct?",
+   "text_normalized": "On the basis of the above passage, the following assumptions have been made : 1. Synthetic pesticides should never be used in modern agriculture. ¥ 2. One of the aims of sustainable agriculture is to ensure minimal ecological imbalance. ‘ 3. Botanical pesticides are more effective as compared to synthetic pesticides. Which of the assumptions given above is/are correct?",
+   "options_ocr": {
+    "a": "1 and 2 only :",
+    "b": "2 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "options_normalized": {
+    "a": "1 and 2 only :",
+    "b": "2 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q048",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 48,
+   "text_ocr": "Which of the following statements is/are correct regarding biopesticides? 1. They are not hazardous to human health. 2. They are persistent in environment. 3. They are essential to maintain the biodiversity of any ecosystem. Select the correct answer using the code given below.",
+   "text_normalized": "Which of the following statements is/are correct regarding biopesticides? 1. They are not hazardous to human health. 2. They are persistent in environment. 3. They are essential to maintain the biodiversity of any ecosystem. Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "1 and 3 only (dq) 1, 2 and 3 AMC-D-CLYS/71A 29"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "1 and 3 only (dq) 1, 2 and 3"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q049",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 49,
+   "text_ocr": "Certain 3-digit numbers have the following characteristics : 1. All the three digits are different. 2. The number is divisible by 7. 3. The number on reversing the digits . is also divisible by 7. How many such 3-digit numbers are there?",
+   "text_normalized": "Certain 3-digit numbers have the following characteristics : 1. All the three digits are different. 2. The number is divisible by 7. 3. The number on reversing the digits . is also divisible by 7. How many such 3-digit numbers are there?",
+   "options_ocr": {
+    "a": "2",
+    "b": "4",
+    "c": "6",
+    "d": "8"
+   },
+   "options_normalized": {
+    "a": "2",
+    "b": "4",
+    "c": "6",
+    "d": "8"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q050",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 50,
+   "text_ocr": "Examine the following statements : 1. All colours are pleasant. 2. Some colours are pleasant. 3. No colour is pleasant. 4. Some colours are not pleasant. Given that statement 4 is true, what can be definitely concluded?",
+   "text_normalized": "Examine the following statements : 1. All colours are pleasant. 2. Some colours are pleasant. 3. No colour is pleasant. 4. Some colours are not pleasant. Given that statement 4 is true, what can be definitely concluded?",
+   "options_ocr": {
+    "a": "1 and 2 are true.",
+    "b": "3 is true.",
+    "c": "2 is false.",
+    "d": "1 is false. [ P.T:0."
+   },
+   "options_normalized": {
+    "a": "1 and 2 are true.",
+    "b": "3 is true.",
+    "c": "2 is false.",
+    "d": "1 is false."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q051",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 51,
+   "text_ocr": "How many numbers are there between * 99 and 1000 such that the digit 8 occupies the units place?",
+   "text_normalized": "How many numbers are there between * 99 and 1000 such that the digit 8 occupies the units place?",
+   "options_ocr": {
+    "a": "64",
+    "b": "80",
+    "c": ") 90",
+    "d": "104"
+   },
+   "options_normalized": {
+    "a": "64",
+    "b": "80",
+    "c": ") 90",
+    "d": "104"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q052",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 52,
+   "text_ocr": "If for a sample data : Mean < Median < Mode then the distribution is",
+   "text_normalized": "If for a sample data : Mean < Median < Mode then the distribution is",
+   "options_ocr": {
+    "a": "symmetric",
+    "b": "skewed to the right",
+    "c": "neither symmetric nor skewed",
+    "d": "skewed to the left"
+   },
+   "options_normalized": {
+    "a": "symmetric",
+    "b": "skewed to the right",
+    "c": "neither symmetric nor skewed",
+    "d": "skewed to the left"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q053",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 53,
+   "text_ocr": "The age of Mr. X last year was the square of a number and it would be the cube of a number next year. What is the least : number of years he must wait for his age to become the cube of a number again? fa) 42",
+   "text_normalized": "The age of Mr. X last year was the square of a number and it would be the cube of a number next year. What is the least : number of years he must wait for his age to become the cube of a number again? fa) 42",
+   "options_ocr": {
+    "a": "38",
+    "b": "25",
+    "c": "16 AMC-D-CLYS/71A ."
+   },
+   "options_normalized": {
+    "a": "38",
+    "b": "25",
+    "c": "16"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q054",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 54,
+   "text_ocr": "P works thrice as fast as Q, whereas P and Q together can work four times as fast as R. If P, Qand R together work on a job, in what ratio should they share the earnings?",
+   "text_normalized": "P works thrice as fast as Q, whereas P and Q together can work four times as fast as R. If P, Qand R together work on a job, in what ratio should they share the earnings?",
+   "options_ocr": {
+    "a": "Seta",
+    "b": "3:2:4",
+    "c": "4:3:4",
+    "d": "3:1:4"
+   },
+   "options_normalized": {
+    "a": "Seta",
+    "b": "3:2:4",
+    "c": "4:3:4",
+    "d": "3:1:4"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q055",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 55,
+   "text_ocr": "Consider the following relationships among members of a family of six persons A, B, C, D, Eand F: 1. The number of males equals that of females. 2. Aand E are sons of F. 3. Dis the mother of two, one boy and one girl. 4. Bis the son of A. , 2. There is only one married couple in the family at present. - Which one of the following inferences can be drawn from the above?",
+   "text_normalized": "Consider the following relationships among members of a family of six persons A, B, C, D, Eand F: 1. The number of males equals that of females. 2. Aand E are sons of F. 3. Dis the mother of two, one boy and one girl. 4. Bis the son of A. , 2. There is only one married couple in the family at present. - Which one of the following inferences can be drawn from the above?",
+   "options_ocr": {
+    "a": "A, Band C are all females.",
+    "b": "A is the husband of D.",
+    "c": "E and F are children of D.",
+    "d": "Dis the daughter of F. 31 ~  [ P.TcQ."
+   },
+   "options_normalized": {
+    "a": "A, Band C are all females.",
+    "b": "A is the husband of D.",
+    "c": "E and F are children of D.",
+    "d": "Dis the daughter of F. 31 ~  [ P.TcQ."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q056",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 56,
+   "text_ocr": "A bag contains 20 balls. 8 balls are green, 7 are white and 5 are red. What is the minimum number of balls that must be picked up from the bag blindfolded (without replacing any of it) to be assured of picking at least one ball of each colour?",
+   "text_normalized": "A bag contains 20 balls. 8 balls are green, 7 are white and 5 are red. What is the minimum number of balls that must be picked up from the bag blindfolded (without replacing any of it) to be assured of picking at least one ball of each colour?",
+   "options_ocr": {
+    "a": "17",
+    "b": "16",
+    "c": "13",
+    "d": "11"
+   },
+   "options_normalized": {
+    "a": "17",
+    "b": "16",
+    "c": "13",
+    "d": "11"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q057",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 57,
+   "text_ocr": "If 2 boys and 2 girls are to be arranged in a row so that the girls are not next to each other, how many possible arrangements are there?",
+   "text_normalized": "If 2 boys and 2 girls are to be arranged in a row so that the girls are not next to each other, how many possible arrangements are there?",
+   "options_ocr": {
+    "a": "3",
+    "b": "6",
+    "c": ") 12",
+    "d": "24"
+   },
+   "options_normalized": {
+    "a": "3",
+    "b": "6",
+    "c": ") 12",
+    "d": "24"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q058",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 58,
+   "text_ocr": "The outer surface ofa4cmx4cmx4cm cube is painted completely in red. It is : sliced parallel to the faces to yield sixty four lemxlcmxlilcm_ small cubes. How many small cubes do not have painted faces?",
+   "text_normalized": "The outer surface ofa4cmx4cmx4cm cube is painted completely in red. It is : sliced parallel to the faces to yield sixty four lemxlcmxlilcm_ small cubes. How many small cubes do not have painted faces?",
+   "options_ocr": {
+    "a": "8",
+    "b": "16",
+    "c": "24",
+    "d": "36 AMC-D-CLYS/71A"
+   },
+   "options_normalized": {
+    "a": "8",
+    "b": "16",
+    "c": "24",
+    "d": "36"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q059",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 59,
+   "text_ocr": "Consider the following : A, B, C, D, E, F, G and H are standing in a row facing North. B is not neighbour of G. F is to the immediate right of Gand neighbour of E. G is not at the extreme end. A is sixth to the left of E. H is sixth to the right of C. Which one of the following is correct in respect of the above?",
+   "text_normalized": "Consider the following : A, B, C, D, E, F, G and H are standing in a row facing North. B is not neighbour of G. F is to the immediate right of Gand neighbour of E. G is not at the extreme end. A is sixth to the left of E. H is sixth to the right of C. Which one of the following is correct in respect of the above?",
+   "options_ocr": {
+    "a": "Cis to the immediate left of A.",
+    "b": "D is immediate neighbour of B and F.",
+    "c": "Gis to the immediate right of D.",
+    "d": "A and E are at the extreme ends."
+   },
+   "options_normalized": {
+    "a": "Cis to the immediate left of A.",
+    "b": "D is immediate neighbour of B and F.",
+    "c": "Gis to the immediate right of D.",
+    "d": "A and E are at the extreme ends."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q060",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 60,
+   "text_ocr": "In a certain code, ‘256’ means ‘red colour chalk’, ‘589’ means ‘green colour flower’ and ‘254’ means ‘white colour chalk’. : The digit in the code that indicates ‘white’ is",
+   "text_normalized": "In a certain code, ‘256’ means ‘red colour chalk’, ‘589’ means ‘green colour flower’ and ‘254’ means ‘white colour chalk’. : The digit in the code that indicates ‘white’ is",
+   "options_ocr": {
+    "a": "2",
+    "b": "4 (fc) 5",
+    "c": "8 33 [ P.T.O. Directions for the following 7 (seven) items : Read the following seven passages and answer the items that follow the passages. Your answers to these items should be based on the passages only. Passage—1 An air quality index (AQI) is a way to combine measurements of multiple air pollutants into a single number or rating. This index is ideally kept constantly updated and available in different places. The AQI is most useful when A lots of pollution data are being gathered and when pollution levels are normally, but not always, low. In such cases, if pollution levels , spike for a few days, the public can quickly take preventive action (like staying indoors) in response to an air quality warning. Unfortunately, that is mot urban India. Pollution levels in many large Indian cities are so high that they remain well above any health or regulatory standard for large part of the year. If our index stays in the ‘Red/ Dangerous’ region day after day, there is not much any one can do, other than getting used to ignoring it."
+   },
+   "options_normalized": {
+    "a": "2",
+    "b": "4 (fc) 5",
+    "c": "8 33"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q061",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 61,
+   "text_ocr": "Which among the following is the most logical and rational inference that can be made from the above passage?",
+   "text_normalized": "Which among the following is the most logical and rational inference that can be made from the above passage?",
+   "options_ocr": {
+    "a": "Our governments are not responsible enough to keep our cities pollution free.",
+    "b": "There is absolutely no need for air quality indices in our country.",
+    "c": "Air quality index is not helpful to the residents of many of our large cities.",
+    "d": "In every city, public awareness about pollution problems should increase. AMC-D-CLYS/71A Passage—2 Productive jobs are vital for growth and a good job is the best form of inclusion. More than half of our population depends on agriculture, but the experience of other countries suggests that the number of people dependent on agriculture will have to shrink if per capita incomcs in agriculture are to go up substantially. While industry is creating jobs, too many such jobs are low-productivity non-contractual jobs in the unorganized sector, offering low incomes, little protection, and no benefits. Service jobs are relatively of high productivity, but employment growth in services has been slow in recent years."
+   },
+   "options_normalized": {
+    "a": "Our governments are not responsible enough to keep our cities pollution free.",
+    "b": "There is absolutely no need for air quality indices in our country.",
+    "c": "Air quality index is not helpful to the residents of many of our large cities.",
+    "d": "In every city, public awareness about pollution problems should increase."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q062",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 62,
+   "text_ocr": "Which among the following is the most logical and rational inference that can be made from the above passage?",
+   "text_normalized": "Which among the following is the most logical and rational inference that can be made from the above passage?",
+   "options_ocr": {
+    "a": "We must create conditions for the faster growth of highly productive service jobs to ensure employment growth and inclusion.",
+    "b": "We must shift the farm workers to the highly productive manufacturing and service sectors to ensure the economic growth and inclusion.",
+    "c": "We must create conditions for the faster growth of productive jobs outside of agriculture even while improving the productivity of agriculture.",
+    "d": "We must emphasize the cultivation of high-yielding hybrid varieties and genetically modified crops to increase the per capita income in agriculture. [ P.T.O. Passage—3 A landscape-scale approach to land use can encourage greater biodiversity outside protected areas. During hurricane ‘Mitch’ in 1998, farms using ecoagricultural practices suffered 58 per cent, 70 per cent and 99 per cent less damage in Honduras, Nicaragua and Guatemala, respectively, than farms using conventional techniques. In Costa Rica, vegetative windbreaks and fencerows boosted farmers’ income from pasture and coffee while also increasing bird diversity. Bee pollination is more effective when agricultural fields are closer to natural or seminatural habitat, a finding that matters because 87 per cent of the world’s 107 leading crops depend on animal pollinators. In Costa Rica, Nicaragua and Colombia silvopastoral systems that integrate trees with pastureland are improving the sustainability of cattle production, and diversifying and increasing farmers’ income."
+   },
+   "options_normalized": {
+    "a": "We must create conditions for the faster growth of highly productive service jobs to ensure employment growth and inclusion.",
+    "b": "We must shift the farm workers to the highly productive manufacturing and service sectors to ensure the economic growth and inclusion.",
+    "c": "We must create conditions for the faster growth of productive jobs outside of agriculture even while improving the productivity of agriculture.",
+    "d": "We must emphasize the cultivation of high-yielding hybrid varieties and genetically modified crops to increase the per capita income in agriculture."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q063",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 63,
+   "text_ocr": "Which among the following is the most logical and rational inference that can be made from the above passage? fa) Agricultural practices that enhance biodiversity can often increase farm output and reduce the vulnerability to disasters.",
+   "text_normalized": "Which among the following is the most logical and rational inference that can be made from the above passage? fa) Agricultural practices that enhance biodiversity can often increase farm output and reduce the vulnerability to disasters.",
+   "options_ocr": {
+    "a": "All the countries of the world should be encouraged to replace ecoagriculture with conventional agriculture.",
+    "b": "Ecoagriculture should be permitted in protected areas without destroying the biodiversity there.",
+    "c": "The yield of food crops will be very high if ecoagricultural practices are adopted to cultivate them. AMC-D-CLYS/71A 37 Passage—4 The medium term challenge for Indian manufacturing is to move from lower to higher tech sectors, from lower to higher value- added sectors, and from lower to higher productivity sectors. Medium tech industries are primarily capital intensive and resource processing; and high tech industries are mainly capital and technology intensive. In order to push the share of manufacturing in overall GDP to the projected 25 per cent, Indian manufacturing needs to capture the global market in sectors showing a rising trend in demand. These sectors are largely high technology and capital intensive."
+   },
+   "options_normalized": {
+    "a": "All the countries of the world should be encouraged to replace ecoagriculture with conventional agriculture.",
+    "b": "Ecoagriculture should be permitted in protected areas without destroying the biodiversity there.",
+    "c": "The yield of food crops will be very high if ecoagricultural practices are adopted to cultivate them."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_c",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q064",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 64,
+   "text_ocr": "Which among the following is the most logical and rational inference that can be made from the above passage?",
+   "text_normalized": "Which among the following is the most logical and rational inference that can be made from the above passage?",
+   "options_ocr": {
+    "a": "India’s GDP displays high value- added and high productivity levels in medium tech and _ resource processing industries.",
+    "b": "Promotion of capital and technology intensive manufacturing is not possible in India.",
+    "c": "India should push up the public investments and encourage the private investments in research and development, technology upgradation and skill development.",
+    "d": "India has already gained a great share in global markets in sectors showing a rising trend in demand. [ P.T.O} Passage—S Over the last decade, Indian agriculture has become more robust with record production of food grains and oilseeds. Increased procurement, consequently, has added huge stocks of food grains in the granaries. India is one of the world’s top producers of rice, wheat, milk, fruits and vegetables, India is still home to a quarter of all undernourished people in the world. On an average, almost half of the total expenditure of nearly half of the households is on food."
+   },
+   "options_normalized": {
+    "a": "India’s GDP displays high value- added and high productivity levels in medium tech and _ resource processing industries.",
+    "b": "Promotion of capital and technology intensive manufacturing is not possible in India.",
+    "c": "India should push up the public investments and encourage the private investments in research and development, technology upgradation and skill development.",
+    "d": "India has already gained a great share in global markets in sectors showing a rising trend in demand."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q065",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 65,
+   "text_ocr": "Which among the following is the most logical corollary to the above passage?",
+   "text_normalized": "Which among the following is the most logical corollary to the above passage?",
+   "options_ocr": {
+    "a": "Increasing the efficiency of farm- to-fork value chain is necessary to reduce the poverty and malnutri- tion.",
+    "b": "Increasing the agricultural productivity will automatically eliminate the poverty and malnutrition in India.",
+    "c": "India’s agricultural productivity is already great and it is not necessary to increase it further.",
+    "d": "Allocation of more funds for social welfare and poverty alleviation programmes will ultimately eliminate the poverty and malnutrition in India. AMC-D-CLYS/71A 19 Passage—6 The States are like pearls and the Centre is the thread which turns them into a necklace; if the thread snaps, the pearls are scattered."
+   },
+   "options_normalized": {
+    "a": "Increasing the efficiency of farm- to-fork value chain is necessary to reduce the poverty and malnutri- tion.",
+    "b": "Increasing the agricultural productivity will automatically eliminate the poverty and malnutrition in India.",
+    "c": "India’s agricultural productivity is already great and it is not necessary to increase it further.",
+    "d": "Allocation of more funds for social welfare and poverty alleviation programmes will ultimately eliminate the poverty and malnutrition in India."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q066",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 66,
+   "text_ocr": "Which one of the following views corroborates the above statement?",
+   "text_normalized": "Which one of the following views corroborates the above statement?",
+   "options_ocr": {
+    "a": "A strong Centre and strong States make the federation strong.",
+    "b": "A strong Centre is a binding force for national integrity.",
+    "c": "A strong Centre is a hindrance to State autonomy.",
+    "d": "State autonomy is a prerequisite for a federation. Passage—7 Really I think that the poorest he that is in England has a life to live, as the greatest he, and therefore truly, I think it is clear that every man that is to live undét a government ought first by his own consent to put himself under the government, and I do think that the poorest man in England is not at all bound in a strict sense to that government that he has not had a voice to put himself under."
+   },
+   "options_normalized": {
+    "a": "A strong Centre and strong States make the federation strong.",
+    "b": "A strong Centre is a binding force for national integrity.",
+    "c": "A strong Centre is a hindrance to State autonomy.",
+    "d": "State autonomy is a prerequisite for a federation. Passage—7 Really I think that the poorest he that is in England has a life to live, as the greatest he, and therefore truly, I think it is clear that every man that is to live undét a government ought first by his own consent to put himself under the government, and I do think that the poorest man in England is not at all bound in a strict sense to that government that he has not had a voice to put himself under."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q067",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 67,
+   "text_ocr": "The above statement argues for",
+   "text_normalized": "The above statement argues for",
+   "options_ocr": {
+    "a": "distribution of wealth equally to all",
+    "b": "rule according to the consent of the governed",
+    "c": "rule of the poor",
+    "d": "expropriation of the rich [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "distribution of wealth equally to all",
+    "b": "rule according to the consent of the governed",
+    "c": "rule of the poor",
+    "d": "expropriation of the rich"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q068",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 68,
+   "text_ocr": "The average rainfall in a city for the first four days was recorded to be 0:40 inch. The rainfall on the last two days was in the ratio of 4:3. The average of six days was 0:50 inch. What was the rainfall on the fifth day?",
+   "text_normalized": "The average rainfall in a city for the first four days was recorded to be 0:40 inch. The rainfall on the last two days was in the ratio of 4:3. The average of six days was 0:50 inch. What was the rainfall on the fifth day?",
+   "options_ocr": {
+    "a": "0-60 inch",
+    "b": "0:70 inch",
+    "c": "0-80 inch",
+    "d": "0-90 inch Directions for the following 3 (three) items : Consider the given information and answer the three items that follow. A, B, C, D, E, F and G are Lecturers from different cities—Hyderabad, Delhi, Shillong, Kanpur, Chennai, Mumbai and Srinagar (not necessarily in the same order) who participated in a conference. Each one of them is specialized in a different subject, viz., Economics, Commerce, History, Sociology, Gengraphy, Mathematics and Statistics (not necessarily in the same order). Further 1. Lecturer from Kanpur is specialized in Geography 2. Lecturer D is from Shillong 3. Lecturer C from Delhi is specialized in Sociology 4. Lecturer Bis specialized in neither History nor Mathematics 5. Lecturer A who is specialized in Economics does not eee to Hyderabad 6. Lecturer F who is specialized in Commerce belongs to Srinagar 7. Lecturer G who is specialized in Statistics belongs to Chennai AMC-D-CLYS/71A"
+   },
+   "options_normalized": {
+    "a": "0-60 inch",
+    "b": "0:70 inch",
+    "c": "0-80 inch",
+    "d": "0-90 inch Directions for the following 3 (three) items : Consider the given information and answer the three items that follow. A, B, C, D, E, F and G are Lecturers from different cities—Hyderabad, Delhi, Shillong, Kanpur, Chennai, Mumbai and Srinagar (not necessarily in the same order) who participated in a conference. Each one of them is specialized in a different subject, viz., Economics, Commerce, History, Sociology, Gengraphy, Mathematics and Statistics (not necessarily in the same order). Further 1. Lecturer from Kanpur is specialized in Geography 2. Lecturer D is from Shillong 3. Lecturer C from Delhi is specialized in Sociology 4. Lecturer Bis specialized in neither History nor Mathematics 5. Lecturer A who is specialized in Economics does not eee to Hyderabad 6. Lecturer F who is specialized in Commerce belongs to Srinagar 7. Lecturer G who is specialized in Statistics belongs to Chennai"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q069",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 69,
+   "text_ocr": "Who is specialized in Geography? . (a) B °",
+   "text_normalized": "Who is specialized in Geography? . (a) B °",
+   "options_ocr": {
+    "a": "D",
+    "b": "E",
+    "c": "Cannot be determined as data are inadequate"
+   },
+   "options_normalized": {
+    "a": "D",
+    "b": "E",
+    "c": "Cannot be determined as data are inadequate"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_c",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q070",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 70,
+   "text_ocr": "To which city does the Lecturer : specialized in Economics belong?",
+   "text_normalized": "To which city does the Lecturer : specialized in Economics belong?",
+   "options_ocr": {
+    "a": "Hyderabad |",
+    "b": "Mumbai",
+    "c": "Neither Hyderabad nor Mumbai",
+    "d": "Cannot be determined as data are inadequate ;"
+   },
+   "options_normalized": {
+    "a": "Hyderabad |",
+    "b": "Mumbai",
+    "c": "Neither Hyderabad nor Mumbai",
+    "d": "Cannot be determined as data are inadequate ;"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q071",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 71,
+   "text_ocr": "Who of the following belongs to Hyderabad? , : é",
+   "text_normalized": "Who of the following belongs to Hyderabad? , : é",
+   "options_ocr": {
+    "a": "B n | .",
+    "b": "E .",
+    "c": "Neither B nor E |",
+    "d": "Cannot be determined as aan are inadequate 41 [P2L:0."
+   },
+   "options_normalized": {
+    "a": "B n | .",
+    "b": "E .",
+    "c": "Neither B nor E |",
+    "d": "Cannot be determined as aan are inadequate 41 [P2L:0."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q072",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 72,
+   "text_ocr": "In a school, there are five teachers A, B, C, D and EE. A-and B teach Hindi and English. C and B teach English and Geography. D and A teach Mathematics and Hindi. E and B teach History and French. Who teaches maximum number of subjects?",
+   "text_normalized": "In a school, there are five teachers A, B, C, D and EE. A-and B teach Hindi and English. C and B teach English and Geography. D and A teach Mathematics and Hindi. E and B teach History and French. Who teaches maximum number of subjects?",
+   "options_ocr": {
+    "a": "A",
+    "b": "B",
+    "c": "D",
+    "d": "E"
+   },
+   "options_normalized": {
+    "a": "A",
+    "b": "B",
+    "c": "D",
+    "d": "E"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q073",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 73,
+   "text_ocr": "A 2-digit number is reversed. The larger of the two numbers is divided by the smaller one. What is the largest possible remainder?",
+   "text_normalized": "A 2-digit number is reversed. The larger of the two numbers is divided by the smaller one. What is the largest possible remainder?",
+   "options_ocr": {
+    "a": "9",
+    "b": "27",
+    "c": "36",
+    "d": "45"
+   },
+   "options_normalized": {
+    "a": "9",
+    "b": "27",
+    "c": "36",
+    "d": "45"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q074",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 74,
+   "text_ocr": "The monthly incomes of X and Y are in the ratio of 4:3 and their monthly t expenses are in the ratio of 3:2. However, each saves © 6,000 per month. What is their total monthly income? | (a) & 28,000",
+   "text_normalized": "The monthly incomes of X and Y are in the ratio of 4:3 and their monthly t expenses are in the ratio of 3:2. However, each saves © 6,000 per month. What is their total monthly income? | (a) & 28,000",
+   "options_ocr": {
+    "a": "¥ 42,000",
+    "b": "56,000",
+    "c": "* 84,000 AMC-D-CLYS/71A"
+   },
+   "options_normalized": {
+    "a": "¥ 42,000",
+    "b": "56,000",
+    "c": "* 84,000"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_da_read_as_c",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q075",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 75,
+   "text_ocr": "Two walls and a ceiling of a room meet at right angles at a point P. A fly is in the - air 1m from one wall, 8m from the other wall and 9m from the point P. How many meters is the fly from the ceiling?",
+   "text_normalized": "Two walls and a ceiling of a room meet at right angles at a point P. A fly is in the - air 1m from one wall, 8m from the other wall and 9m from the point P. How many meters is the fly from the ceiling?",
+   "options_ocr": {
+    "a": "4",
+    "b": "©",
+    "c": "12",
+    "d": "15 Directions for the following 3 (three) items : , Consider the given information and answer the three items that follow. Eight railway stations A, B, C, D, E, F, Gand H are connected either by two-way passages or one-way passages. One-way passages are : from Cto A, Eto G, Bto F, Dto H, Gto C, Eta Cc and H to G. Two-way passages are between A and EF, Gand B, F and D, and £ and D."
+   },
+   "options_normalized": {
+    "a": "4",
+    "b": "©",
+    "c": "12",
+    "d": "15 Directions for the following 3 (three) items : , Consider the given information and answer the three items that follow. Eight railway stations A, B, C, D, E, F, Gand H are connected either by two-way passages or one-way passages. One-way passages are : from Cto A, Eto G, Bto F, Dto H, Gto C, Eta Cc and H to G. Two-way passages are between A and EF, Gand B, F and D, and £ and D."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q076",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 76,
+   "text_ocr": "While travelling from C to H, which one of the following stations must be passed through?",
+   "text_normalized": "While travelling from C to H, which one of the following stations must be passed through?",
+   "options_ocr": {
+    "a": "G |",
+    "b": "E",
+    "c": "D",
+    "d": "F ) 43 : [ P.T.O. ."
+   },
+   "options_normalized": {
+    "a": "G |",
+    "b": "E",
+    "c": "D",
+    "d": "F ) 43 :"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q077",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 77,
+   "text_ocr": "In how many different ways can a train travel from F to A without passing through any station more than once?",
+   "text_normalized": "In how many different ways can a train travel from F to A without passing through any station more than once?",
+   "options_ocr": {
+    "a": "1",
+    "b": "2",
+    "c": "3 ._ (A) 4"
+   },
+   "options_normalized": {
+    "a": "1",
+    "b": "2",
+    "c": "3 ._ (A) 4"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 45,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q078",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 78,
+   "text_ocr": "If the route between G and C is closed, which one of the following stations need not be passed through while travelling from H to C? | (a) E",
+   "text_normalized": "If the route between G and C is closed, which one of the following stations need not be passed through while travelling from H to C? | (a) E",
+   "options_ocr": {
+    "a": "D",
+    "b": "A",
+    "c": "B AMC-D-CLYS/71A"
+   },
+   "options_normalized": {
+    "a": "D",
+    "b": "A",
+    "c": "B"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 45,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_da_read_as_c",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q079",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 79,
+   "text_ocr": "There are certain 2-digit numbers. The difference between the number and the one obtained on reversing it is always 27. How many such maximum 2-digit numbers are there?",
+   "text_normalized": "There are certain 2-digit numbers. The difference between the number and the one obtained on reversing it is always 27. How many such maximum 2-digit numbers are there?",
+   "options_ocr": {
+    "a": "3",
+    "b": "4",
+    "c": "5",
+    "d": "None of the above"
+   },
+   "options_normalized": {
+    "a": "3",
+    "b": "4",
+    "c": "5",
+    "d": "None of the above"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 45,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2017-P-CSAT-Q080",
+   "year": 2017,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 80,
+   "text_ocr": "What is the total number of digits printed, if a book containing 150 pages is to be numbered from 1 to 150?",
+   "text_normalized": "What is the total number of digits printed, if a book containing 150 pages is to be numbered from 1 to 150?",
+   "options_ocr": {
+    "a": "262",
+    "b": "342",
+    "c": "360",
+    "d": "450 [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "262",
+    "b": "342",
+    "c": "360",
+    "d": "450"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2017/Preliminary/general-studies-paper-ii-16.pdf",
+   "pdf_page": 45,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  }
+ ]
+}

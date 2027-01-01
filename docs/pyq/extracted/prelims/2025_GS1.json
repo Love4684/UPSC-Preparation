@@ -1,0 +1,3868 @@
+{
+ "expected": 100,
+ "found": 100,
+ "missing": [],
+ "validator_passed": true,
+ "questions": [
+  {
+   "qid": "2025-P-GS1-Q001",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 1,
+   "text_ocr": "With reference to investments, consider the following : I. Bonds Il. Hedge Funds III. Stocks IV. Venture Capital How many of the above are treated as Alternative Investment Funds?",
+   "text_normalized": "With reference to investments, consider the following : I. Bonds II. Hedge Funds III. Stocks IV. Venture Capital How many of the above are treated as Alternative Investment Funds?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four"
+   },
+   "normalizations": [
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q002",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 2,
+   "text_ocr": "Which of the following are the sources of income for the Reserve Bank of India? I. Buying and selling Government bonds II. Buying and selling foreign currency III. Pension fund management IV. Lending to private companies V. Printing and distributing currency notes Select the correct answer using the code given below.",
+   "text_normalized": "Which of the following are the sources of income for the Reserve Bank of India? I. Buying and selling Government bonds II. Buying and selling foreign currency III. Pension fund management IV. Lending to private companies V. Printing and distributing currency notes Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "I and II only",
+    "b": "Ml, Ill and IV",
+    "c": "I, Ill, IV and V",
+    "d": "1, Il and V"
+   },
+   "options_normalized": {
+    "a": "I and II only",
+    "b": "Ml, III and IV",
+    "c": "I, III, IV and V",
+    "d": "1, II and V"
+   },
+   "normalizations": [
+    "roman:Ill->III",
+    "roman:Ill->III",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q003",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 3,
+   "text_ocr": "With reference to the Government of India, consider the following information : Organization| Some of its | It works functions under Directorate of |Enforcement |Internal Enforcement |jof the Security Fugitive Division-I, Economic Ministry of Offenders Home Affairs Act, 2018 Directorate of|Enforces the |Department Revenue Provisions of jof Revenue, Intelligence |the Customs |Ministry of Act, 1962 Finance III.| Directorate Carrying out |Department General of big data of Revenue, Systems analytics to |Ministry of , and Data assist tax Finance Management |officers for better policy and nabbing tax evaders In how many of the above rows is the information correctly matched?",
+   "text_normalized": "With reference to the Government of India, consider the following information : Organization| Some of its | It works functions under Directorate of |Enforcement |Internal Enforcement |jof the Security Fugitive Division-I, Economic Ministry of Offenders Home Affairs Act, 2018 Directorate of|Enforces the |Department Revenue Provisions of jof Revenue, Intelligence |the Customs |Ministry of Act, 1962 Finance III.| Directorate Carrying out |Department General of big data of Revenue, Systems analytics to |Ministry of , and Data assist tax Finance Management |officers for better policy and nabbing tax evaders In how many of the above rows is the information correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None LVPK-O-PSO/56A 3"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "table_in_stem_ocr_scrambled",
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q004",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 4,
+   "text_ocr": "Consider the following statements : I. The Reserve Bank of India mandates all the listed companies in India to submit a Business Responsibility and Sustainability Report (BRSR). Il. In India, a company submitting a BRSR makes disclosures in the report that are largely non-financial in nature. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements : I. The Reserve Bank of India mandates all the listed companies in India to submit a Business Responsibility and Sustainability Report (BRSR). II. In India, a company submitting a BRSR makes disclosures in the report that are largely non-financial in nature. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "normalizations": [
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q005",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 5,
+   "text_ocr": "Consider the following statements : Statement I : In India, income from allied agricultural activities like poultry farming and wool rearing in rural areas is exempted from any tax. Statement II : In India, rural agricultural land is not considered a capital asset under the provisions of the Income-tax Act, 1961. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : In India, income from allied agricultural activities like poultry farming and wool rearing in rural areas is exempted from any tax. Statement II : In India, rural agricultural land is not considered a capital asset under the provisions of the Income-tax Act, 1961. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement: I- is. correct:-. but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement: I- is. correct:-. but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q006",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 6,
+   "text_ocr": "Consider the following statements : I. India has joined the Minerals Security Partnership as a member. II. India is a resource-rich country in all the 30 critical minerals that it has identified. Ill. The Parliament in 2023 has amended the Mines and Minerals (Development and Regulation) Act, 1957 empowering the Central Government to exclusively auction mining lease and composite license for certain critical minerals. Which of the statements given above are correct?",
+   "text_normalized": "Consider the following statements : I. India has joined the Minerals Security Partnership as a member. II. India is a resource-rich country in all the 30 critical minerals that it has identified. III. The Parliament in 2023 has amended the Mines and Minerals (Development and Regulation) Act, 1957 empowering the Central Government to exclusively auction mining lease and composite license for certain critical minerals. Which of the statements given above are correct?",
+   "options_ocr": {
+    "a": "IT and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "I, II and III [P:T;0:"
+   },
+   "options_normalized": {
+    "a": "IT and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "I, II and III"
+   },
+   "normalizations": [
+    "roman:Ill->III",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q007",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 7,
+   "text_ocr": "Consider the following statements : Statement I : As regards returns from an investment in a company, generally, bondholders are considered to be relatively at lower risk than stockholders. Statement II : Bondholders are lenders to a company whereas stockholders are its owners. Statement III : For repayment purpose, bond- holders are prioritized over stockholders by a company. ¢ Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : As regards returns from an investment in a company, generally, bondholders are considered to be relatively at lower risk than stockholders. Statement II : Bondholders are lenders to a company whereas stockholders are its owners. Statement III : For repayment purpose, bond- holders are prioritized over stockholders by a company. ¢ Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement II and Statement III are correct and both of them : explain Statement I",
+    "b": "Both Statement I and Statement II are correct and Statement I explains Statement II",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement II and Statement III are correct and both of them : explain Statement I",
+    "b": "Both Statement I and Statement II are correct and Statement I explains Statement II",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q008",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 8,
+   "text_ocr": "Consider the following statements : I. India accounts for a very large portion of all equity option contracts traded globally thus exhibiting a great boom. Il. India’s stock market has grown rapidly in the recent past even overtaking Hong Kong’s at some , point of time. Ill. There is no regulatory body either to warn the small investors about ; the risks of options trading or to act on unregistered financial advisors in this regard. Which of the statements given above are correct?",
+   "text_normalized": "Consider the following statements : I. India accounts for a very large portion of all equity option contracts traded globally thus exhibiting a great boom. II. India’s stock market has grown rapidly in the recent past even overtaking Hong Kong’s at some , point of time. III. There is no regulatory body either to warn the small investors about ; the risks of options trading or to act on unregistered financial advisors in this regard. Which of the statements given above are correct?",
+   "options_ocr": {
+    "a": "I and II only",
+    "b": "II and II only",
+    "c": "1 and III only",
+    "d": "I, II and III LVPK-O-PSO/56A 5"
+   },
+   "options_normalized": {
+    "a": "I and II only",
+    "b": "II and II only",
+    "c": "1 and III only",
+    "d": "I, II and III"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q009",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 9,
+   "text_ocr": "Consider the following statements : Statement I : Circular economy reduces. the emissions of greenhouse gases. Statement II : Circular economy reduces the use of raw materials as inputs. Statement III : Circular economy reduces wastage in the production process. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : Circular economy reduces. the emissions of greenhouse gases. Statement II : Circular economy reduces the use of raw materials as inputs. Statement III : Circular economy reduces wastage in the production process. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q010",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 10,
+   "text_ocr": "Consider the following statements : I. Capital receipts create a liability or cause a reduction in the assets of the Government. II. Borrowings and disinvestment are capital receipts. III. Interest received on loans creates a liability of the Government. Which of the statements given above are correct?",
+   "text_normalized": "Consider the following statements : I. Capital receipts create a liability or cause a reduction in the assets of the Government. II. Borrowings and disinvestment are capital receipts. III. Interest received on loans creates a liability of the Government. Which of the statements given above are correct?",
+   "options_ocr": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "1, Il and III [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "1, II and III"
+   },
+   "normalizations": [
+    "footer_residue_removed",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q011",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 11,
+   "text_ocr": "Consider the following statements about Raja Ram Mohan Roy : I. He possessed great love and respect for the traditional philosophical systems of the East. Il. He desired his countrymen to accept the rational and scientific approach and the principle of human dignity and social equality of all men and women. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements about Raja Ram Mohan Roy : I. He possessed great love and respect for the traditional philosophical systems of the East. II. He desired his countrymen to accept the rational and scientific approach and the principle of human dignity and social equality of all men and women. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "Il only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q012",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 12,
+   "text_ocr": "Consider the following subjects with regard to Non-Cooperation Programme : I. Boycott of law-courts and foreign cloth Il. Observance of strict non-violence Ill. Retention of titles and honours without using them in public IV. Establishment of Panchayats for settling disputes How many of the above were parts of Non-Cooperation Programme?",
+   "text_normalized": "Consider the following subjects with regard to Non-Cooperation Programme : I. Boycott of law-courts and foreign cloth II. Observance of strict non-violence III. Retention of titles and honours without using them in public IV. Establishment of Panchayats for settling disputes How many of the above were parts of Non-Cooperation Programme?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four LVPK-O-PSO/56A"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q013",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 13,
+   "text_ocr": "The irrigation device called ‘Araghatta’ was",
+   "text_normalized": "The irrigation device called ‘Araghatta’ was",
+   "options_ocr": {
+    "a": "a water bag made of leather pulled over a pulley",
+    "b": "a large wheel with earthen pots tied to the outer ends of its spokes",
+    "c": "a larger earthen pot driven by bullocks",
+    "d": "a large water bucket pulled up by rope directly by hand"
+   },
+   "options_normalized": {
+    "a": "a water bag made of leather pulled over a pulley",
+    "b": "a large wheel with earthen pots tied to the outer ends of its spokes",
+    "c": "a larger earthen pot driven by bullocks",
+    "d": "a large water bucket pulled up by rope directly by hand"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q014",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 14,
+   "text_ocr": "Who among the following rulers in ancient India had assumed the titles Mattavilasa’, Vichitrachitta’ and ‘Gunabhara’?",
+   "text_normalized": "Who among the following rulers in ancient India had assumed the titles Mattavilasa’, Vichitrachitta’ and ‘Gunabhara’?",
+   "options_ocr": {
+    "a": "Mahendravarman I",
+    "b": "Simhavishnu",
+    "c": "Narasimhavarman I",
+    "d": "Simhavarman"
+   },
+   "options_normalized": {
+    "a": "Mahendravarman I",
+    "b": "Simhavishnu",
+    "c": "Narasimhavarman I",
+    "d": "Simhavarman"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q015",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 15,
+   "text_ocr": "Fa-hien (Faxian), the Chinese pilgrim, travelled to India during the reign of",
+   "text_normalized": "Fa-hien (Faxian), the Chinese pilgrim, travelled to India during the reign of",
+   "options_ocr": {
+    "a": "Samudragupta",
+    "b": "Chandragupta II",
+    "c": "Kumaragupta I",
+    "d": "Skandagupta [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Samudragupta",
+    "b": "Chandragupta II",
+    "c": "Kumaragupta I",
+    "d": "Skandagupta"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q016",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 16,
+   "text_ocr": "Who among the following led a successful military campaign against the kingdom of Srivijaya, the powerful maritime State, which ruled the Malay Peninsula, Sumatra, Java and the neighbouring islands?",
+   "text_normalized": "Who among the following led a successful military campaign against the kingdom of Srivijaya, the powerful maritime State, which ruled the Malay Peninsula, Sumatra, Java and the neighbouring islands?",
+   "options_ocr": {
+    "a": ". Amoghavarsha (Rashtrakuta)",
+    "b": "Prataparudra (Kakatiya)",
+    "c": "Rajendra I (Chola)",
+    "d": "Vishnuvardhana (Hoysala)"
+   },
+   "options_normalized": {
+    "a": ". Amoghavarsha (Rashtrakuta)",
+    "b": "Prataparudra (Kakatiya)",
+    "c": "Rajendra I (Chola)",
+    "d": "Vishnuvardhana (Hoysala)"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q017",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 17,
+   "text_ocr": "With reference to ancient India (600-322 BC), consider the following pairs : Territorial River flowing region in the region I. Asmaka : Godavari Il. Kamboja =: Vipas Il. Avanti : Mahanadi IV. Kosala : Sarayu How many of the pairs given above are correctly matched?",
+   "text_normalized": "With reference to ancient India (600-322 BC), consider the following pairs : Territorial River flowing region in the region I. Asmaka : Godavari II. Kamboja =: Vipas II. Avanti : Mahanadi IV. Kosala : Sarayu How many of the pairs given above are correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four LVPK-O-PSO/56A"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q018",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 18,
+   "text_ocr": "The first Gandharva Mahavidyalaya, a music training school, was set up in 1901 by Vishnu Digambar Paluskar in",
+   "text_normalized": "The first Gandharva Mahavidyalaya, a music training school, was set up in 1901 by Vishnu Digambar Paluskar in",
+   "options_ocr": {
+    "a": "Delhi",
+    "b": "Gwalior",
+    "c": "Ujjain",
+    "d": "Lahore"
+   },
+   "options_normalized": {
+    "a": "Delhi",
+    "b": "Gwalior",
+    "c": "Ujjain",
+    "d": "Lahore"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q019",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 19,
+   "text_ocr": "Ashokan inscriptions suggest that the ‘Pradeshika’, ‘Rajuka’ and ‘Yukta’ were important officers at the",
+   "text_normalized": "Ashokan inscriptions suggest that the ‘Pradeshika’, ‘Rajuka’ and ‘Yukta’ were important officers at the",
+   "options_ocr": {
+    "a": "village-level administration",
+    "b": "district-level administration",
+    "c": "provincial administration",
+    "d": "level of the central administration"
+   },
+   "options_normalized": {
+    "a": "village-level administration",
+    "b": "district-level administration",
+    "c": "provincial administration",
+    "d": "level of the central administration"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q020",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 20,
+   "text_ocr": "Consider the following statements in respect of the Non-Cooperation Movement : I. The Congress’ declared _ the attainment of ‘Swaraj’ by all legitimate and peaceful means to be its objective. II. It was to be implemented in stages with civil disobedience and non- payment of taxes for the next stage only if ‘Swaraj’ did not come within a year and the Government resorted to repression. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements in respect of the Non-Cooperation Movement : I. The Congress’ declared _ the attainment of ‘Swaraj’ by all legitimate and peaceful means to be its objective. II. It was to be implemented in stages with civil disobedience and non- payment of taxes for the next stage only if ‘Swaraj’ did not come within a year and the Government resorted to repression. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q021",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 21,
+   "text_ocr": "Consider the following countries : I. Austria Il. Bulgaria ' Wil. Croatia IV. Serbia V. Sweden VI. North Macedonia How many of the above are members of the North Atlantic Treaty Organization? : (a) Only three (b) Only four",
+   "text_normalized": "Consider the following countries : I. Austria II. Bulgaria ' Wil. Croatia IV. Serbia V. Sweden VI. North Macedonia How many of the above are members of the North Atlantic Treaty Organization? : (a) Only three (b) Only four",
+   "options_ocr": {
+    "a": "Only five",
+    "b": "All the six é 22. Consider the following countries : I. Bolivia Il. Brazil Ill. Colombia IV. Ecuador \" V. Paraguay VI. Venezuela Andes mountains pass through how many of the above countries?",
+    "c": "Only two",
+    "d": "Only three"
+   },
+   "options_normalized": {
+    "a": "Only five",
+    "b": "All the six é 22. Consider the following countries : I. Bolivia II. Brazil III. Colombia IV. Ecuador \" V. Paraguay VI. Venezuela Andes mountains pass through how many of the above countries?",
+    "c": "Only two",
+    "d": "Only three"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_c"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q022",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 22,
+   "text_ocr": "Consider the following countries : I. Bolivia Il. Brazil Ill. Colombia IV. Ecuador V. Paraguay VI. Venezuela Andes mountains pass through how many of the above countries?",
+   "text_normalized": "Consider the following countries : I. Bolivia II. Brazil III. Colombia IV. Ecuador V. Paraguay VI. Venezuela Andes mountains pass through how many of the above countries?",
+   "options_ocr": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "Only five"
+   },
+   "options_normalized": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "Only five"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q023",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 23,
+   "text_ocr": "Consider the following water bodies : I. Lake Tanganyika Il. Lake Tonlé Sap Ill. Patos Lagoon Through how many of them does the equator pass?",
+   "text_normalized": "Consider the following water bodies : I. Lake Tanganyika II. Lake Tonlé Sap III. Patos Lagoon Through how many of them does the equator pass?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q024",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 24,
+   "text_ocr": "Consider the following statements about ’ turmeric during the year 2022-23 : I. India is the largest producer and exporter of turmeric in the world. II. More than 30 varieties of turmeric are grown in India. Ill. Maharashtra, Telangana, Karnataka and Tamil Nadu are major turmeric producing States in India. LVPK-O-PSO/56A ] Which of the statements given above are correct?",
+   "text_normalized": "Consider the following statements about ’ turmeric during the year 2022-23 : I. India is the largest producer and exporter of turmeric in the world. II. More than 30 varieties of turmeric are grown in India. III. Maharashtra, Telangana, Karnataka and Tamil Nadu are major turmeric producing States in India.",
+   "options_ocr": {
+    "a": "1 and II only",
+    "b": "I and III only",
+    "c": "1 and Ill only",
+    "d": "1, Il and Ill"
+   },
+   "options_normalized": {
+    "a": "1 and II only",
+    "b": "I and III only",
+    "c": "1 and III only",
+    "d": "1, II and III"
+   },
+   "normalizations": [
+    "footer_residue_removed",
+    "roman:Ill->III",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q025",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 25,
+   "text_ocr": "Which of the following are the evidences of the phenomenon of continental drift? I. The belt of ancient rocks from Brazil coast matches with those from Western Africa. Il. The gold deposits of Ghana are derived from the Brazil plateau when the two continents lay side by side. Ill. The Gondwana system of sediments from India is known to have its counterparts in six different landmasses of the Southern Hemisphere. Select the correct answer using the code given below.",
+   "text_normalized": "Which of the following are the evidences of the phenomenon of continental drift? I. The belt of ancient rocks from Brazil coast matches with those from Western Africa. II. The gold deposits of Ghana are derived from the Brazil plateau when the two continents lay side by side. III. The Gondwana system of sediments from India is known to have its counterparts in six different landmasses of the Southern Hemisphere. Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "I and III only",
+    "b": "1 and II only",
+    "c": "1, II and Il",
+    "d": "Il and III only"
+   },
+   "options_normalized": {
+    "a": "I and III only",
+    "b": "1 and II only",
+    "c": "1, II and II",
+    "d": "II and III only"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q026",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 26,
+   "text_ocr": "Consider the following statements : Statement I : The amount of dust particles in the atmosphere is more in subtropical and temperate areas than in equatorial and polar regions. Statement II : Subtropical and temperate areas have less dry winds. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : The amount of dust particles in the atmosphere is more in subtropical and temperate areas than in equatorial and polar regions. Statement II : Subtropical and temperate areas have less dry winds. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement ~I is: ‘correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement ~I is: ‘correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q027",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 27,
+   "text_ocr": "Consider the following statements : Statement I : In January, in the Northern Hemisphere, the isotherms bend equatorward while crossing the landmasses, and poleward while crossing the oceans. Statement II : In January, the air over the oceans is warmer than that over the landmasses in the Northern Hemisphere. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : In January, in the Northern Hemisphere, the isotherms bend equatorward while crossing the landmasses, and poleward while crossing the oceans. Statement II : In January, the air over the oceans is warmer than that over the landmasses in the Northern Hemisphere. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement I and Statement II are correct and Statement MII explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement I and Statement II are correct and Statement MII explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q028",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 28,
+   "text_ocr": "Consider the following statements : Statement I : In the context of effect of water on rocks, chalk is known as a very permeable rock whereas clay is known as quite an impermeable or least permeable rock. Statement II : Chalk is porous and hence can absorb water. Statement III : Clay is not at all porous. ° Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : In the context of effect of water on rocks, chalk is known as a very permeable rock whereas clay is known as quite an impermeable or least permeable rock. Statement II : Chalk is porous and hence can absorb water. Statement III : Clay is not at all porous. ° Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I LVPK-O-PSO/56A",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor State- ment III is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor State- ment III is correct"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q029",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 29,
+   "text_ocr": "Consider the following statements : I. Without the atmosphere, temperature would be well below freezing point everywhere on the Earth’s surface. II. Heat absorbed and trapped by the atmosphere maintains our planet’s average temperature. III. Atmosphere’s gases, like carbon dioxide, are particularly good at absorbing and trapping radiation. Which of the statements given above are correct?",
+   "text_normalized": "Consider the following statements : I. Without the atmosphere, temperature would be well below freezing point everywhere on the Earth’s surface. II. Heat absorbed and trapped by the atmosphere maintains our planet’s average temperature. III. Atmosphere’s gases, like carbon dioxide, are particularly good at absorbing and trapping radiation. Which of the statements given above are correct?",
+   "options_ocr": {
+    "a": "I and III only",
+    "b": "I and II only",
+    "c": "1, I and III",
+    "d": "II and III only"
+   },
+   "options_normalized": {
+    "a": "I and III only",
+    "b": "I and II only",
+    "c": "1, I and III",
+    "d": "II and III only"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q030",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 30,
+   "text_ocr": "Consider the following statements about the Rashtriya Gokul Mission : I. It is important for the upliftment of rural poor as majority of low producing indigenous animals are with small and marginal farmers and landless labourers. Il. It was initiated to promote indigenous cattle and _ buffalo rearing and conservation in a scientific and holistic manner. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements about the Rashtriya Gokul Mission : I. It is important for the upliftment of rural poor as majority of low producing indigenous animals are with small and marginal farmers and landless labourers. II. It was initiated to promote indigenous cattle and _ buffalo rearing and conservation in a scientific and holistic manner. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q031",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 31,
+   "text_ocr": "Consider the following statements : Statement I : Studies indicate that carbon dioxide emissions from cement industry account for more than 5% of global carbon emissions. Statement II : Silica-bearing clay is mixed with limestone while manufacturing cement. Statement III : Limestone is converted into lime during clinker production for cement manufacturing. , Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : Studies indicate that carbon dioxide emissions from cement industry account for more than 5% of global carbon emissions. Statement II : Silica-bearing clay is mixed with limestone while manufacturing cement. Statement III : Limestone is converted into lime during clinker production for cement manufacturing. , Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement II and Statement III : are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and Ill is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement II and Statement III : are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "normalizations": [
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q032",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 32,
+   "text_ocr": "Consider the following statements : Statement I : At the 28th United Nations Climate Change Conference (COP28), India refrained from signing the ‘Declara- : tion on Climate and Health’. Statement II : The COP28 Declaration on Climate : and Health is a binding declaration; and if signed, it becomes manda- tory to decarbonize health sector. Statement III : If India’s health sector is decarbonized, the resilience of its health-care system may _ be compromised. LVPK-O-PSO/56A Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : At the 28th United Nations Climate Change Conference (COP28), India refrained from signing the ‘Declara- : tion on Climate and Health’. Statement II : The COP28 Declaration on Climate : and Health is a binding declaration; and if signed, it becomes manda- tory to decarbonize health sector. Statement III : If India’s health sector is decarbonized, the resilience of its health-care system may _ be compromised.",
+   "options_ocr": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q033",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 33,
+   "text_ocr": "Consider the following statements : Statement I : Scientific studies suggest that a shift is taking place in the Earth’s rotation and axis. Statement II : Solar flares and associated coronal mass ejections bombarded the Earth’s outermost atmosphere with tremendous amount of energy. Statement III : As the Earth’s polar ice melts, the water tends to move towards the equator. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : Scientific studies suggest that a shift is taking place in the Earth’s rotation and axis. Statement II : Solar flares and associated coronal mass ejections bombarded the Earth’s outermost atmosphere with tremendous amount of energy. Statement III : As the Earth’s polar ice melts, the water tends to move towards the equator. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q034",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 34,
+   "text_ocr": "Consider the following statements : Statement I| : Article 6 of the Paris Agreement on climate change is frequently discussed in global discussions on sustainable development and climate change. Statement II : Article 6 of the Paris Agreement on climate change sets out the principles of carbon markets. Statement III : Article 6 of the Paris Agreement on climate change intends to promote inter-country non-market strategies to reach their climate targets. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement II : Article 6 of the Paris Agreement on climate change is frequently discussed in global discussions on sustainable development and climate change. Statement II : Article 6 of the Paris Agreement on climate change sets out the principles of carbon markets. Statement III : Article 6 of the Paris Agreement on climate change intends to promote inter-country non-market strategies to reach their climate targets. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and Ill is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "normalizations": [
+    "roman:I|->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q035",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 35,
+   "text_ocr": "Which one of the following launched the ‘Nature Solutions Finance Hub for Asia and the Pacific’?",
+   "text_normalized": "Which one of the following launched the ‘Nature Solutions Finance Hub for Asia and the Pacific’?",
+   "options_ocr": {
+    "a": "The Asian Development Bank (ADB)",
+    "b": "The Asian Infrastructure Invest- ment Bank (AIIB)",
+    "c": "The New Development Bank (NDB)",
+    "d": "The International Bank for Recon- struction and Development (IBRD) LVPK-O-PSO/56A aly"
+   },
+   "options_normalized": {
+    "a": "The Asian Development Bank (ADB)",
+    "b": "The Asian Infrastructure Invest- ment Bank (AIIB)",
+    "c": "The New Development Bank (NDB)",
+    "d": "The International Bank for Recon- struction and Development (IBRD)"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q036",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 36,
+   "text_ocr": "With reference to ‘Direct Air Capture’, an emerging technology, which of the following statements is/are correct? I. It can be used as a way of carbon sequestration. Il. It can be a valuable approach for plastic production and in food processing. Ill. In aviation, it can be a source of carbon for combining with hydrogen to create synthetic low-carbon fuel. Select the correct answer using the code given below.",
+   "text_normalized": "With reference to ‘Direct Air Capture’, an emerging technology, which of the following statements is/are correct? I. It can be used as a way of carbon sequestration. II. It can be a valuable approach for plastic production and in food processing. III. In aviation, it can be a source of carbon for combining with hydrogen to create synthetic low-carbon fuel. Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "I and II only",
+    "b": "Ill only",
+    "c": "1, Il and II",
+    "d": "None of the above statements is correct"
+   },
+   "options_normalized": {
+    "a": "I and II only",
+    "b": "III only",
+    "c": "1, II and II",
+    "d": "None of the above statements is correct"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Ill->III",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q037",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 37,
+   "text_ocr": "Regarding Peacock tarantula (Gooty tarantula), consider the following statements : I. It is an omnivorous crustacean. Il. Its natural habitat in India is only limited to some forest areas. Ill. In its natural habitat, it is an arboreal species. Which of the statements given above is/are correct?",
+   "text_normalized": "Regarding Peacock tarantula (Gooty tarantula), consider the following statements : I. It is an omnivorous crustacean. II. Its natural habitat in India is only limited to some forest areas. III. In its natural habitat, it is an arboreal species. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "1 and Ill",
+    "c": "Il only",
+    "d": "I and Ill [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "1 and III",
+    "c": "II only",
+    "d": "I and III"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "footer_residue_removed",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q038",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 38,
+   "text_ocr": "Consider the following statements : I. Carbon dioxide (CO) emissions in India are less than 0:5 t CO,/ capita. Il. In terms of CO, emissions from fuel combustion, India ranks second in Asia-Pacific region. Ill. Electricity and heat producers are the largest sources of CO, emissions in India. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements : I. Carbon dioxide (CO) emissions in India are less than 0:5 t CO,/ capita. II. In terms of CO, emissions from fuel combustion, India ranks second in Asia-Pacific region. III. Electricity and heat producers are the largest sources of CO, emissions in India. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "1 and III only",
+    "b": "Il only",
+    "c": "Il and III only",
+    "d": "1, and Wl"
+   },
+   "options_normalized": {
+    "a": "1 and III only",
+    "b": "II only",
+    "c": "II and III only",
+    "d": "1, and Wl"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q039",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 39,
+   "text_ocr": "Consider the following pairs : Plant Description I. Cassava : Woody shrub Il. Ginger : Herb with pseudostem Ill. Malabar spinach : Herbaceous climber IV. Mint : Annual shrub V. Papaya : Woody shrub LVPK-O-PSO/56A How many of the above pairs are correctly matched?",
+   "text_normalized": "Consider the following pairs : Plant Description I. Cassava : Woody shrub II. Ginger : Herb with pseudostem III. Malabar spinach : Herbaceous climber IV. Mint : Annual shrub V. Papaya : Woody shrub",
+   "options_ocr": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "All the five"
+   },
+   "options_normalized": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "All the five"
+   },
+   "normalizations": [
+    "footer_residue_removed",
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q040",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 40,
+   "text_ocr": "With reference to the planet Earth, consider the following statements : I. Rain forests produce more oxygen than that produced by oceans. Il. Marine phytoplankton and photo- synthetic bacteria produce about 50% of world’s oxygen. Ill. Well-oxygenated surface water contains several folds higher oxygen than that in atmospheric air. Which of the statements given above is/are correct?",
+   "text_normalized": "With reference to the planet Earth, consider the following statements : I. Rain forests produce more oxygen than that produced by oceans. II. Marine phytoplankton and photo- synthetic bacteria produce about 50% of world’s oxygen. III. Well-oxygenated surface water contains several folds higher oxygen than that in atmospheric air. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I and Il",
+    "b": "II only",
+    "c": "1 and II",
+    "d": "None of the above statements is correct [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "I and II",
+    "b": "II only",
+    "c": "1 and II",
+    "d": "None of the above statements is correct"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q041",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 41,
+   "text_ocr": "Consider the following types of vehicles : I. Full battery electric vehicles Il. Hydrogen fuel cell vehicles Ill. Fuel cell-electric hybrid vehicles How many of the above are considered as alternative powertrain vehicles?",
+   "text_normalized": "Consider the following types of vehicles : I. Full battery electric vehicles II. Hydrogen fuel cell vehicles III. Fuel cell-electric hybrid vehicles How many of the above are considered as alternative powertrain vehicles?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q042",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 42,
+   "text_ocr": "With reference to Unmanned Aerial Vehicles (UAVs), consider the following statements : I. All types of UAVs can do vertical landing. Il. All types of UAVs can do automated hovering. Ill. All types of UAVs can use battery only as a source of power supply. How many of the statements given above are correct?",
+   "text_normalized": "With reference to Unmanned Aerial Vehicles (UAVs), consider the following statements : I. All types of UAVs can do vertical landing. II. All types of UAVs can do automated hovering. III. All types of UAVs can use battery only as a source of power supply. How many of the statements given above are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q043",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 43,
+   "text_ocr": "In the context of electric vehicle batteries, consider the following elements : I. Cobalt II. Graphite Ill. Lithium IV. Nickel How many of the above usually make up battery cathodes?",
+   "text_normalized": "In the context of electric vehicle batteries, consider the following elements : I. Cobalt II. Graphite III. Lithium IV. Nickel How many of the above usually make up battery cathodes?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four LVPK-O-PSO/56A 21"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four"
+   },
+   "normalizations": [
+    "roman:Ill->III",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q044",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 44,
+   "text_ocr": "Consider the following : I. Cigarette butts Il. Eyeglass lenses Ill. Car tyres How many of them contain plastic?",
+   "text_normalized": "Consider the following : I. Cigarette butts II. Eyeglass lenses III. Car tyres How many of them contain plastic?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q045",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 45,
+   "text_ocr": "Consider the following substances : I. Ethanol Il. Nitroglycerine Ill. Urea Coal gasification technology can be used in the production of how many of them?",
+   "text_normalized": "Consider the following substances : I. Ethanol II. Nitroglycerine III. Urea Coal gasification technology can be used in the production of how many of them?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q046",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 46,
+   "text_ocr": "What is the common characteristic of the — chemical substances generally known as CL-20, HMX and LLM-105, which are sometimes talked about in media?",
+   "text_normalized": "What is the common characteristic of the — chemical substances generally known as CL-20, HMX and LLM-105, which are sometimes talked about in media?",
+   "options_ocr": {
+    "a": "These are alternatives to hydro- fluorocarbon refrigerants",
+    "b": "These are explosives in military weapons",
+    "c": "These are high-energy fuels for cruise missiles",
+    "d": "These are fuels for rocket propulsion 21 Pee,"
+   },
+   "options_normalized": {
+    "a": "These are alternatives to hydro- fluorocarbon refrigerants",
+    "b": "These are explosives in military weapons",
+    "c": "These are high-energy fuels for cruise missiles",
+    "d": "These are fuels for rocket propulsion 21 Pee,"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q047",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 47,
+   "text_ocr": "Consider the following statements : I. It is expected that Majorana 1 chip will enable quantum computing. Il. Majorana 1 chip  has_ been introduced by Amazon Web Services (AWS). Ill. Deep learning is a subset of machine learning. Which of the statements given above are correct?",
+   "text_normalized": "Consider the following statements : I. It is expected that Majorana 1 chip will enable quantum computing. II. Majorana 1 chip  has_ been introduced by Amazon Web Services (AWS). III. Deep learning is a subset of machine learning. Which of the statements given above are correct?",
+   "options_ocr": {
+    "a": "1 and II only",
+    "b": "Il and III only",
+    "c": "1 and III only",
+    "d": "1, Il and Ill"
+   },
+   "options_normalized": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "1 and III only",
+    "d": "1, II and III"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q048",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 48,
+   "text_ocr": "With reference to monoclonal antibodies, often mentioned in news, consider the following statements : I. They are man-made proteins. Il. They stimulate immunological function due to their ability to bind to specific antigens. Ill. They are used in treating viral infections like that of Nipah virus. Which of the statements given above are correct?",
+   "text_normalized": "With reference to monoclonal antibodies, often mentioned in news, consider the following statements : I. They are man-made proteins. II. They stimulate immunological function due to their ability to bind to specific antigens. III. They are used in treating viral infections like that of Nipah virus. Which of the statements given above are correct?",
+   "options_ocr": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "1, Il and Ill"
+   },
+   "options_normalized": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "1, II and III"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q049",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 49,
+   "text_ocr": "Consider the following statements : I. No virus can survive in ocean waters. Il. No virus can infect bacteria. Il]. No virus can change the cellular transcriptional activity in host cells. LVPK-O-PSO/56A 23 How many of the statements given above are correct?",
+   "text_normalized": "Consider the following statements : I. No virus can survive in ocean waters. II. No virus can infect bacteria. II]. No virus can change the cellular transcriptional activity in host cells.",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "footer_residue_removed",
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q050",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 50,
+   "text_ocr": "Consider the following statements : Statement I : Activated carbon is a good and an attractive tool to remove pollutants from effluent streams and_ to remediate contaminants from various industries. Statement II : Activated carbon exhibits a large surface area and a strong potential for adsorbing heavy metals. Statement III : Activated carbon can be easily synthesized from environmental wastes with high carbon content. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : Activated carbon is a good and an attractive tool to remove pollutants from effluent streams and_ to remediate contaminants from various industries. Statement II : Activated carbon exhibits a large surface area and a strong potential for adsorbing heavy metals. Statement III : Activated carbon can be easily synthesized from environmental wastes with high carbon content. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and Ill is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "normalizations": [
+    "roman:Ill->III",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q051",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 51,
+   "text_ocr": "With reference to the Indian polity, consider the following statements : I. An Ordinance can amend any Central Act. Il. An Ordinance can abridge a Fundamental Right. Ill. An Ordinance can come into effect from a back date. Which of the statements given above are correct?",
+   "text_normalized": "With reference to the Indian polity, consider the following statements : I. An Ordinance can amend any Central Act. II. An Ordinance can abridge a Fundamental Right. III. An Ordinance can come into effect from a back date. Which of the statements given above are correct?",
+   "options_ocr": {
+    "a": "I and II only",
+    "b": "Il and Ill only",
+    "c": "1 and II only",
+    "d": "1, Il and Ill"
+   },
+   "options_normalized": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "1 and II only",
+    "d": "1, II and III"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q052",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 52,
+   "text_ocr": "Consider the following pairs : State Description I. Arunachal : The capital is named after Pradesh a fort, and the State has two National Parks Il. Nagaland : The State came into exis- tence on the basis of a Constitutional Amendment Act lil. Tripura : Initially a Part ‘C’ State, it became a centrally administered territory with the reorganization of States in 1956 and later attained the status of a full-fledged State How many of the above pairs are correctly matched?",
+   "text_normalized": "Consider the following pairs : State Description I. Arunachal : The capital is named after Pradesh a fort, and the State has two National Parks II. Nagaland : The State came into exis- tence on the basis of a Constitutional Amendment Act lil. Tripura : Initially a Part ‘C’ State, it became a centrally administered territory with the reorganization of States in 1956 and later attained the status of a full-fledged State How many of the above pairs are correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q053",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 53,
+   "text_ocr": "With reference to India, consider the following : I. The Inter-State Council II. The National Security Council Ill. Zonal Councils LVPK-O-PSO/56A 25 How many of the above’ were established as per the provisions of the Constitution of India?",
+   "text_normalized": "With reference to India, consider the following : I. The Inter-State Council II. The National Security Council III. Zonal Councils",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "footer_residue_removed",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q054",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 54,
+   "text_ocr": "Consider the following statements : I. The Constitution of India explicitly mentions that in certain spheres the Governor of a State acts in his/her own discretion. Il. The President of India can, of his/her own, reserve a bill passed by a State Legislature for his/her consideration without it being forwarded by the Governor of the State concerned. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements : I. The Constitution of India explicitly mentions that in certain spheres the Governor of a State acts in his/her own discretion. II. The President of India can, of his/her own, reserve a bill passed by a State Legislature for his/her consideration without it being forwarded by the Governor of the State concerned. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "Il only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q055",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 55,
+   "text_ocr": "Consider the following pairs : Provision in the Stated under Constitution of India I. Separation of Judiciary : The Directive from the Executive in Principles the public services of of the State the State Policy II. Valuing and preserving : The Funda- of the rich heritage of mental Duties our composite culture Ill. Prohibition of employ- : The Funda- ment of children below mental Rights the age of 14 years in factories How many of the above pairs are correctly matched?",
+   "text_normalized": "Consider the following pairs : Provision in the Stated under Constitution of India I. Separation of Judiciary : The Directive from the Executive in Principles the public services of of the State the State Policy II. Valuing and preserving : The Funda- of the rich heritage of mental Duties our composite culture III. Prohibition of employ- : The Funda- ment of children below mental Rights the age of 14 years in factories How many of the above pairs are correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "roman:Ill->III",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q056",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 56,
+   "text_ocr": "Consider the following statements : With reference to the Constitution of India, if an area in a State is declared as Scheduled Area under the Fifth Schedule I. the State Government loses its executive power in such areas and a local body assumes _ total administration Il. the Union Government can take over the total administration of such areas under certain circum- stances on the recommendations of the Governor Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements : With reference to the Constitution of India, if an area in a State is declared as Scheduled Area under the Fifth Schedule I. the State Government loses its executive power in such areas and a local body assumes _ total administration II. the Union Government can take over the total administration of such areas under certain circum- stances on the recommendations of the Governor Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "Il only",
+    "c": "Both I and II",
+    "d": "Neither I nor Il"
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q057",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 57,
+   "text_ocr": "With reference to India, consider the following pairs : Organization Union Ministry I. The National : Ministry of Automotive Board Commerce and Industry II: The Coir Board : Ministry of Heavy Industries Ill. The National : Ministry of Micro, Centre for Trade Small and Medium Information Enterprises How many of the above pairs are correctly matched?",
+   "text_normalized": "With reference to India, consider the following pairs : Organization Union Ministry I. The National : Ministry of Automotive Board Commerce and Industry II: The Coir Board : Ministry of Heavy Industries III. The National : Ministry of Micro, Centre for Trade Small and Medium Information Enterprises How many of the above pairs are correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q058",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 58,
+   "text_ocr": "Consider the following subjects under the Constitution of India : I. List Union List, in the Seventt Schedule Il. Extent of the executive power of < State Ill. Conditions of the Governor’s office LVPK-O-PSO/56A 27 For a constitutional amendment with respect to which of the above, ratification by the Legislatures of not less than one-half of the States is required before presenting the bill to the President of India for assent?",
+   "text_normalized": "Consider the following subjects under the Constitution of India : I. List Union List, in the Seventt Schedule II. Extent of the executive power of < State III. Conditions of the Governor’s office",
+   "options_ocr": {
+    "a": "1 and II only",
+    "b": "Il and III only",
+    "c": "1 and III only",
+    "d": "I, Il and Ill"
+   },
+   "options_normalized": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "1 and III only",
+    "d": "I, II and III"
+   },
+   "normalizations": [
+    "footer_residue_removed",
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q059",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 59,
+   "text_ocr": "With reference to the Indian polity, consider the following statements : I. The Governor of a State is not answerable to any court for the exercise and performance of the powers and duties of his/her office. Il. No criminal proceedings shall be instituted or continued against the Governor during his/her term of office. III. Members of a State Legislature are not liable to any proceedings in any court in respect of anything said within the House. Which of the statements given above are correct?",
+   "text_normalized": "With reference to the Indian polity, consider the following statements : I. The Governor of a State is not answerable to any court for the exercise and performance of the powers and duties of his/her office. II. No criminal proceedings shall be instituted or continued against the Governor during his/her term of office. III. Members of a State Legislature are not liable to any proceedings in any court in respect of anything said within the House. Which of the statements given above are correct?",
+   "options_ocr": {
+    "a": "I and II only",
+    "b": "I and III only",
+    "c": "1 and III only",
+    "d": "1, Il and Ill"
+   },
+   "options_normalized": {
+    "a": "I and II only",
+    "b": "I and III only",
+    "c": "1 and III only",
+    "d": "1, II and III"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q060",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 60,
+   "text_ocr": "Consider the following activities : I. Production of crude oil Il. Refining, storage and distribution of petroleum Ill. Marketing and sale of petroleum products IV. Production of natural gas How many of the above activities are regulated by the Petroleum and Natural Gas Regulatory Board in our country?",
+   "text_normalized": "Consider the following activities : I. Production of crude oil II. Refining, storage and distribution of petroleum III. Marketing and sale of petroleum products IV. Production of natural gas How many of the above activities are regulated by the Petroleum and Natural Gas Regulatory Board in our country?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four [RNO."
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four [RNO."
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q061",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 61,
+   "text_ocr": "Suppose the revenue expenditure is € 80,000 crores and the revenue receipts of the Government are 60,000 crores. The Government budget also shows borrowings of = 10,000 crores and interest payments of 6,000 crores. Which of the following statements are correct? I. Revenue deficit is € 20,000 crores. Il. Fiscal deficit is € 10,000 crores. Ill. Primary deficit is © 4,000 crores. Select the correct answer using the code given below.",
+   "text_normalized": "Suppose the revenue expenditure is € 80,000 crores and the revenue receipts of the Government are 60,000 crores. The Government budget also shows borrowings of = 10,000 crores and interest payments of 6,000 crores. Which of the following statements are correct? I. Revenue deficit is € 20,000 crores. II. Fiscal deficit is € 10,000 crores. III. Primary deficit is © 4,000 crores. Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "1 and III only",
+    "d": "1, Il and III"
+   },
+   "options_normalized": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "1 and III only",
+    "d": "1, II and III"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q062",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 62,
+   "text_ocr": "India is one of the founding members of the International North-South Transport Corridor (INSTC), a multimodal transportation corridor, which will connect",
+   "text_normalized": "India is one of the founding members of the International North-South Transport Corridor (INSTC), a multimodal transportation corridor, which will connect",
+   "options_ocr": {
+    "a": "India to Central Asia to Europe via Iran",
+    "b": "India to Central Asia via China",
+    "c": "India to South-East Asia through Bangladesh and Myanmar",
+    "d": "India to Europe through Azerbaijan"
+   },
+   "options_normalized": {
+    "a": "India to Central Asia to Europe via Iran",
+    "b": "India to Central Asia via China",
+    "c": "India to South-East Asia through Bangladesh and Myanmar",
+    "d": "India to Europe through Azerbaijan"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q063",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 63,
+   "text_ocr": "Consider the following statements : Statement I : Of the two major ethanol producers in the world, i.e., Brazil and the United States of America, the former produces more ethanol than the latter. Statement II : Unlike in the United States of America where corn is the principal feedstock for ethanol production, sugarcane is the principal feedstock for ethanol production in Brazil. LVPK-O-PSO/56A 29 Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : Of the two major ethanol producers in the world, i.e., Brazil and the United States of America, the former produces more ethanol than the latter. Statement II : Unlike in the United States of America where corn is the principal feedstock for ethanol production, sugarcane is the principal feedstock for ethanol production in Brazil.",
+   "options_ocr": {
+    "a": "Both Statement I and Statement II are correct and Statement Il explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "normalizations": [
+    "footer_residue_removed",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q064",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 64,
+   "text_ocr": "The World Bank warned that India could become one of the first places where wet-bulb temperatures routinely exceed 35°C. Which of the following statements best reflect(s) the implication of the above-said report? I. Peninsular India will most likely suffer from flooding, tropical cyclones and droughts. II. The survival of animals including humans will be affected as shedding of their body heat through perspiration becomes difficult. Select the correct answer using the code given below.",
+   "text_normalized": "The World Bank warned that India could become one of the first places where wet-bulb temperatures routinely exceed 35°C. Which of the following statements best reflect(s) the implication of the above-said report? I. Peninsular India will most likely suffer from flooding, tropical cyclones and droughts. II. The survival of animals including humans will be affected as shedding of their body heat through perspiration becomes difficult. Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "TI only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "TI only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q065",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 65,
+   "text_ocr": "A country’s fiscal deficit stands at €50,000 crores. It is receiving €10,000 crores through non-debt creating capital receipts. The country’s interest liabilities are © 1,500 crores. What is the gross primary deficit?",
+   "text_normalized": "A country’s fiscal deficit stands at €50,000 crores. It is receiving €10,000 crores through non-debt creating capital receipts. The country’s interest liabilities are © 1,500 crores. What is the gross primary deficit?",
+   "options_ocr": {
+    "a": "*48,500 crores",
+    "b": "*51,500 crores",
+    "c": "*58,500 crores",
+    "d": "None of the above [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "*48,500 crores",
+    "b": "*51,500 crores",
+    "c": "*58,500 crores",
+    "d": "None of the above"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q066",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 66,
+   "text_ocr": "Which of the following statements with regard to recommendations of the 15th Finance Commission of India are correct? I. It has recommended grants of €4,800 crores from the year 2022-23 to the year 2025-26 for incentivizing States to enhance educational outcomes. Il. 45% of the net proceeds of Union taxes are to be shared with States. Ill. *45,000 crores are to be kept as performance-based incentive for all States for carrying out agricultural reforms. IV. It reintroduced tax effort criteria to reward fiscal performance. Select the correct answer using the code given below.",
+   "text_normalized": "Which of the following statements with regard to recommendations of the 15th Finance Commission of India are correct? I. It has recommended grants of €4,800 crores from the year 2022-23 to the year 2025-26 for incentivizing States to enhance educational outcomes. II. 45% of the net proceeds of Union taxes are to be shared with States. III. *45,000 crores are to be kept as performance-based incentive for all States for carrying out agricultural reforms. IV. It reintroduced tax effort criteria to reward fiscal performance. Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "1, Il and III",
+    "b": "1, Il and IV",
+    "c": "1, II and IV",
+    "d": "Ul, Ill and IV"
+   },
+   "options_normalized": {
+    "a": "1, II and III",
+    "b": "1, II and IV",
+    "c": "1, II and IV",
+    "d": "Ul, III and IV"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q067",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 67,
+   "text_ocr": "Consider the following statements in respect of the International Bank for Reconstruction and Development (IBRD) : I. It provides loans and guarantees to middle income countries. II. It works single-handedly to help developing countries to reduce poverty. III. It was established to help Europe rebuild after the World War II. Which of the statements given above are correct?",
+   "text_normalized": "Consider the following statements in respect of the International Bank for Reconstruction and Development (IBRD) : I. It provides loans and guarantees to middle income countries. II. It works single-handedly to help developing countries to reduce poverty. III. It was established to help Europe rebuild after the World War II. Which of the statements given above are correct?",
+   "options_ocr": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I and II only",
+    "d": "I, Il and Ill"
+   },
+   "options_normalized": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I and II only",
+    "d": "I, II and III"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q068",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 68,
+   "text_ocr": "Consider the following statements in respect of RTGS and NEFT : I. In RTGS, the settlement time is instantaneous while in case of NEFT, it takes some time to settle payments. LVPK-O-PSO/56A II. In RTGS, the customer is charged for inward transactions while that is not the case for NEFT. III. Operating hours for RTGS are restricted on certain days while this is not true for NEFT. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements in respect of RTGS and NEFT : I. In RTGS, the settlement time is instantaneous while in case of NEFT, it takes some time to settle payments.",
+   "options_ocr": {
+    "a": "I only",
+    "b": "1 and Il",
+    "c": "1 and Ill",
+    "d": "Il only"
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "1 and II",
+    "c": "1 and III",
+    "d": "II only"
+   },
+   "normalizations": [
+    "footer_residue_removed",
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q069",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 69,
+   "text_ocr": "Consider the following countries : I. United Arab Emirates II. France Ill. Germany IV. Singapore V. Bangladesh How many countries amongst the above are there other than India where international merchant payments are accepted under UPI?",
+   "text_normalized": "Consider the following countries : I. United Arab Emirates II. France III. Germany IV. Singapore V. Bangladesh How many countries amongst the above are there other than India where international merchant payments are accepted under UPI?",
+   "options_ocr": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "All the five"
+   },
+   "options_normalized": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "All the five"
+   },
+   "normalizations": [
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q070",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 70,
+   "text_ocr": "Consider the following statements about PM Surya Ghar Muft Bijli Yojana’ : I. It targets installation of one crore solar rooftop panels in_ the residential sector. Il. The Ministry of New and Renewable Energy aims to impart training on installation, operation, mainte- nance and repairs of solar rooftop systems at grassroot levels. Ill. It aims to create more than three lakhs’ skilled manpower through fresh skilling, and up- skilling, under scheme component of capacity building. Which of the statements given above are correct?",
+   "text_normalized": "Consider the following statements about PM Surya Ghar Muft Bijli Yojana’ : I. It targets installation of one crore solar rooftop panels in_ the residential sector. II. The Ministry of New and Renewable Energy aims to impart training on installation, operation, mainte- nance and repairs of solar rooftop systems at grassroot levels. III. It aims to create more than three lakhs’ skilled manpower through fresh skilling, and up- skilling, under scheme component of capacity building. Which of the statements given above are correct?",
+   "options_ocr": {
+    "a": "1 and II only",
+    "b": "1 and III only",
+    "c": "II and II only",
+    "d": "1, Il and Il [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "1 and II only",
+    "b": "1 and III only",
+    "c": "II and II only",
+    "d": "1, II and II"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "footer_residue_removed",
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q071",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 71,
+   "text_ocr": "“Sedition has become my religion” was the famous statement given by Gandhiji at the time of",
+   "text_normalized": "“Sedition has become my religion” was the famous statement given by Gandhiji at the time of",
+   "options_ocr": {
+    "a": "the Champaran Satyagraha",
+    "b": "publicly violating Salt Law at Dandi",
+    "c": "attending the Second Round Table Conference in London",
+    "d": "the launch of the Quit India Movement"
+   },
+   "options_normalized": {
+    "a": "the Champaran Satyagraha",
+    "b": "publicly violating Salt Law at Dandi",
+    "c": "attending the Second Round Table Conference in London",
+    "d": "the launch of the Quit India Movement"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q072",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 72,
+   "text_ocr": "The famous female figurine known as . Dancing Girl’, found at Mohenjo-daro, is made of",
+   "text_normalized": "The famous female figurine known as . Dancing Girl’, found at Mohenjo-daro, is made of",
+   "options_ocr": {
+    "a": "carnelian",
+    "b": "clay",
+    "c": "bronze",
+    "d": "gold"
+   },
+   "options_normalized": {
+    "a": "carnelian",
+    "b": "clay",
+    "c": "bronze",
+    "d": "gold"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q073",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 73,
+   "text_ocr": "Who provided legal defence to the people arrested in the aftermath of Chaur Chaura incident?",
+   "text_normalized": "Who provided legal defence to the people arrested in the aftermath of Chaur Chaura incident?",
+   "options_ocr": {
+    "a": "C. R. Das",
+    "b": "Madan Mohan Malaviya an Krishna Kant",
+    "c": "Dr. Saifuddin Kitchlew and Khwaj Hasan Nizami",
+    "d": "M. A. Jinnah LVPK-O-PSO/56A i 33"
+   },
+   "options_normalized": {
+    "a": "C. R. Das",
+    "b": "Madan Mohan Malaviya an Krishna Kant",
+    "c": "Dr. Saifuddin Kitchlew and Khwaj Hasan Nizami",
+    "d": "M. A. Jinnah"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q074",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 74,
+   "text_ocr": "Subsequent to which one of the following events, Gandhiji, who consistently opposed untouchability and appealed for its eradication from all spheres, decided to include the upliftment of ‘Harijans’ in his political and social programme?",
+   "text_normalized": "Subsequent to which one of the following events, Gandhiji, who consistently opposed untouchability and appealed for its eradication from all spheres, decided to include the upliftment of ‘Harijans’ in his political and social programme?",
+   "options_ocr": {
+    "a": "The Poona Pact",
+    "b": "The Gandhi-Irwin Agreement (Delhi Pact)",
+    "c": "Arrest of Congress leadership at the time of the Quit India Movement",
+    "d": "Promulgation of the Government of India Act, 1935"
+   },
+   "options_normalized": {
+    "a": "The Poona Pact",
+    "b": "The Gandhi-Irwin Agreement (Delhi Pact)",
+    "c": "Arrest of Congress leadership at the time of the Quit India Movement",
+    "d": "Promulgation of the Government of India Act, 1935"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q075",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 75,
+   "text_ocr": "Consider the following fruits : I. Papaya II. Pineapple Ill. Guava How many of the above were introduced in India by the Portuguese in the sixteenth and seventeenth centuries?",
+   "text_normalized": "Consider the following fruits : I. Papaya II. Pineapple III. Guava How many of the above were introduced in India by the Portuguese in the sixteenth and seventeenth centuries?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q076",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 76,
+   "text_ocr": "Consider the following countries : I. United Kingdom Il. Denmark Ill. New Zealand IV. Australia V. Brazil How many of the above countries have 2 more than four time zones?",
+   "text_normalized": "Consider the following countries : I. United Kingdom II. Denmark III. New Zealand IV. Australia V. Brazil How many of the above countries have 2 more than four time zones?",
+   "options_ocr": {
+    "a": "All the five",
+    "b": "Only four",
+    "c": "Only three",
+    "d": "Only two 33 [-P:E0."
+   },
+   "options_normalized": {
+    "a": "All the five",
+    "b": "Only four",
+    "c": "Only three",
+    "d": "Only two 33 [-P:E0."
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q077",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 77,
+   "text_ocr": "Consider the following statements : I. Anadyr in Siberia and Nome in Alaska are a few kilometers from each other, but when people are waking up and getting set for breakfast in these cities, it would be different days. II. When it is Monday in Anadyr, it is Tuesday in Nome. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements : I. Anadyr in Siberia and Nome in Alaska are a few kilometers from each other, but when people are waking up and getting set for breakfast in these cities, it would be different days. II. When it is Monday in Anadyr, it is Tuesday in Nome. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "I only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "I only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q078",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 78,
+   "text_ocr": "Who among the following was _ the founder of the ‘Self-Respect Movement’?",
+   "text_normalized": "Who among the following was _ the founder of the ‘Self-Respect Movement’?",
+   "options_ocr": {
+    "a": "‘Periyar’ E. V. Ramaswamy Naicker",
+    "b": "Dr. B. R. Ambedkar",
+    "c": "Bhaskarrao Jadhav",
+    "d": "Dinkarrao Javalkar LVPK-O-PSO/56A 35"
+   },
+   "options_normalized": {
+    "a": "‘Periyar’ E. V. Ramaswamy Naicker",
+    "b": "Dr. B. R. Ambedkar",
+    "c": "Bhaskarrao Jadhav",
+    "d": "Dinkarrao Javalkar"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q079",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 79,
+   "text_ocr": "Consider the following pairs : Country Resource-rich in 18 Botswana : Diamond He (Chile : Lithium Ill. Indonesia : Nickel In how many of the above rows is the given information correctly matched?",
+   "text_normalized": "Consider the following pairs : Country Resource-rich in 18 Botswana : Diamond He (Chile : Lithium III. Indonesia : Nickel In how many of the above rows is the given information correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q080",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 80,
+   "text_ocr": "Consider the following pairs : Region Country ii Mallorca : Italy Il. Normandy — : Spain Ill. Sardinia : France In how many of the above rows is the given information correctly matched?",
+   "text_normalized": "Consider the following pairs : Region Country ii Mallorca : Italy II. Normandy — : Spain III. Sardinia : France In how many of the above rows is the given information correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None | P.T.O."
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None |"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q081",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 81,
+   "text_ocr": "Consider the following statements : Statement I : Some rare earth elements are used in the manufacture of flat television screens and computer monitors. Statement II : Some rare earth elements have phosphorescent properties. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : Some rare earth elements are used in the manufacture of flat television screens and computer monitors. Statement II : Some rare earth elements have phosphorescent properties. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement I and Statement II are correct and Statement MII explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement I and Statement II are correct and Statement MII explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q082",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 82,
+   "text_ocr": "Consider the following statements : I. Indian Railways have prepared a National Rail Plan (NRP) to create a a ready’ railway system by 2028. Il. ‘Kavach’ is an Automatic Train Protection system developed in collaboration with Germany. Ill. ‘Kavach’ system consists of RFID tags fitted on track in station section. Which of the statements given above are not correct?",
+   "text_normalized": "Consider the following statements : I. Indian Railways have prepared a National Rail Plan (NRP) to create a a ready’ railway system by 2028. II. ‘Kavach’ is an Automatic Train Protection system developed in collaboration with Germany. III. ‘Kavach’ system consists of RFID tags fitted on track in station section. Which of the statements given above are not correct?",
+   "options_ocr": {
+    "a": "1 and II only",
+    "b": "I and III only",
+    "c": "I and Ill only",
+    "d": "1, Tl and Il"
+   },
+   "options_normalized": {
+    "a": "1 and II only",
+    "b": "I and III only",
+    "c": "I and III only",
+    "d": "1, Tl and II"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Ill->III",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q083",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 83,
+   "text_ocr": "Consider the following space missions : 4 I. Axiom-4 Il. SpaDeX Ill. Gaganyaan How many of the space missions given above encourage and support micro- gravity research?",
+   "text_normalized": "Consider the following space missions : 4 I. Axiom-4 II. SpaDeX III. Gaganyaan How many of the space missions given above encourage and support micro- gravity research?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None LVPK-O-PSO/56A"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q084",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 84,
+   "text_ocr": "With reference to India’s defence, consider the following pairs : Aircraft type Description I. Dornier-228 : Maritime patrol aircraft II. IL-76 : Supersonic combat _ aircraft Ill. C-17 Globe- : Military transport master III aircraft How many of the pairs given above are correctly matched?",
+   "text_normalized": "With reference to India’s defence, consider the following pairs : Aircraft type Description I. Dornier-228 : Maritime patrol aircraft II. IL-76 : Supersonic combat _ aircraft III. C-17 Globe- : Military transport master III aircraft How many of the pairs given above are correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "normalizations": [
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q085",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 85,
+   "text_ocr": "Artificial way of causing rainfall to reduce air pollution makes use of",
+   "text_normalized": "Artificial way of causing rainfall to reduce air pollution makes use of",
+   "options_ocr": {
+    "a": "silver iodide and potassium iodide",
+    "b": "silver nitrate and potassium iodide",
+    "c": "silver iodide and potassium nitrate",
+    "d": "silver nitrate and potassium chloride"
+   },
+   "options_normalized": {
+    "a": "silver iodide and potassium iodide",
+    "b": "silver nitrate and potassium iodide",
+    "c": "silver iodide and potassium nitrate",
+    "d": "silver nitrate and potassium chloride"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q086",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 86,
+   "text_ocr": "Consider the following statements with regard to pardoning power of the President of India : I. The exercise of this power by the President can be subjected to limited judicial review. Il. The President can exercise this power without the advice of the Central Government. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements with regard to pardoning power of the President of India : I. The exercise of this power by the President can be subjected to limited judicial review. II. The President can exercise this power without the advice of the Central Government. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q087",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 87,
+   "text_ocr": "Consider the following statements : I. On the dissolution of the House of the People, the Speaker shall not vacate his/her office until immediately before the first meeting of the House of the People after the dissolution. Il. According to the provisions of the Constitution of India, a Member of the House of the People on being elected as Speaker shall resign from his/her _ political party immediately. Ill. The Speaker of the House of the People may be removed from his/her office by a resolution of the - House of the People passed by a majority of all the then Members of the House, provided that no resolution shall be moved unless at % least fourteen days’ notice has been given of the intention to move the resolution. Which of the statements given above are correct?",
+   "text_normalized": "Consider the following statements : I. On the dissolution of the House of the People, the Speaker shall not vacate his/her office until immediately before the first meeting of the House of the People after the dissolution. II. According to the provisions of the Constitution of India, a Member of the House of the People on being elected as Speaker shall resign from his/her _ political party immediately. III. The Speaker of the House of the People may be removed from his/her office by a resolution of the - House of the People passed by a majority of all the then Members of the House, provided that no resolution shall be moved unless at % least fourteen days’ notice has been given of the intention to move the resolution. Which of the statements given above are correct?",
+   "options_ocr": {
+    "a": "1 and II only",
+    "b": "II and Ill only",
+    "c": "1 and III only",
+    "d": "1, Il and Ill"
+   },
+   "options_normalized": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "1 and III only",
+    "d": "1, II and III"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q088",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 88,
+   "text_ocr": "Consider the following statements : I. If any question arises as to whether a Member of the House of the People has become subject to disqualification under the 10th Schedule, the President’s decision in accordance with the opinion of » the Council of Union Ministers shall be final. Il. There is no mention of the word : ‘political party’ in the Constitution of India. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements : I. If any question arises as to whether a Member of the House of the People has become subject to disqualification under the 10th Schedule, the President’s decision in accordance with the opinion of » the Council of Union Ministers shall be final. II. There is no mention of the word : ‘political party’ in the Constitution of India. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II LVPK-O-PSO/56A"
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q089",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 89,
+   "text_ocr": "Consider the following statements : Statement I : In India, State Governments have no power for making rules for grant of concessions in respect of extraction of minor minerals even though such minerals are located in their territories. Statement II : In India, the Central Government has the power to notify minor minerals under the relevant law. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement I : In India, State Governments have no power for making rules for grant of concessions in respect of extraction of minor minerals even though such minerals are located in their territories. Statement II : In India, the Central Government has the power to notify minor minerals under the relevant law. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement I and Statement II are correct and Statement Il explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q090",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 90,
+   "text_ocr": "Which organization has enacted the Nature Restoration Law (NRL) to tackle climate change and biodiversity loss?",
+   "text_normalized": "Which organization has enacted the Nature Restoration Law (NRL) to tackle climate change and biodiversity loss?",
+   "options_ocr": {
+    "a": "The European Union",
+    "b": "The World Bank",
+    "c": "The Organization for Economic Cooperation and Development",
+    "d": "The Food and Agriculture Organization [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "The European Union",
+    "b": "The World Bank",
+    "c": "The Organization for Economic Cooperation and Development",
+    "d": "The Food and Agriculture Organization"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q091",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 91,
+   "text_ocr": "Consider the following statements : I. Panchayats at the intermediate level exist in all States. Il. To be eligible to be a Member of a Panchayat at the intermediate level, a person should attain the age of thirty years. Ill. The Chief Minister of a State constitutes a commission to review the financial position of Panchayats at the intermediate levels and to make recommendations regarding the distribution of net proceeds of taxes and duties, leviable by the State, between the State and Panchayats at the intermediate level. Which of the statements given above are ; not correct?",
+   "text_normalized": "Consider the following statements : I. Panchayats at the intermediate level exist in all States. II. To be eligible to be a Member of a Panchayat at the intermediate level, a person should attain the age of thirty years. III. The Chief Minister of a State constitutes a commission to review the financial position of Panchayats at the intermediate levels and to make recommendations regarding the distribution of net proceeds of taxes and duties, leviable by the State, between the State and Panchayats at the intermediate level. Which of the statements given above are ; not correct?",
+   "options_ocr": {
+    "a": "1 and Il only",
+    "b": "II and III only",
+    "c": "1 and Ill only",
+    "d": "I, Il and Ill 5 92. Consider the following statements in respect of BIMSTEC : I. It is a regional organization consisting of seven member States till January 2025. Il. It came into existence with the signing of the Dhaka Declaration, 1999. Ill. Bangladesh, India, Sri_ Lanka, Thailand and Nepal are founding member States of BIMSTEC. IV. In BIMSTEC, the subsector of ‘tourism’ is being led by India. Which of the statements given above is/are correct? ot 93. Who amongst the following are members of the Jury to select the recipient of ‘Gandhi Peace Prize’? { I. The President of India Il. The Prime Minister of India Ill. The Chief Justice of India IV. The Leader of Opposition in the Lok Sabha Select the correct answer using the code given below. LVPK-O-PSO/56A"
+   },
+   "options_normalized": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "1 and III only",
+    "d": "I, II and III 5 92. Consider the following statements in respect of BIMSTEC : I. It is a regional organization consisting of seven member States till January 2025. II. It came into existence with the signing of the Dhaka Declaration, 1999. III. Bangladesh, India, Sri_ Lanka, Thailand and Nepal are founding member States of BIMSTEC. IV. In BIMSTEC, the subsector of ‘tourism’ is being led by India. Which of the statements given above is/are correct? ot 93. Who amongst the following are members of the Jury to select the recipient of ‘Gandhi Peace Prize’? { I. The President of India II. The Prime Minister of India III. The Chief Justice of India IV. The Leader of Opposition in the Lok Sabha Select the correct answer using the code given below."
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Ill->III",
+    "footer_residue_removed",
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q092",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 92,
+   "text_ocr": "Consider the following statements in respect of BIMSTEC : I. It is a regional organization consisting of seven member States till January 2025. Il. It came into existence with the signing of the Dhaka Declaration, 1999. Ill. Bangladesh, India, Sri_ Lanka, Thailand and Nepal are founding member States of BIMSTEC. IV. In BIMSTEC, the subsector of ‘tourism’ is being led by India. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements in respect of BIMSTEC : I. It is a regional organization consisting of seven member States till January 2025. II. It came into existence with the signing of the Dhaka Declaration, 1999. III. Bangladesh, India, Sri_ Lanka, Thailand and Nepal are founding member States of BIMSTEC. IV. In BIMSTEC, the subsector of ‘tourism’ is being led by India. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I and II",
+    "b": "1 and Ill",
+    "c": "I and IV",
+    "d": "I only"
+   },
+   "options_normalized": {
+    "a": "I and II",
+    "b": "1 and III",
+    "c": "I and IV",
+    "d": "I only"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q093",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 93,
+   "text_ocr": "Who amongst the following are members of the Jury to select the recipient of ‘Gandhi Peace Prize’? I. The President of India Il. The Prime Minister of India Ill. The Chief Justice of India IV. The Leader of Opposition in the Lok Sabha Select the correct answer using the code given below.",
+   "text_normalized": "Who amongst the following are members of the Jury to select the recipient of ‘Gandhi Peace Prize’? I. The President of India II. The Prime Minister of India III. The Chief Justice of India IV. The Leader of Opposition in the Lok Sabha Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "Il and IV only",
+    "b": "I, Il and Ill",
+    "c": "Il, Wand IV",
+    "d": "I and Ill only LVPK-O-PSO/56A 41"
+   },
+   "options_normalized": {
+    "a": "II and IV only",
+    "b": "I, II and III",
+    "c": "II, Wand IV",
+    "d": "I and III only"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Il->II",
+    "footer_residue_removed",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q094",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 94,
+   "text_ocr": "GPS-Aided Geo Augmented Navigation (GAGAN) uses a system of ground stations to provide necessary augmentation. Which of the following statements is/are correct in respect of GAGAN? I. It is designed to provide additional accuracy and integrity. II. It will allow more uniform and high quality air traffic management. Ill. It will provide benefits only in aviation but not in other modes of transportation. Select the correct answer using the code given below.",
+   "text_normalized": "GPS-Aided Geo Augmented Navigation (GAGAN) uses a system of ground stations to provide necessary augmentation. Which of the following statements is/are correct in respect of GAGAN? I. It is designed to provide additional accuracy and integrity. II. It will allow more uniform and high quality air traffic management. III. It will provide benefits only in aviation but not in other modes of transportation. Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "1, Il and Ill",
+    "b": "Tl and III only",
+    "c": "I only",
+    "d": "1 and II only"
+   },
+   "options_normalized": {
+    "a": "1, II and III",
+    "b": "Tl and III only",
+    "c": "I only",
+    "d": "1 and II only"
+   },
+   "normalizations": [
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q095",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 95,
+   "text_ocr": "Consider the following statements regarding AI Action Summit held in Grand Palais, Paris in February 2025 : I. Co-chaired with India, the event builds on the advances made at the Bletchley Park Summit held in 2023 and the Seoul Summit held in 2024. Il. Along with other countries, US and UK also signed the declaration on inclusive and sustainable Al. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements regarding AI Action Summit held in Grand Palais, Paris in February 2025 : I. Co-chaired with India, the event builds on the advances made at the Bletchley Park Summit held in 2023 and the Seoul Summit held in 2024. II. Along with other countries, US and UK also signed the declaration on inclusive and sustainable Al. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "I only",
+    "c": "Both I and II",
+    "d": "Neither I nor Il"
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "I only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q096",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 96,
+   "text_ocr": "Consider the following pairs : I. International Year of the : 2026 Woman Farmer Il. International Year of te: 2027 Sustainable and Resilient Tourism Ill. International Year of Peace wv. 2029 and Trust IV. International Year of Asteroid : 2029 Awareness and Planetary Defence How many of the pairs given above are correctly matched?",
+   "text_normalized": "Consider the following pairs : I. International Year of the : 2026 Woman Farmer II. International Year of te: 2027 Sustainable and Resilient Tourism III. International Year of Peace wv. 2029 and Trust IV. International Year of Asteroid : 2029 Awareness and Planetary Defence How many of the pairs given above are correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four 41 [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four 41"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q097",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 97,
+   "text_ocr": "Consider the following statements with regard to BRICS : I. 16th BRICS Summit was held under the Chairship of Russia in Kazan. II: Indonesia -has become a_ full member of BRICS. Ill. The theme of the 16th BRICS Summit was Strengthening Multiculturalism for Just Global Development and Security. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements with regard to BRICS : I. 16th BRICS Summit was held under the Chairship of Russia in Kazan. II: Indonesia -has become a_ full member of BRICS. III. The theme of the 16th BRICS Summit was Strengthening Multiculturalism for Just Global Development and Security. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I and Il",
+    "b": "I and Il",
+    "c": "I and Il",
+    "d": "1 only"
+   },
+   "options_normalized": {
+    "a": "I and II",
+    "b": "I and II",
+    "c": "I and II",
+    "d": "1 only"
+   },
+   "normalizations": [
+    "roman:Ill->III",
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q098",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 98,
+   "text_ocr": "Consider the following statements about Lokpal : I. The power of Lokpal applies to public servants of India, but not to the Indian public servants posted outside India. Il. The Chairperson or a Member shall not be a Member of the Parliament or a Member of the Legislature of any State or Union Territory, and only the Chief Justice of India, whether incumbent or retired, has to be its Chairperson. Ill. The Chairperson or a Member shall not be a person of less than forty-five years of age on the date of assuming office as the Chairperson or Member, as the case may be. IV. Lokpal cannot inquire into the allegations of corruption against a sitting Prime Minister of India. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements about Lokpal : I. The power of Lokpal applies to public servants of India, but not to the Indian public servants posted outside India. II. The Chairperson or a Member shall not be a Member of the Parliament or a Member of the Legislature of any State or Union Territory, and only the Chief Justice of India, whether incumbent or retired, has to be its Chairperson. III. The Chairperson or a Member shall not be a person of less than forty-five years of age on the date of assuming office as the Chairperson or Member, as the case may be. IV. Lokpal cannot inquire into the allegations of corruption against a sitting Prime Minister of India. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "Ill only",
+    "b": "II and III",
+    "c": "I and IV",
+    "d": "None of the above statements is correct LVPK-O-PSO/56A"
+   },
+   "options_normalized": {
+    "a": "III only",
+    "b": "II and III",
+    "c": "I and IV",
+    "d": "None of the above statements is correct"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Ill->III",
+    "roman:Ill->III",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q099",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 99,
+   "text_ocr": "Consider the following statements in respect of the first Kho Kho World Cup: I. The event was held in Delhi, India. II. Indian men beat Nepal with a score of 78-40 in the final to become the World Champion in men category. III. Indian women beat Nepal with a score of 54-36 in the final to become the World Champion in women category. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements in respect of the first Kho Kho World Cup: I. The event was held in Delhi, India. II. Indian men beat Nepal with a score of 78-40 in the final to become the World Champion in men category. III. Indian women beat Nepal with a score of 54-36 in the final to become the World Champion in women category. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "1, II and Ill"
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "1, II and III"
+   },
+   "normalizations": [
+    "roman:Ill->III"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2025-P-GS1-Q100",
+   "year": 2025,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 100,
+   "text_ocr": "Consider the following statements : I. In the finals of the 45th Chess Olympiad held in 2024, Gukesh Dommaraju became the world’s youngest winner after defeating the Russian player Ian Nepomniachtchi. II. Abhimanyu Mishra, an American chess player, holds the record of becoming world’s youngest ever Grandmaster. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements : I. In the finals of the 45th Chess Olympiad held in 2024, Gukesh Dommaraju became the world’s youngest winner after defeating the Russian player Ian Nepomniachtchi. II. Abhimanyu Mishra, an American chess player, holds the record of becoming world’s youngest ever Grandmaster. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  }
+ ]
+}

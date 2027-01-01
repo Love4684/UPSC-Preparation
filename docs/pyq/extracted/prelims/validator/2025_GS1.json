@@ -1,0 +1,1893 @@
+{
+ "source_pdf": "Previous Year Question Papers/Civil Services Examination, 2025/Preliminary/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+ "expected": 100,
+ "found": 100,
+ "per_pass_found": {
+  "psm4": 100,
+  "psm6": 96
+ },
+ "manual_corrections": [],
+ "missing": [],
+ "issue_counts": {
+  "missing": 0,
+  "options": 0,
+  "short_text": 0,
+  "duplicate": 0,
+  "pass_disagreement": 0,
+  "single_pass": 4
+ },
+ "passed": true,
+ "issues": [
+  {
+   "n": 22,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 11
+  },
+  {
+   "n": 92,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 41
+  },
+  {
+   "n": 93,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 41
+  },
+  {
+   "n": 98,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 43
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "page": 3,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to investments, consider the following : I. Bonds Il. Hedge Funds III. Stocks IV. Venture Capital How many of the above are treated as Alternative Investment Funds?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four"
+   },
+   "notes": []
+  },
+  {
+   "n": 2,
+   "page": 3,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following are the sources of income for the Reserve Bank of India? I. Buying and selling Government bonds II. Buying and selling foreign currency III. Pension fund management IV. Lending to private companies V. Printing and distributing currency notes Select the correct answer using the code given below.",
+   "options": {
+    "a": "I and II only",
+    "b": "Ml, Ill and IV",
+    "c": "I, Ill, IV and V",
+    "d": "1, Il and V"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 3,
+   "page": 3,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the Government of India, consider the following information : Organization| Some of its | It works functions under Directorate of |Enforcement |Internal Enforcement |jof the Security Fugitive Division-I, Economic Ministry of Offenders Home Affairs Act, 2018 Directorate of|Enforces the |Department Revenue Provisions of jof Revenue, Intelligence |the Customs |Ministry of Act, 1962 Finance III.| Directorate Carrying out |Department General of big data of Revenue, Systems analytics to |Ministry of , and Data assist tax Finance Management |officers for better policy and nabbing tax evaders In how many of the above rows is the information correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None LVPK-O-PSO/56A 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 4,
+   "page": 3,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. The Reserve Bank of India mandates all the listed companies in India to submit a Business Responsibility and Sustainability Report (BRSR). Il. In India, a company submitting a BRSR makes disclosures in the report that are largely non-financial in nature. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "notes": []
+  },
+  {
+   "n": 5,
+   "page": 3,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : In India, income from allied agricultural activities like poultry farming and wool rearing in rural areas is exempted from any tax. Statement II : In India, rural agricultural land is not considered a capital asset under the provisions of the Income-tax Act, 1961. Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement: I- is. correct:-. but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "notes": []
+  },
+  {
+   "n": 6,
+   "page": 3,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. India has joined the Minerals Security Partnership as a member. II. India is a resource-rich country in all the 30 critical minerals that it has identified. Ill. The Parliament in 2023 has amended the Mines and Minerals (Development and Regulation) Act, 1957 empowering the Central Government to exclusively auction mining lease and composite license for certain critical minerals. Which of the statements given above are correct?",
+   "options": {
+    "a": "IT and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "I, II and III [P:T;0:"
+   },
+   "notes": []
+  },
+  {
+   "n": 7,
+   "page": 5,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : As regards returns from an investment in a company, generally, bondholders are considered to be relatively at lower risk than stockholders. Statement II : Bondholders are lenders to a company whereas stockholders are its owners. Statement III : For repayment purpose, bond- holders are prioritized over stockholders by a company. ¢ Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement II and Statement III are correct and both of them : explain Statement I",
+    "b": "Both Statement I and Statement II are correct and Statement I explains Statement II",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 8,
+   "page": 5,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. India accounts for a very large portion of all equity option contracts traded globally thus exhibiting a great boom. Il. India’s stock market has grown rapidly in the recent past even overtaking Hong Kong’s at some , point of time. Ill. There is no regulatory body either to warn the small investors about ; the risks of options trading or to act on unregistered financial advisors in this regard. Which of the statements given above are correct?",
+   "options": {
+    "a": "I and II only",
+    "b": "II and II only",
+    "c": "1 and III only",
+    "d": "I, II and III LVPK-O-PSO/56A 5"
+   },
+   "notes": []
+  },
+  {
+   "n": 9,
+   "page": 5,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : Circular economy reduces. the emissions of greenhouse gases. Statement II : Circular economy reduces the use of raw materials as inputs. Statement III : Circular economy reduces wastage in the production process. Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 10,
+   "page": 5,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. Capital receipts create a liability or cause a reduction in the assets of the Government. II. Borrowings and disinvestment are capital receipts. III. Interest received on loans creates a liability of the Government. Which of the statements given above are correct?",
+   "options": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "1, Il and III [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 11,
+   "page": 7,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements about Raja Ram Mohan Roy : I. He possessed great love and respect for the traditional philosophical systems of the East. Il. He desired his countrymen to accept the rational and scientific approach and the principle of human dignity and social equality of all men and women. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "Il only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 12,
+   "page": 7,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following subjects with regard to Non-Cooperation Programme : I. Boycott of law-courts and foreign cloth Il. Observance of strict non-violence Ill. Retention of titles and honours without using them in public IV. Establishment of Panchayats for settling disputes How many of the above were parts of Non-Cooperation Programme?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four LVPK-O-PSO/56A"
+   },
+   "notes": []
+  },
+  {
+   "n": 13,
+   "page": 7,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The irrigation device called ‘Araghatta’ was",
+   "options": {
+    "a": "a water bag made of leather pulled over a pulley",
+    "b": "a large wheel with earthen pots tied to the outer ends of its spokes",
+    "c": "a larger earthen pot driven by bullocks",
+    "d": "a large water bucket pulled up by rope directly by hand"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 14,
+   "page": 7,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Who among the following rulers in ancient India had assumed the titles Mattavilasa’, Vichitrachitta’ and ‘Gunabhara’?",
+   "options": {
+    "a": "Mahendravarman I",
+    "b": "Simhavishnu",
+    "c": "Narasimhavarman I",
+    "d": "Simhavarman"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 15,
+   "page": 7,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Fa-hien (Faxian), the Chinese pilgrim, travelled to India during the reign of",
+   "options": {
+    "a": "Samudragupta",
+    "b": "Chandragupta II",
+    "c": "Kumaragupta I",
+    "d": "Skandagupta [ P.T.O."
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 16,
+   "page": 9,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Who among the following led a successful military campaign against the kingdom of Srivijaya, the powerful maritime State, which ruled the Malay Peninsula, Sumatra, Java and the neighbouring islands?",
+   "options": {
+    "a": ". Amoghavarsha (Rashtrakuta)",
+    "b": "Prataparudra (Kakatiya)",
+    "c": "Rajendra I (Chola)",
+    "d": "Vishnuvardhana (Hoysala)"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 17,
+   "page": 9,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to ancient India (600-322 BC), consider the following pairs : Territorial River flowing region in the region I. Asmaka : Godavari Il. Kamboja =: Vipas Il. Avanti : Mahanadi IV. Kosala : Sarayu How many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four LVPK-O-PSO/56A"
+   },
+   "notes": []
+  },
+  {
+   "n": 18,
+   "page": 9,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The first Gandharva Mahavidyalaya, a music training school, was set up in 1901 by Vishnu Digambar Paluskar in",
+   "options": {
+    "a": "Delhi",
+    "b": "Gwalior",
+    "c": "Ujjain",
+    "d": "Lahore"
+   },
+   "notes": []
+  },
+  {
+   "n": 19,
+   "page": 9,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Ashokan inscriptions suggest that the ‘Pradeshika’, ‘Rajuka’ and ‘Yukta’ were important officers at the",
+   "options": {
+    "a": "village-level administration",
+    "b": "district-level administration",
+    "c": "provincial administration",
+    "d": "level of the central administration"
+   },
+   "notes": []
+  },
+  {
+   "n": 20,
+   "page": 9,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements in respect of the Non-Cooperation Movement : I. The Congress’ declared _ the attainment of ‘Swaraj’ by all legitimate and peaceful means to be its objective. II. It was to be implemented in stages with civil disobedience and non- payment of taxes for the next stage only if ‘Swaraj’ did not come within a year and the Government resorted to repression. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 21,
+   "page": 11,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following countries : I. Austria Il. Bulgaria ' Wil. Croatia IV. Serbia V. Sweden VI. North Macedonia How many of the above are members of the North Atlantic Treaty Organization? : (a) Only three (b) Only four",
+   "options": {
+    "a": "Only five",
+    "b": "All the six é 22. Consider the following countries : I. Bolivia Il. Brazil Ill. Colombia IV. Ecuador \" V. Paraguay VI. Venezuela Andes mountains pass through how many of the above countries?",
+    "c": "Only two",
+    "d": "Only three"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_c"
+   ]
+  },
+  {
+   "n": 22,
+   "page": 11,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "Consider the following countries : I. Bolivia Il. Brazil Ill. Colombia IV. Ecuador V. Paraguay VI. Venezuela Andes mountains pass through how many of the above countries?",
+   "options": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "Only five"
+   },
+   "notes": []
+  },
+  {
+   "n": 23,
+   "page": 11,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following water bodies : I. Lake Tanganyika Il. Lake Tonlé Sap Ill. Patos Lagoon Through how many of them does the equator pass?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "notes": []
+  },
+  {
+   "n": 24,
+   "page": 11,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements about ’ turmeric during the year 2022-23 : I. India is the largest producer and exporter of turmeric in the world. II. More than 30 varieties of turmeric are grown in India. Ill. Maharashtra, Telangana, Karnataka and Tamil Nadu are major turmeric producing States in India. LVPK-O-PSO/56A ] Which of the statements given above are correct?",
+   "options": {
+    "a": "1 and II only",
+    "b": "I and III only",
+    "c": "1 and Ill only",
+    "d": "1, Il and Ill"
+   },
+   "notes": []
+  },
+  {
+   "n": 25,
+   "page": 11,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following are the evidences of the phenomenon of continental drift? I. The belt of ancient rocks from Brazil coast matches with those from Western Africa. Il. The gold deposits of Ghana are derived from the Brazil plateau when the two continents lay side by side. Ill. The Gondwana system of sediments from India is known to have its counterparts in six different landmasses of the Southern Hemisphere. Select the correct answer using the code given below.",
+   "options": {
+    "a": "I and III only",
+    "b": "1 and II only",
+    "c": "1, II and Il",
+    "d": "Il and III only"
+   },
+   "notes": []
+  },
+  {
+   "n": 26,
+   "page": 11,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : The amount of dust particles in the atmosphere is more in subtropical and temperate areas than in equatorial and polar regions. Statement II : Subtropical and temperate areas have less dry winds. Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement ~I is: ‘correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct [ P.T.O."
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 27,
+   "page": 13,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : In January, in the Northern Hemisphere, the isotherms bend equatorward while crossing the landmasses, and poleward while crossing the oceans. Statement II : In January, the air over the oceans is warmer than that over the landmasses in the Northern Hemisphere. Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement MII explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "notes": []
+  },
+  {
+   "n": 28,
+   "page": 13,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : In the context of effect of water on rocks, chalk is known as a very permeable rock whereas clay is known as quite an impermeable or least permeable rock. Statement II : Chalk is porous and hence can absorb water. Statement III : Clay is not at all porous. ° Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I LVPK-O-PSO/56A",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor State- ment III is correct"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 29,
+   "page": 13,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. Without the atmosphere, temperature would be well below freezing point everywhere on the Earth’s surface. II. Heat absorbed and trapped by the atmosphere maintains our planet’s average temperature. III. Atmosphere’s gases, like carbon dioxide, are particularly good at absorbing and trapping radiation. Which of the statements given above are correct?",
+   "options": {
+    "a": "I and III only",
+    "b": "I and II only",
+    "c": "1, I and III",
+    "d": "II and III only"
+   },
+   "notes": []
+  },
+  {
+   "n": 30,
+   "page": 13,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements about the Rashtriya Gokul Mission : I. It is important for the upliftment of rural poor as majority of low producing indigenous animals are with small and marginal farmers and landless labourers. Il. It was initiated to promote indigenous cattle and _ buffalo rearing and conservation in a scientific and holistic manner. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 31,
+   "page": 15,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : Studies indicate that carbon dioxide emissions from cement industry account for more than 5% of global carbon emissions. Statement II : Silica-bearing clay is mixed with limestone while manufacturing cement. Statement III : Limestone is converted into lime during clinker production for cement manufacturing. , Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement II and Statement III : are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and Ill is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "notes": []
+  },
+  {
+   "n": 32,
+   "page": 15,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : At the 28th United Nations Climate Change Conference (COP28), India refrained from signing the ‘Declara- : tion on Climate and Health’. Statement II : The COP28 Declaration on Climate : and Health is a binding declaration; and if signed, it becomes manda- tory to decarbonize health sector. Statement III : If India’s health sector is decarbonized, the resilience of its health-care system may _ be compromised. LVPK-O-PSO/56A Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "notes": []
+  },
+  {
+   "n": 33,
+   "page": 15,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : Scientific studies suggest that a shift is taking place in the Earth’s rotation and axis. Statement II : Solar flares and associated coronal mass ejections bombarded the Earth’s outermost atmosphere with tremendous amount of energy. Statement III : As the Earth’s polar ice melts, the water tends to move towards the equator. Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and III is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 34,
+   "page": 17,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I| : Article 6 of the Paris Agreement on climate change is frequently discussed in global discussions on sustainable development and climate change. Statement II : Article 6 of the Paris Agreement on climate change sets out the principles of carbon markets. Statement III : Article 6 of the Paris Agreement on climate change intends to promote inter-country non-market strategies to reach their climate targets. Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and Ill is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct"
+   },
+   "notes": []
+  },
+  {
+   "n": 35,
+   "page": 17,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following launched the ‘Nature Solutions Finance Hub for Asia and the Pacific’?",
+   "options": {
+    "a": "The Asian Development Bank (ADB)",
+    "b": "The Asian Infrastructure Invest- ment Bank (AIIB)",
+    "c": "The New Development Bank (NDB)",
+    "d": "The International Bank for Recon- struction and Development (IBRD) LVPK-O-PSO/56A aly"
+   },
+   "notes": []
+  },
+  {
+   "n": 36,
+   "page": 17,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to ‘Direct Air Capture’, an emerging technology, which of the following statements is/are correct? I. It can be used as a way of carbon sequestration. Il. It can be a valuable approach for plastic production and in food processing. Ill. In aviation, it can be a source of carbon for combining with hydrogen to create synthetic low-carbon fuel. Select the correct answer using the code given below.",
+   "options": {
+    "a": "I and II only",
+    "b": "Ill only",
+    "c": "1, Il and II",
+    "d": "None of the above statements is correct"
+   },
+   "notes": []
+  },
+  {
+   "n": 37,
+   "page": 17,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Regarding Peacock tarantula (Gooty tarantula), consider the following statements : I. It is an omnivorous crustacean. Il. Its natural habitat in India is only limited to some forest areas. Ill. In its natural habitat, it is an arboreal species. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "1 and Ill",
+    "c": "Il only",
+    "d": "I and Ill [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 38,
+   "page": 19,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. Carbon dioxide (CO) emissions in India are less than 0:5 t CO,/ capita. Il. In terms of CO, emissions from fuel combustion, India ranks second in Asia-Pacific region. Ill. Electricity and heat producers are the largest sources of CO, emissions in India. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and III only",
+    "b": "Il only",
+    "c": "Il and III only",
+    "d": "1, and Wl"
+   },
+   "notes": []
+  },
+  {
+   "n": 39,
+   "page": 19,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : Plant Description I. Cassava : Woody shrub Il. Ginger : Herb with pseudostem Ill. Malabar spinach : Herbaceous climber IV. Mint : Annual shrub V. Papaya : Woody shrub LVPK-O-PSO/56A How many of the above pairs are correctly matched?",
+   "options": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "All the five"
+   },
+   "notes": []
+  },
+  {
+   "n": 40,
+   "page": 19,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the planet Earth, consider the following statements : I. Rain forests produce more oxygen than that produced by oceans. Il. Marine phytoplankton and photo- synthetic bacteria produce about 50% of world’s oxygen. Ill. Well-oxygenated surface water contains several folds higher oxygen than that in atmospheric air. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I and Il",
+    "b": "II only",
+    "c": "1 and II",
+    "d": "None of the above statements is correct [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 41,
+   "page": 21,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following types of vehicles : I. Full battery electric vehicles Il. Hydrogen fuel cell vehicles Ill. Fuel cell-electric hybrid vehicles How many of the above are considered as alternative powertrain vehicles?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "notes": []
+  },
+  {
+   "n": 42,
+   "page": 21,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to Unmanned Aerial Vehicles (UAVs), consider the following statements : I. All types of UAVs can do vertical landing. Il. All types of UAVs can do automated hovering. Ill. All types of UAVs can use battery only as a source of power supply. How many of the statements given above are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 43,
+   "page": 21,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the context of electric vehicle batteries, consider the following elements : I. Cobalt II. Graphite Ill. Lithium IV. Nickel How many of the above usually make up battery cathodes?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four LVPK-O-PSO/56A 21"
+   },
+   "notes": []
+  },
+  {
+   "n": 44,
+   "page": 21,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following : I. Cigarette butts Il. Eyeglass lenses Ill. Car tyres How many of them contain plastic?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "notes": []
+  },
+  {
+   "n": 45,
+   "page": 21,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following substances : I. Ethanol Il. Nitroglycerine Ill. Urea Coal gasification technology can be used in the production of how many of them?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "notes": []
+  },
+  {
+   "n": 46,
+   "page": 21,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is the common characteristic of the — chemical substances generally known as CL-20, HMX and LLM-105, which are sometimes talked about in media?",
+   "options": {
+    "a": "These are alternatives to hydro- fluorocarbon refrigerants",
+    "b": "These are explosives in military weapons",
+    "c": "These are high-energy fuels for cruise missiles",
+    "d": "These are fuels for rocket propulsion 21 Pee,"
+   },
+   "notes": []
+  },
+  {
+   "n": 47,
+   "page": 23,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. It is expected that Majorana 1 chip will enable quantum computing. Il. Majorana 1 chip  has_ been introduced by Amazon Web Services (AWS). Ill. Deep learning is a subset of machine learning. Which of the statements given above are correct?",
+   "options": {
+    "a": "1 and II only",
+    "b": "Il and III only",
+    "c": "1 and III only",
+    "d": "1, Il and Ill"
+   },
+   "notes": []
+  },
+  {
+   "n": 48,
+   "page": 23,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to monoclonal antibodies, often mentioned in news, consider the following statements : I. They are man-made proteins. Il. They stimulate immunological function due to their ability to bind to specific antigens. Ill. They are used in treating viral infections like that of Nipah virus. Which of the statements given above are correct?",
+   "options": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "1, Il and Ill"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 49,
+   "page": 23,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. No virus can survive in ocean waters. Il. No virus can infect bacteria. Il]. No virus can change the cellular transcriptional activity in host cells. LVPK-O-PSO/56A 23 How many of the statements given above are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "notes": []
+  },
+  {
+   "n": 50,
+   "page": 23,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : Activated carbon is a good and an attractive tool to remove pollutants from effluent streams and_ to remediate contaminants from various industries. Statement II : Activated carbon exhibits a large surface area and a strong potential for adsorbing heavy metals. Statement III : Activated carbon can be easily synthesized from environmental wastes with high carbon content. Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "c": "Only one of the Statements II and Ill is correct and that explains Statement I",
+    "d": "Neither Statement II nor Statement III is correct [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 51,
+   "page": 25,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the Indian polity, consider the following statements : I. An Ordinance can amend any Central Act. Il. An Ordinance can abridge a Fundamental Right. Ill. An Ordinance can come into effect from a back date. Which of the statements given above are correct?",
+   "options": {
+    "a": "I and II only",
+    "b": "Il and Ill only",
+    "c": "1 and II only",
+    "d": "1, Il and Ill"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 52,
+   "page": 25,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : State Description I. Arunachal : The capital is named after Pradesh a fort, and the State has two National Parks Il. Nagaland : The State came into exis- tence on the basis of a Constitutional Amendment Act lil. Tripura : Initially a Part ‘C’ State, it became a centrally administered territory with the reorganization of States in 1956 and later attained the status of a full-fledged State How many of the above pairs are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 53,
+   "page": 25,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to India, consider the following : I. The Inter-State Council II. The National Security Council Ill. Zonal Councils LVPK-O-PSO/56A 25 How many of the above’ were established as per the provisions of the Constitution of India?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "notes": []
+  },
+  {
+   "n": 54,
+   "page": 25,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. The Constitution of India explicitly mentions that in certain spheres the Governor of a State acts in his/her own discretion. Il. The President of India can, of his/her own, reserve a bill passed by a State Legislature for his/her consideration without it being forwarded by the Governor of the State concerned. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "Il only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "notes": []
+  },
+  {
+   "n": 55,
+   "page": 25,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : Provision in the Stated under Constitution of India I. Separation of Judiciary : The Directive from the Executive in Principles the public services of of the State the State Policy II. Valuing and preserving : The Funda- of the rich heritage of mental Duties our composite culture Ill. Prohibition of employ- : The Funda- ment of children below mental Rights the age of 14 years in factories How many of the above pairs are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 56,
+   "page": 27,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : With reference to the Constitution of India, if an area in a State is declared as Scheduled Area under the Fifth Schedule I. the State Government loses its executive power in such areas and a local body assumes _ total administration Il. the Union Government can take over the total administration of such areas under certain circum- stances on the recommendations of the Governor Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "Il only",
+    "c": "Both I and II",
+    "d": "Neither I nor Il"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 57,
+   "page": 27,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to India, consider the following pairs : Organization Union Ministry I. The National : Ministry of Automotive Board Commerce and Industry II: The Coir Board : Ministry of Heavy Industries Ill. The National : Ministry of Micro, Centre for Trade Small and Medium Information Enterprises How many of the above pairs are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 58,
+   "page": 27,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following subjects under the Constitution of India : I. List Union List, in the Seventt Schedule Il. Extent of the executive power of < State Ill. Conditions of the Governor’s office LVPK-O-PSO/56A 27 For a constitutional amendment with respect to which of the above, ratification by the Legislatures of not less than one-half of the States is required before presenting the bill to the President of India for assent?",
+   "options": {
+    "a": "1 and II only",
+    "b": "Il and III only",
+    "c": "1 and III only",
+    "d": "I, Il and Ill"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 59,
+   "page": 27,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the Indian polity, consider the following statements : I. The Governor of a State is not answerable to any court for the exercise and performance of the powers and duties of his/her office. Il. No criminal proceedings shall be instituted or continued against the Governor during his/her term of office. III. Members of a State Legislature are not liable to any proceedings in any court in respect of anything said within the House. Which of the statements given above are correct?",
+   "options": {
+    "a": "I and II only",
+    "b": "I and III only",
+    "c": "1 and III only",
+    "d": "1, Il and Ill"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 60,
+   "page": 27,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following activities : I. Production of crude oil Il. Refining, storage and distribution of petroleum Ill. Marketing and sale of petroleum products IV. Production of natural gas How many of the above activities are regulated by the Petroleum and Natural Gas Regulatory Board in our country?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four [RNO."
+   },
+   "notes": []
+  },
+  {
+   "n": 61,
+   "page": 29,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Suppose the revenue expenditure is € 80,000 crores and the revenue receipts of the Government are 60,000 crores. The Government budget also shows borrowings of = 10,000 crores and interest payments of 6,000 crores. Which of the following statements are correct? I. Revenue deficit is € 20,000 crores. Il. Fiscal deficit is € 10,000 crores. Ill. Primary deficit is © 4,000 crores. Select the correct answer using the code given below.",
+   "options": {
+    "a": "1 and II only",
+    "b": "II and III only",
+    "c": "1 and III only",
+    "d": "1, Il and III"
+   },
+   "notes": []
+  },
+  {
+   "n": 62,
+   "page": 29,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "India is one of the founding members of the International North-South Transport Corridor (INSTC), a multimodal transportation corridor, which will connect",
+   "options": {
+    "a": "India to Central Asia to Europe via Iran",
+    "b": "India to Central Asia via China",
+    "c": "India to South-East Asia through Bangladesh and Myanmar",
+    "d": "India to Europe through Azerbaijan"
+   },
+   "notes": []
+  },
+  {
+   "n": 63,
+   "page": 29,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : Of the two major ethanol producers in the world, i.e., Brazil and the United States of America, the former produces more ethanol than the latter. Statement II : Unlike in the United States of America where corn is the principal feedstock for ethanol production, sugarcane is the principal feedstock for ethanol production in Brazil. LVPK-O-PSO/56A 29 Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement Il explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "notes": []
+  },
+  {
+   "n": 64,
+   "page": 29,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The World Bank warned that India could become one of the first places where wet-bulb temperatures routinely exceed 35°C. Which of the following statements best reflect(s) the implication of the above-said report? I. Peninsular India will most likely suffer from flooding, tropical cyclones and droughts. II. The survival of animals including humans will be affected as shedding of their body heat through perspiration becomes difficult. Select the correct answer using the code given below.",
+   "options": {
+    "a": "1 only",
+    "b": "TI only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "notes": []
+  },
+  {
+   "n": 65,
+   "page": 29,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "A country’s fiscal deficit stands at €50,000 crores. It is receiving €10,000 crores through non-debt creating capital receipts. The country’s interest liabilities are © 1,500 crores. What is the gross primary deficit?",
+   "options": {
+    "a": "*48,500 crores",
+    "b": "*51,500 crores",
+    "c": "*58,500 crores",
+    "d": "None of the above [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 66,
+   "page": 31,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following statements with regard to recommendations of the 15th Finance Commission of India are correct? I. It has recommended grants of €4,800 crores from the year 2022-23 to the year 2025-26 for incentivizing States to enhance educational outcomes. Il. 45% of the net proceeds of Union taxes are to be shared with States. Ill. *45,000 crores are to be kept as performance-based incentive for all States for carrying out agricultural reforms. IV. It reintroduced tax effort criteria to reward fiscal performance. Select the correct answer using the code given below.",
+   "options": {
+    "a": "1, Il and III",
+    "b": "1, Il and IV",
+    "c": "1, II and IV",
+    "d": "Ul, Ill and IV"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 67,
+   "page": 31,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements in respect of the International Bank for Reconstruction and Development (IBRD) : I. It provides loans and guarantees to middle income countries. II. It works single-handedly to help developing countries to reduce poverty. III. It was established to help Europe rebuild after the World War II. Which of the statements given above are correct?",
+   "options": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I and II only",
+    "d": "I, Il and Ill"
+   },
+   "notes": []
+  },
+  {
+   "n": 68,
+   "page": 31,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements in respect of RTGS and NEFT : I. In RTGS, the settlement time is instantaneous while in case of NEFT, it takes some time to settle payments. LVPK-O-PSO/56A II. In RTGS, the customer is charged for inward transactions while that is not the case for NEFT. III. Operating hours for RTGS are restricted on certain days while this is not true for NEFT. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "1 and Il",
+    "c": "1 and Ill",
+    "d": "Il only"
+   },
+   "notes": []
+  },
+  {
+   "n": 69,
+   "page": 31,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following countries : I. United Arab Emirates II. France Ill. Germany IV. Singapore V. Bangladesh How many countries amongst the above are there other than India where international merchant payments are accepted under UPI?",
+   "options": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "All the five"
+   },
+   "notes": []
+  },
+  {
+   "n": 70,
+   "page": 31,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements about PM Surya Ghar Muft Bijli Yojana’ : I. It targets installation of one crore solar rooftop panels in_ the residential sector. Il. The Ministry of New and Renewable Energy aims to impart training on installation, operation, mainte- nance and repairs of solar rooftop systems at grassroot levels. Ill. It aims to create more than three lakhs’ skilled manpower through fresh skilling, and up- skilling, under scheme component of capacity building. Which of the statements given above are correct?",
+   "options": {
+    "a": "1 and II only",
+    "b": "1 and III only",
+    "c": "II and II only",
+    "d": "1, Il and Il [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 71,
+   "page": 33,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "“Sedition has become my religion” was the famous statement given by Gandhiji at the time of",
+   "options": {
+    "a": "the Champaran Satyagraha",
+    "b": "publicly violating Salt Law at Dandi",
+    "c": "attending the Second Round Table Conference in London",
+    "d": "the launch of the Quit India Movement"
+   },
+   "notes": []
+  },
+  {
+   "n": 72,
+   "page": 33,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The famous female figurine known as . Dancing Girl’, found at Mohenjo-daro, is made of",
+   "options": {
+    "a": "carnelian",
+    "b": "clay",
+    "c": "bronze",
+    "d": "gold"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 73,
+   "page": 33,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Who provided legal defence to the people arrested in the aftermath of Chaur Chaura incident?",
+   "options": {
+    "a": "C. R. Das",
+    "b": "Madan Mohan Malaviya an Krishna Kant",
+    "c": "Dr. Saifuddin Kitchlew and Khwaj Hasan Nizami",
+    "d": "M. A. Jinnah LVPK-O-PSO/56A i 33"
+   },
+   "notes": []
+  },
+  {
+   "n": 74,
+   "page": 33,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Subsequent to which one of the following events, Gandhiji, who consistently opposed untouchability and appealed for its eradication from all spheres, decided to include the upliftment of ‘Harijans’ in his political and social programme?",
+   "options": {
+    "a": "The Poona Pact",
+    "b": "The Gandhi-Irwin Agreement (Delhi Pact)",
+    "c": "Arrest of Congress leadership at the time of the Quit India Movement",
+    "d": "Promulgation of the Government of India Act, 1935"
+   },
+   "notes": []
+  },
+  {
+   "n": 75,
+   "page": 33,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following fruits : I. Papaya II. Pineapple Ill. Guava How many of the above were introduced in India by the Portuguese in the sixteenth and seventeenth centuries?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "notes": []
+  },
+  {
+   "n": 76,
+   "page": 33,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following countries : I. United Kingdom Il. Denmark Ill. New Zealand IV. Australia V. Brazil How many of the above countries have 2 more than four time zones?",
+   "options": {
+    "a": "All the five",
+    "b": "Only four",
+    "c": "Only three",
+    "d": "Only two 33 [-P:E0."
+   },
+   "notes": []
+  },
+  {
+   "n": 77,
+   "page": 35,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. Anadyr in Siberia and Nome in Alaska are a few kilometers from each other, but when people are waking up and getting set for breakfast in these cities, it would be different days. II. When it is Monday in Anadyr, it is Tuesday in Nome. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "I only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 78,
+   "page": 35,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Who among the following was _ the founder of the ‘Self-Respect Movement’?",
+   "options": {
+    "a": "‘Periyar’ E. V. Ramaswamy Naicker",
+    "b": "Dr. B. R. Ambedkar",
+    "c": "Bhaskarrao Jadhav",
+    "d": "Dinkarrao Javalkar LVPK-O-PSO/56A 35"
+   },
+   "notes": []
+  },
+  {
+   "n": 79,
+   "page": 35,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : Country Resource-rich in 18 Botswana : Diamond He (Chile : Lithium Ill. Indonesia : Nickel In how many of the above rows is the given information correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "notes": []
+  },
+  {
+   "n": 80,
+   "page": 35,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : Region Country ii Mallorca : Italy Il. Normandy — : Spain Ill. Sardinia : France In how many of the above rows is the given information correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None | P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 81,
+   "page": 37,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : Some rare earth elements are used in the manufacture of flat television screens and computer monitors. Statement II : Some rare earth elements have phosphorescent properties. Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement MII explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "notes": []
+  },
+  {
+   "n": 82,
+   "page": 37,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. Indian Railways have prepared a National Rail Plan (NRP) to create a a ready’ railway system by 2028. Il. ‘Kavach’ is an Automatic Train Protection system developed in collaboration with Germany. Ill. ‘Kavach’ system consists of RFID tags fitted on track in station section. Which of the statements given above are not correct?",
+   "options": {
+    "a": "1 and II only",
+    "b": "I and III only",
+    "c": "I and Ill only",
+    "d": "1, Tl and Il"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 83,
+   "page": 37,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following space missions : 4 I. Axiom-4 Il. SpaDeX Ill. Gaganyaan How many of the space missions given above encourage and support micro- gravity research?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None LVPK-O-PSO/56A"
+   },
+   "notes": []
+  },
+  {
+   "n": 84,
+   "page": 37,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to India’s defence, consider the following pairs : Aircraft type Description I. Dornier-228 : Maritime patrol aircraft II. IL-76 : Supersonic combat _ aircraft Ill. C-17 Globe- : Military transport master III aircraft How many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All the three",
+    "d": "None"
+   },
+   "notes": []
+  },
+  {
+   "n": 85,
+   "page": 37,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Artificial way of causing rainfall to reduce air pollution makes use of",
+   "options": {
+    "a": "silver iodide and potassium iodide",
+    "b": "silver nitrate and potassium iodide",
+    "c": "silver iodide and potassium nitrate",
+    "d": "silver nitrate and potassium chloride"
+   },
+   "notes": []
+  },
+  {
+   "n": 86,
+   "page": 37,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements with regard to pardoning power of the President of India : I. The exercise of this power by the President can be subjected to limited judicial review. Il. The President can exercise this power without the advice of the Central Government. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 87,
+   "page": 39,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. On the dissolution of the House of the People, the Speaker shall not vacate his/her office until immediately before the first meeting of the House of the People after the dissolution. Il. According to the provisions of the Constitution of India, a Member of the House of the People on being elected as Speaker shall resign from his/her _ political party immediately. Ill. The Speaker of the House of the People may be removed from his/her office by a resolution of the - House of the People passed by a majority of all the then Members of the House, provided that no resolution shall be moved unless at % least fourteen days’ notice has been given of the intention to move the resolution. Which of the statements given above are correct?",
+   "options": {
+    "a": "1 and II only",
+    "b": "II and Ill only",
+    "c": "1 and III only",
+    "d": "1, Il and Ill"
+   },
+   "notes": []
+  },
+  {
+   "n": 88,
+   "page": 39,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. If any question arises as to whether a Member of the House of the People has become subject to disqualification under the 10th Schedule, the President’s decision in accordance with the opinion of » the Council of Union Ministers shall be final. Il. There is no mention of the word : ‘political party’ in the Constitution of India. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II LVPK-O-PSO/56A"
+   },
+   "notes": []
+  },
+  {
+   "n": 89,
+   "page": 39,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : Statement I : In India, State Governments have no power for making rules for grant of concessions in respect of extraction of minor minerals even though such minerals are located in their territories. Statement II : In India, the Central Government has the power to notify minor minerals under the relevant law. Which one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement Il explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "notes": []
+  },
+  {
+   "n": 90,
+   "page": 39,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which organization has enacted the Nature Restoration Law (NRL) to tackle climate change and biodiversity loss?",
+   "options": {
+    "a": "The European Union",
+    "b": "The World Bank",
+    "c": "The Organization for Economic Cooperation and Development",
+    "d": "The Food and Agriculture Organization [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 91,
+   "page": 41,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. Panchayats at the intermediate level exist in all States. Il. To be eligible to be a Member of a Panchayat at the intermediate level, a person should attain the age of thirty years. Ill. The Chief Minister of a State constitutes a commission to review the financial position of Panchayats at the intermediate levels and to make recommendations regarding the distribution of net proceeds of taxes and duties, leviable by the State, between the State and Panchayats at the intermediate level. Which of the statements given above are ; not correct?",
+   "options": {
+    "a": "1 and Il only",
+    "b": "II and III only",
+    "c": "1 and Ill only",
+    "d": "I, Il and Ill 5 92. Consider the following statements in respect of BIMSTEC : I. It is a regional organization consisting of seven member States till January 2025. Il. It came into existence with the signing of the Dhaka Declaration, 1999. Ill. Bangladesh, India, Sri_ Lanka, Thailand and Nepal are founding member States of BIMSTEC. IV. In BIMSTEC, the subsector of ‘tourism’ is being led by India. Which of the statements given above is/are correct? ot 93. Who amongst the following are members of the Jury to select the recipient of ‘Gandhi Peace Prize’? { I. The President of India Il. The Prime Minister of India Ill. The Chief Justice of India IV. The Leader of Opposition in the Lok Sabha Select the correct answer using the code given below. LVPK-O-PSO/56A"
+   },
+   "notes": []
+  },
+  {
+   "n": 92,
+   "page": 41,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "Consider the following statements in respect of BIMSTEC : I. It is a regional organization consisting of seven member States till January 2025. Il. It came into existence with the signing of the Dhaka Declaration, 1999. Ill. Bangladesh, India, Sri_ Lanka, Thailand and Nepal are founding member States of BIMSTEC. IV. In BIMSTEC, the subsector of ‘tourism’ is being led by India. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I and II",
+    "b": "1 and Ill",
+    "c": "I and IV",
+    "d": "I only"
+   },
+   "notes": []
+  },
+  {
+   "n": 93,
+   "page": 41,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "Who amongst the following are members of the Jury to select the recipient of ‘Gandhi Peace Prize’? I. The President of India Il. The Prime Minister of India Ill. The Chief Justice of India IV. The Leader of Opposition in the Lok Sabha Select the correct answer using the code given below.",
+   "options": {
+    "a": "Il and IV only",
+    "b": "I, Il and Ill",
+    "c": "Il, Wand IV",
+    "d": "I and Ill only LVPK-O-PSO/56A 41"
+   },
+   "notes": []
+  },
+  {
+   "n": 94,
+   "page": 41,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "GPS-Aided Geo Augmented Navigation (GAGAN) uses a system of ground stations to provide necessary augmentation. Which of the following statements is/are correct in respect of GAGAN? I. It is designed to provide additional accuracy and integrity. II. It will allow more uniform and high quality air traffic management. Ill. It will provide benefits only in aviation but not in other modes of transportation. Select the correct answer using the code given below.",
+   "options": {
+    "a": "1, Il and Ill",
+    "b": "Tl and III only",
+    "c": "I only",
+    "d": "1 and II only"
+   },
+   "notes": []
+  },
+  {
+   "n": 95,
+   "page": 41,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements regarding AI Action Summit held in Grand Palais, Paris in February 2025 : I. Co-chaired with India, the event builds on the advances made at the Bletchley Park Summit held in 2023 and the Seoul Summit held in 2024. Il. Along with other countries, US and UK also signed the declaration on inclusive and sustainable Al. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "I only",
+    "c": "Both I and II",
+    "d": "Neither I nor Il"
+   },
+   "notes": []
+  },
+  {
+   "n": 96,
+   "page": 41,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : I. International Year of the : 2026 Woman Farmer Il. International Year of te: 2027 Sustainable and Resilient Tourism Ill. International Year of Peace wv. 2029 and Trust IV. International Year of Asteroid : 2029 Awareness and Planetary Defence How many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All the four 41 [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 97,
+   "page": 43,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements with regard to BRICS : I. 16th BRICS Summit was held under the Chairship of Russia in Kazan. II: Indonesia -has become a_ full member of BRICS. Ill. The theme of the 16th BRICS Summit was Strengthening Multiculturalism for Just Global Development and Security. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I and Il",
+    "b": "I and Il",
+    "c": "I and Il",
+    "d": "1 only"
+   },
+   "notes": []
+  },
+  {
+   "n": 98,
+   "page": 43,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "Consider the following statements about Lokpal : I. The power of Lokpal applies to public servants of India, but not to the Indian public servants posted outside India. Il. The Chairperson or a Member shall not be a Member of the Parliament or a Member of the Legislature of any State or Union Territory, and only the Chief Justice of India, whether incumbent or retired, has to be its Chairperson. Ill. The Chairperson or a Member shall not be a person of less than forty-five years of age on the date of assuming office as the Chairperson or Member, as the case may be. IV. Lokpal cannot inquire into the allegations of corruption against a sitting Prime Minister of India. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "Ill only",
+    "b": "II and III",
+    "c": "I and IV",
+    "d": "None of the above statements is correct LVPK-O-PSO/56A"
+   },
+   "notes": []
+  },
+  {
+   "n": 99,
+   "page": 43,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements in respect of the first Kho Kho World Cup: I. The event was held in Delhi, India. II. Indian men beat Nepal with a score of 78-40 in the final to become the World Champion in men category. III. Indian women beat Nepal with a score of 54-36 in the final to become the World Champion in women category. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "1, II and Ill"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 100,
+   "page": 43,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : I. In the finals of the 45th Chess Olympiad held in 2024, Gukesh Dommaraju became the world’s youngest winner after defeating the Russian player Ian Nepomniachtchi. II. Abhimanyu Mishra, an American chess player, holds the record of becoming world’s youngest ever Grandmaster. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II [ P.T.O."
+   },
+   "notes": []
+  }
+ ],
+ "note": "OCR candidates only. Not a verified question bank: every flagged item needs a check against the page image."
+}

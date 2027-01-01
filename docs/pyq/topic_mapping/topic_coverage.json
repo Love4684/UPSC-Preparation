@@ -1,0 +1,1497 @@
+{
+ "P1-CUR-01": {
+  "title": "Current events of national importance",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 7,
+  "subtopics_hit": 7,
+  "subtopics_without_evidence": [],
+  "primary_questions": 27
+ },
+ "P1-CUR-02": {
+  "title": "Current events of international importance",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 6,
+  "subtopics_hit": 6,
+  "subtopics_without_evidence": [],
+  "primary_questions": 56
+ },
+ "P1-HIS-01": {
+  "title": "Ancient India (Prelims)",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 6,
+  "subtopics_hit": 6,
+  "subtopics_without_evidence": [],
+  "primary_questions": 49
+ },
+ "P1-HIS-02": {
+  "title": "Medieval India (Prelims)",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 7,
+  "subtopics_hit": 6,
+  "subtopics_without_evidence": [
+   "P1-HIS-02.7"
+  ],
+  "primary_questions": 29
+ },
+ "P1-HIS-03": {
+  "title": "Modern India (Prelims)",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 6,
+  "subtopics_hit": 6,
+  "subtopics_without_evidence": [],
+  "primary_questions": 33
+ },
+ "P1-HIS-04": {
+  "title": "Indian National Movement",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 6,
+  "subtopics_hit": 6,
+  "subtopics_without_evidence": [],
+  "primary_questions": 31
+ },
+ "P1-GEO-01": {
+  "title": "Physical geography and geomorphology (Prelims)",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 31
+ },
+ "P1-GEO-02": {
+  "title": "Geography of India (physical and social)",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 29
+ },
+ "P1-GEO-03": {
+  "title": "Economic geography of India and the world",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 50
+ },
+ "P1-POL-01": {
+  "title": "Constitution and political system",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 8,
+  "subtopics_hit": 8,
+  "subtopics_without_evidence": [],
+  "primary_questions": 88
+ },
+ "P1-POL-02": {
+  "title": "Panchayati Raj and local government",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [
+   "P1-POL-02.2"
+  ],
+  "primary_questions": 8
+ },
+ "P1-POL-03": {
+  "title": "Public policy and governance",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [
+   "P1-POL-03.1"
+  ],
+  "primary_questions": 16
+ },
+ "P1-POL-04": {
+  "title": "Rights issues and political processes",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 27
+ },
+ "P1-ECO-01": {
+  "title": "Economy: concepts, planning and sectors",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 6,
+  "subtopics_hit": 6,
+  "subtopics_without_evidence": [],
+  "primary_questions": 117
+ },
+ "P1-ECO-02": {
+  "title": "Sustainable development and inclusion",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 16
+ },
+ "P1-ECO-03": {
+  "title": "Poverty, demographics and social-sector initiatives",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 16
+ },
+ "P1-ENV-01": {
+  "title": "Ecology and environment fundamentals",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 42
+ },
+ "P1-ENV-02": {
+  "title": "Biodiversity and conservation",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 45
+ },
+ "P1-ENV-03": {
+  "title": "Climate change",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 35
+ },
+ "P1-SCI-01": {
+  "title": "Physical sciences (general level)",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 13
+ },
+ "P1-SCI-02": {
+  "title": "Life sciences and health",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 33
+ },
+ "P1-SCI-03": {
+  "title": "Science and technology in everyday life",
+  "paper": "Prelims GS-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 83
+ },
+ "CS-CMP-01": {
+  "title": "Reading comprehension",
+  "paper": "Prelims CSAT",
+  "subtopics_total": 4,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "CS-CMP-01.1",
+   "CS-CMP-01.4"
+  ],
+  "primary_questions": 274
+ },
+ "CS-INT-01": {
+  "title": "Interpersonal skills including communication skills",
+  "paper": "Prelims CSAT",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 6
+ },
+ "CS-LOG-01": {
+  "title": "Logical reasoning",
+  "paper": "Prelims CSAT",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 142
+ },
+ "CS-ANL-01": {
+  "title": "Analytical ability",
+  "paper": "Prelims CSAT",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 4
+ },
+ "CS-DEC-01": {
+  "title": "Decision making and problem solving",
+  "paper": "Prelims CSAT",
+  "subtopics_total": 3,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "CS-DEC-01.2"
+  ],
+  "primary_questions": 10
+ },
+ "CS-GMA-01": {
+  "title": "General mental ability",
+  "paper": "Prelims CSAT",
+  "subtopics_total": 3,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "CS-GMA-01.3"
+  ],
+  "primary_questions": 15
+ },
+ "CS-NUM-01": {
+  "title": "Basic numeracy (Class X level)",
+  "paper": "Prelims CSAT",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 281
+ },
+ "CS-DIN-01": {
+  "title": "Data interpretation and data sufficiency (Class X level)",
+  "paper": "Prelims CSAT",
+  "subtopics_total": 4,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "CS-DIN-01.2",
+   "CS-DIN-01.4"
+  ],
+  "primary_questions": 43
+ },
+ "ES-SKL-01": {
+  "title": "Essay writing skills",
+  "paper": "Mains Essay",
+  "subtopics_total": 5,
+  "subtopics_hit": 0,
+  "subtopics_without_evidence": [
+   "ES-SKL-01.1",
+   "ES-SKL-01.2",
+   "ES-SKL-01.3",
+   "ES-SKL-01.4",
+   "ES-SKL-01.5"
+  ],
+  "primary_questions": 0
+ },
+ "ES-THM-01": {
+  "title": "Thematic domains for essay content banks",
+  "paper": "Mains Essay",
+  "subtopics_total": 7,
+  "subtopics_hit": 7,
+  "subtopics_without_evidence": [],
+  "primary_questions": 59
+ },
+ "ES-INT-01": {
+  "title": "What Mains assesses: intellectual traits and depth over memory",
+  "paper": "Mains (all papers)",
+  "subtopics_total": 1,
+  "subtopics_hit": 0,
+  "subtopics_without_evidence": [
+   "ES-INT-01.1"
+  ],
+  "primary_questions": 0
+ },
+ "ES-INT-02": {
+  "title": "Nature and standard of GS papers (Paper II to Paper V)",
+  "paper": "Mains GS papers",
+  "subtopics_total": 2,
+  "subtopics_hit": 0,
+  "subtopics_without_evidence": [
+   "ES-INT-02.1",
+   "ES-INT-02.2"
+  ],
+  "primary_questions": 0
+ },
+ "ES-INT-03": {
+  "title": "Standard of optional papers (honours degree level)",
+  "paper": "Optional papers VI and VII",
+  "subtopics_total": 1,
+  "subtopics_hit": 0,
+  "subtopics_without_evidence": [
+   "ES-INT-03.1"
+  ],
+  "primary_questions": 0
+ },
+ "G1-OVR-01": {
+  "title": "Paper overview: Indian Heritage and Culture, History and Geography of the World and Society",
+  "paper": "Mains GS-I",
+  "subtopics_total": 1,
+  "subtopics_hit": 0,
+  "subtopics_without_evidence": [
+   "G1-OVR-01.1"
+  ],
+  "primary_questions": 0
+ },
+ "G1-ART-01": {
+  "title": "Indian art forms (ancient to modern)",
+  "paper": "Mains GS-I",
+  "subtopics_total": 6,
+  "subtopics_hit": 6,
+  "subtopics_without_evidence": [],
+  "primary_questions": 18
+ },
+ "G1-LIT-01": {
+  "title": "Indian literature (ancient to modern)",
+  "paper": "Mains GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [
+   "G1-LIT-01.4"
+  ],
+  "primary_questions": 7
+ },
+ "G1-ARC-01": {
+  "title": "Indian architecture (ancient to modern)",
+  "paper": "Mains GS-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [
+   "G1-ARC-01.4"
+  ],
+  "primary_questions": 15
+ },
+ "G1-MOD-01": {
+  "title": "Modern Indian history from mid-18th century to the present",
+  "paper": "Mains GS-I",
+  "subtopics_total": 7,
+  "subtopics_hit": 7,
+  "subtopics_without_evidence": [],
+  "primary_questions": 17
+ },
+ "G1-FRE-01": {
+  "title": "The Freedom Struggle: stages and contributors",
+  "paper": "Mains GS-I",
+  "subtopics_total": 6,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [
+   "G1-FRE-01.6"
+  ],
+  "primary_questions": 11
+ },
+ "G1-PIC-01": {
+  "title": "Post-independence consolidation and reorganisation",
+  "paper": "Mains GS-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [
+   "G1-PIC-01.2"
+  ],
+  "primary_questions": 8
+ },
+ "G1-WHI-01": {
+  "title": "World history from the 18th century: revolutions, industrial revolution and colonisation",
+  "paper": "Mains GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [
+   "G1-WHI-01.3"
+  ],
+  "primary_questions": 3
+ },
+ "G1-WHI-02": {
+  "title": "World wars, redrawal of boundaries and decolonisation",
+  "paper": "Mains GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [
+   "G1-WHI-02.3"
+  ],
+  "primary_questions": 4
+ },
+ "G1-WHI-03": {
+  "title": "Political philosophies and their effects on society",
+  "paper": "Mains GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "G1-WHI-03.1",
+   "G1-WHI-03.4"
+  ],
+  "primary_questions": 1
+ },
+ "G1-SOC-01": {
+  "title": "Salient features of Indian society and diversity of India",
+  "paper": "Mains GS-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 23
+ },
+ "G1-WOM-01": {
+  "title": "Role of women and women's organisations",
+  "paper": "Mains GS-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 7
+ },
+ "G1-POP-01": {
+  "title": "Population and associated issues",
+  "paper": "Mains GS-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 5
+ },
+ "G1-POV-01": {
+  "title": "Poverty and developmental issues",
+  "paper": "Mains GS-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "G1-URB-01": {
+  "title": "Urbanisation: problems and remedies",
+  "paper": "Mains GS-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 12
+ },
+ "G1-GLO-01": {
+  "title": "Effects of globalisation on Indian society",
+  "paper": "Mains GS-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "G1-EMP-01": {
+  "title": "Social empowerment",
+  "paper": "Mains GS-I",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 4
+ },
+ "G1-COM-01": {
+  "title": "Communalism, regionalism and secularism",
+  "paper": "Mains GS-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 8
+ },
+ "G1-PHY-01": {
+  "title": "Salient features of the world's physical geography",
+  "paper": "Mains GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 19
+ },
+ "G1-RES-01": {
+  "title": "Distribution of key natural resources across the world (including South Asia and Indian sub-continent)",
+  "paper": "Mains GS-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 25
+ },
+ "G1-IND-01": {
+  "title": "Factors for location of primary, secondary and tertiary industries",
+  "paper": "Mains GS-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "G1-GEP-01": {
+  "title": "Important geophysical phenomena",
+  "paper": "Mains GS-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 10
+ },
+ "G1-GEP-02": {
+  "title": "Geographical features, their location and critical changes (water bodies, ice-caps, flora and fauna)",
+  "paper": "Mains GS-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 6
+ },
+ "G2-OVR-01": {
+  "title": "Paper overview: Governance, Constitution, Polity, Social Justice and International Relations",
+  "paper": "Mains GS-II",
+  "subtopics_total": 1,
+  "subtopics_hit": 0,
+  "subtopics_without_evidence": [
+   "G2-OVR-01.1"
+  ],
+  "primary_questions": 0
+ },
+ "G2-CON-01": {
+  "title": "Indian Constitution: historical underpinnings, evolution, features",
+  "paper": "Mains GS-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "G2-CON-01.2"
+  ],
+  "primary_questions": 5
+ },
+ "G2-CON-02": {
+  "title": "Amendments, significant provisions and basic structure",
+  "paper": "Mains GS-II",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 11
+ },
+ "G2-FED-01": {
+  "title": "Functions and responsibilities of Union and States; federal structure",
+  "paper": "Mains GS-II",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 18
+ },
+ "G2-FED-02": {
+  "title": "Devolution of powers and finances up to local levels",
+  "paper": "Mains GS-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "G2-SEP-01": {
+  "title": "Separation of powers between organs; dispute redressal mechanisms and institutions",
+  "paper": "Mains GS-II",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 8
+ },
+ "G2-CMP-01": {
+  "title": "Comparison of the Indian constitutional scheme with other countries",
+  "paper": "Mains GS-II",
+  "subtopics_total": 4,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [
+   "G2-CMP-01.4"
+  ],
+  "primary_questions": 7
+ },
+ "G2-PAR-01": {
+  "title": "Parliament and State legislatures: structure, functioning, conduct of business",
+  "paper": "Mains GS-II",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 13
+ },
+ "G2-EXJ-01": {
+  "title": "Structure, organisation and functioning of the Executive",
+  "paper": "Mains GS-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 2
+ },
+ "G2-EXJ-02": {
+  "title": "Structure, organisation and functioning of the Judiciary",
+  "paper": "Mains GS-II",
+  "subtopics_total": 4,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [
+   "G2-EXJ-02.1"
+  ],
+  "primary_questions": 11
+ },
+ "G2-EXJ-03": {
+  "title": "Pressure groups and formal/informal associations and their role in the polity",
+  "paper": "Mains GS-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 5
+ },
+ "G2-RPA-01": {
+  "title": "Salient features of the Representation of the People Act",
+  "paper": "Mains GS-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 10
+ },
+ "G2-APP-01": {
+  "title": "Appointments to constitutional posts; powers, functions and responsibilities of constitutional bodies",
+  "paper": "Mains GS-II",
+  "subtopics_total": 4,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [
+   "G2-APP-01.4"
+  ],
+  "primary_questions": 11
+ },
+ "G2-STA-01": {
+  "title": "Statutory, regulatory and quasi-judicial bodies",
+  "paper": "Mains GS-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 4
+ },
+ "G2-POL-01": {
+  "title": "Government policies and interventions for development in various sectors; design and implementation issues",
+  "paper": "Mains GS-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "G2-POL-01.2"
+  ],
+  "primary_questions": 4
+ },
+ "G2-NGO-01": {
+  "title": "Development processes and the development industry: NGOs, SHGs, associations, donors, charities and other stakeholders",
+  "paper": "Mains GS-II",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 13
+ },
+ "G2-WEL-01": {
+  "title": "Welfare schemes for vulnerable sections; mechanisms, laws, institutions and bodies",
+  "paper": "Mains GS-II",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 13
+ },
+ "G2-SOC-01": {
+  "title": "Development and management of Social Sector/Services: Health, Education and Human Resources",
+  "paper": "Mains GS-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 20
+ },
+ "G2-HUN-01": {
+  "title": "Issues relating to poverty and hunger",
+  "paper": "Mains GS-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "G2-GOV-01": {
+  "title": "Aspects of governance: transparency, accountability and e-governance",
+  "paper": "Mains GS-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 15
+ },
+ "G2-CIV-01": {
+  "title": "Role of civil services in a democracy",
+  "paper": "Mains GS-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 8
+ },
+ "G2-NEI-01": {
+  "title": "India and its neighbourhood: relations",
+  "paper": "Mains GS-II",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 12
+ },
+ "G2-GRP-01": {
+  "title": "Bilateral, regional and global groupings and agreements involving or affecting India",
+  "paper": "Mains GS-II",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 24
+ },
+ "G2-EFF-01": {
+  "title": "Effect of policies and politics of developed and developing countries on India's interests",
+  "paper": "Mains GS-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 1,
+  "subtopics_without_evidence": [
+   "G2-EFF-01.2"
+  ],
+  "primary_questions": 4
+ },
+ "G2-DIA-01": {
+  "title": "Indian diaspora",
+  "paper": "Mains GS-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 4
+ },
+ "G2-INS-01": {
+  "title": "Important international institutions, agencies and fora: structure and mandate",
+  "paper": "Mains GS-II",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 17
+ },
+ "G3-OVR-01": {
+  "title": "Paper overview: Technology, Economic Development, Bio-diversity, Environment, Security and Disaster Management",
+  "paper": "Mains GS-III",
+  "subtopics_total": 1,
+  "subtopics_hit": 0,
+  "subtopics_without_evidence": [
+   "G3-OVR-01.1"
+  ],
+  "primary_questions": 0
+ },
+ "G3-ECO-01": {
+  "title": "Indian economy: planning, resource mobilisation, growth, development and employment",
+  "paper": "Mains GS-III",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 16
+ },
+ "G3-ECO-02": {
+  "title": "Inclusive growth and issues arising from it",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 11
+ },
+ "G3-ECO-03": {
+  "title": "Government budgeting",
+  "paper": "Mains GS-III",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "G3-AGR-01": {
+  "title": "Major crops, cropping patterns and irrigation",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 36
+ },
+ "G3-AGR-02": {
+  "title": "Storage, transport and marketing of agricultural produce; constraints; e-technology for farmers",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 7
+ },
+ "G3-SUB-01": {
+  "title": "Farm subsidies, MSP, PDS, buffer stocks and food security",
+  "paper": "Mains GS-III",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 14
+ },
+ "G3-AGR-03": {
+  "title": "Technology missions and economics of animal-rearing",
+  "paper": "Mains GS-III",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 5
+ },
+ "G3-FPI-01": {
+  "title": "Food processing and related industries: scope, significance, location, upstream and downstream requirements, supply chain",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 5
+ },
+ "G3-LND-01": {
+  "title": "Land reforms in India",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "G3-LND-01.3"
+  ],
+  "primary_questions": 5
+ },
+ "G3-LIB-01": {
+  "title": "Effects of liberalisation on the economy; changes in industrial policy and industrial growth",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 8
+ },
+ "G3-INF-01": {
+  "title": "Infrastructure: energy, ports, roads, airports, railways, etc.",
+  "paper": "Mains GS-III",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 20
+ },
+ "G3-INV-01": {
+  "title": "Investment models",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 4
+ },
+ "G3-SNT-01": {
+  "title": "Science and technology: developments, applications and effects in everyday life",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 7
+ },
+ "G3-SNT-02": {
+  "title": "Achievements of Indians in science and technology; indigenisation and development of new technology",
+  "paper": "Mains GS-III",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 6
+ },
+ "G3-SNT-03": {
+  "title": "Awareness in IT, space, computers, robotics, nano-technology, bio-technology",
+  "paper": "Mains GS-III",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 22
+ },
+ "G3-IPR-01": {
+  "title": "Issues relating to intellectual property rights",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 4
+ },
+ "G3-ENV-01": {
+  "title": "Conservation, environmental pollution and degradation",
+  "paper": "Mains GS-III",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 32
+ },
+ "G3-ENV-02": {
+  "title": "Environmental impact assessment",
+  "paper": "Mains GS-III",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 3
+ },
+ "G3-DIS-01": {
+  "title": "Disaster and disaster management",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 16
+ },
+ "G3-SEC-01": {
+  "title": "Linkages between development and spread of extremism",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "G3-SEC-02": {
+  "title": "Role of external state and non-state actors in creating challenges to internal security",
+  "paper": "Mains GS-III",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 4
+ },
+ "G3-SEC-03": {
+  "title": "Challenges to internal security via communication networks; media and social networking; cyber security basics",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 15
+ },
+ "G3-SEC-04": {
+  "title": "Money laundering and its prevention",
+  "paper": "Mains GS-III",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 4
+ },
+ "G3-SEC-05": {
+  "title": "Security challenges and management in border areas; organised crime and terrorism",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 16
+ },
+ "G3-SEC-06": {
+  "title": "Various security forces and agencies and their mandate",
+  "paper": "Mains GS-III",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "G4-OVR-01": {
+  "title": "Paper overview: Ethics, Integrity and Aptitude",
+  "paper": "Mains GS-IV",
+  "subtopics_total": 1,
+  "subtopics_hit": 0,
+  "subtopics_without_evidence": [
+   "G4-OVR-01.1"
+  ],
+  "primary_questions": 0
+ },
+ "G4-PRE-01": {
+  "title": "Paper's purpose: attitude and approach to integrity, probity and problem solving; case-study approach",
+  "paper": "Mains GS-IV",
+  "subtopics_total": 2,
+  "subtopics_hit": 0,
+  "subtopics_without_evidence": [
+   "G4-PRE-01.1",
+   "G4-PRE-01.2"
+  ],
+  "primary_questions": 0
+ },
+ "G4-ETH-01": {
+  "title": "Ethics: essence, determinants, consequences, dimensions",
+  "paper": "Mains GS-IV",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 23
+ },
+ "G4-HVA-01": {
+  "title": "Human values: lessons from great leaders, reformers, administrators; role of family, society, educational institutions",
+  "paper": "Mains GS-IV",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 22
+ },
+ "G4-ATT-01": {
+  "title": "Attitude: content, structure, function; influence on thought and behaviour",
+  "paper": "Mains GS-IV",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 10
+ },
+ "G4-APT-01": {
+  "title": "Aptitude and foundational values for civil service",
+  "paper": "Mains GS-IV",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 29
+ },
+ "G4-EIN-01": {
+  "title": "Emotional intelligence: concepts, utility and application in administration and governance",
+  "paper": "Mains GS-IV",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 7
+ },
+ "G4-THI-01": {
+  "title": "Contributions of moral thinkers and philosophers from India and the world",
+  "paper": "Mains GS-IV",
+  "subtopics_total": 3,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "G4-THI-01.3"
+  ],
+  "primary_questions": 10
+ },
+ "G4-PSV-01": {
+  "title": "Public/civil service values and ethics in public administration",
+  "paper": "Mains GS-IV",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 61
+ },
+ "G4-PRO-01": {
+  "title": "Probity in governance",
+  "paper": "Mains GS-IV",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 30
+ },
+ "G4-CAS-01": {
+  "title": "Case studies on the above issues",
+  "paper": "Mains GS-IV",
+  "subtopics_total": 3,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "G4-CAS-01.3"
+  ],
+  "primary_questions": 11
+ },
+ "AN1-C1.1": {
+  "title": "Meaning, scope and development of Anthropology",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 5
+ },
+ "AN1-C1.2": {
+  "title": "Relationships with other disciplines",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "AN1-C1.2.2"
+  ],
+  "primary_questions": 2
+ },
+ "AN1-C1.3": {
+  "title": "Main branches of Anthropology: scope and relevance",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 6
+ },
+ "AN1-C1.4": {
+  "title": "Human evolution and emergence of Man",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 11
+ },
+ "AN1-C1.5": {
+  "title": "Characteristics of primates: trends, taxonomy, adaptations, behaviour, fossil primates, comparative anatomy, erect posture",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 6,
+  "subtopics_hit": 6,
+  "subtopics_without_evidence": [],
+  "primary_questions": 10
+ },
+ "AN1-C1.6": {
+  "title": "Phylogenetic status, characteristics and distribution of fossil hominids",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 10
+ },
+ "AN1-C1.7": {
+  "title": "The biological basis of life",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "AN1-C1.7.1"
+  ],
+  "primary_questions": 2
+ },
+ "AN1-C1.8": {
+  "title": "Prehistoric archaeology: principles, dating and cultural evolution",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 37
+ },
+ "AN1-C2.1": {
+  "title": "The nature of culture",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "AN1-C2.2": {
+  "title": "The nature of society",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [
+   "AN1-C2.2.2"
+  ],
+  "primary_questions": 4
+ },
+ "AN1-C2.3": {
+  "title": "Marriage",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [
+   "AN1-C2.3.4"
+  ],
+  "primary_questions": 6
+ },
+ "AN1-C2.4": {
+  "title": "Family",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 6
+ },
+ "AN1-C2.5": {
+  "title": "Kinship",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [
+   "AN1-C2.5.1"
+  ],
+  "primary_questions": 10
+ },
+ "AN1-C3": {
+  "title": "Economic organisation",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [
+   "AN1-C3.1"
+  ],
+  "primary_questions": 11
+ },
+ "AN1-C4": {
+  "title": "Political organisation and social control",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 10
+ },
+ "AN1-C5": {
+  "title": "Religion",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 11
+ },
+ "AN1-C6": {
+  "title": "Anthropological theories",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 10,
+  "subtopics_hit": 9,
+  "subtopics_without_evidence": [
+   "AN1-C6.9"
+  ],
+  "primary_questions": 31
+ },
+ "AN1-C7": {
+  "title": "Culture, language and communication",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 6
+ },
+ "AN1-C8": {
+  "title": "Research methods in Anthropology",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 18
+ },
+ "AN1-C9.1": {
+  "title": "Human genetics: methods and application",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 8
+ },
+ "AN1-C9.2": {
+  "title": "Mendelian genetics in man",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 7
+ },
+ "AN1-C9.3": {
+  "title": "Genetic polymorphism, selection and population genetics",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "AN1-C9.4": {
+  "title": "Chromosomes and chromosomal aberrations in man",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 10
+ },
+ "AN1-C9.5": {
+  "title": "Race and racism",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 7
+ },
+ "AN1-C9.6": {
+  "title": "Age, sex and population variation as genetic markers",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 5
+ },
+ "AN1-C9.7": {
+  "title": "Ecological anthropology: concepts and methods",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "AN1-C9.8": {
+  "title": "Epidemiological anthropology",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 8
+ },
+ "AN1-C10": {
+  "title": "Human growth and development",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 15
+ },
+ "AN1-C11.1": {
+  "title": "Bio-events and fertility",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 4
+ },
+ "AN1-C11.2": {
+  "title": "Demographic theories",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 1
+ },
+ "AN1-C11.3": {
+  "title": "Biological and socio-ecological factors influencing fecundity, fertility, natality and mortality",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 6
+ },
+ "AN1-C12": {
+  "title": "Applications of Anthropology",
+  "paper": "Anthropology Paper-I",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 17
+ },
+ "AN2-C1.1": {
+  "title": "Evolution of Indian culture and civilisation; contribution of tribal cultures",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 30
+ },
+ "AN2-C1.2": {
+  "title": "Palaeo-anthropological evidence from India",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 12
+ },
+ "AN2-C1.3": {
+  "title": "Ethno-archaeology in India",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 8
+ },
+ "AN2-C2": {
+  "title": "Demographic profile of India",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 18
+ },
+ "AN2-C3.1": {
+  "title": "Structure and nature of the traditional Indian social system",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 8
+ },
+ "AN2-C3.2": {
+  "title": "Caste system in India",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 5,
+  "subtopics_hit": 5,
+  "subtopics_without_evidence": [],
+  "primary_questions": 22
+ },
+ "AN2-C3.3": {
+  "title": "Sacred complex and Nature-Man-Spirit complex",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 4
+ },
+ "AN2-C3.4": {
+  "title": "Impact of Buddhism, Jainism, Islam and Christianity on Indian society",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "AN2-C4": {
+  "title": "Emergence, growth and development of anthropology in India",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 21
+ },
+ "AN2-C5.1": {
+  "title": "The Indian village",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 18
+ },
+ "AN2-C5.2": {
+  "title": "Linguistic and religious minorities",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 7
+ },
+ "AN2-C5.3": {
+  "title": "Indigenous and exogenous processes of socio-cultural change",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 14
+ },
+ "AN2-C6.1": {
+  "title": "Tribal situation in India",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 12
+ },
+ "AN2-C6.2": {
+  "title": "Problems of tribal communities",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 15
+ },
+ "AN2-C6.3": {
+  "title": "Development projects, displacement, forest policy and tribals",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 15
+ },
+ "AN2-C7.1": {
+  "title": "Exploitation and deprivation of SC, ST and OBC; constitutional safeguards",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 18
+ },
+ "AN2-C7.2": {
+  "title": "Social change and contemporary tribal societies",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 6
+ },
+ "AN2-C7.3": {
+  "title": "Ethnicity, ethnic conflict, unrest, regionalism and pseudo-tribalism",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 3,
+  "subtopics_hit": 3,
+  "subtopics_without_evidence": [],
+  "primary_questions": 16
+ },
+ "AN2-C8.1": {
+  "title": "Impact of Hinduism, Buddhism, Christianity, Islam and other religions on tribal societies",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 9
+ },
+ "AN2-C8.2": {
+  "title": "Tribe and nation state: comparative study",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 1,
+  "subtopics_hit": 1,
+  "subtopics_without_evidence": [],
+  "primary_questions": 3
+ },
+ "AN2-C9.1": {
+  "title": "Tribal administration, policies, PTGs and NGOs",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 4,
+  "subtopics_hit": 4,
+  "subtopics_without_evidence": [],
+  "primary_questions": 22
+ },
+ "AN2-C9.2": {
+  "title": "Role of anthropology in tribal and rural development",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 1,
+  "subtopics_hit": 1,
+  "subtopics_without_evidence": [],
+  "primary_questions": 5
+ },
+ "AN2-C9.3": {
+  "title": "Anthropology and regionalism, communalism, ethnic and political movements",
+  "paper": "Anthropology Paper-II",
+  "subtopics_total": 2,
+  "subtopics_hit": 2,
+  "subtopics_without_evidence": [],
+  "primary_questions": 4
+ }
+}

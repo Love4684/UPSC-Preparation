@@ -1,0 +1,2059 @@
+{
+ "source_pdf": "Previous Year Question Papers/Civil Services Examination, 2019/Preliminary/general-studies-paper-i-13.pdf",
+ "expected": 100,
+ "found": 97,
+ "per_pass_found": {
+  "psm4": 95,
+  "psm6": 91
+ },
+ "manual_corrections": [],
+ "missing": [
+  8,
+  52,
+  57
+ ],
+ "issue_counts": {
+  "missing": 3,
+  "options": 33,
+  "short_text": 1,
+  "duplicate": 0,
+  "pass_disagreement": 0,
+  "single_pass": 8
+ },
+ "passed": false,
+ "issues": [
+  {
+   "n": 8,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 52,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 57,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 2,
+   "kind": "options",
+   "detail": "missing option(s) []",
+   "page": 3
+  },
+  {
+   "n": 6,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 5
+  },
+  {
+   "n": 12,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 7
+  },
+  {
+   "n": 12,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 7
+  },
+  {
+   "n": 13,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 7
+  },
+  {
+   "n": 15,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 7
+  },
+  {
+   "n": 16,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 9
+  },
+  {
+   "n": 17,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 9
+  },
+  {
+   "n": 20,
+   "kind": "short_text",
+   "detail": "only 21 chars",
+   "page": 9
+  },
+  {
+   "n": 23,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 11
+  },
+  {
+   "n": 27,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 13
+  },
+  {
+   "n": 27,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 13
+  },
+  {
+   "n": 32,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 15
+  },
+  {
+   "n": 37,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 17
+  },
+  {
+   "n": 38,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 17
+  },
+  {
+   "n": 40,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 17
+  },
+  {
+   "n": 43,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 19
+  },
+  {
+   "n": 49,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 21
+  },
+  {
+   "n": 55,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 25
+  },
+  {
+   "n": 58,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 27
+  },
+  {
+   "n": 59,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 27
+  },
+  {
+   "n": 64,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 29
+  },
+  {
+   "n": 65,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 29
+  },
+  {
+   "n": 67,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 31
+  },
+  {
+   "n": 69,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 31
+  },
+  {
+   "n": 71,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 33
+  },
+  {
+   "n": 73,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 33
+  },
+  {
+   "n": 75,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 33
+  },
+  {
+   "n": 80,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 35
+  },
+  {
+   "n": 81,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 37
+  },
+  {
+   "n": 87,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 39
+  },
+  {
+   "n": 87,
+   "kind": "single_pass",
+   "detail": "seen only in psm6",
+   "page": 39
+  },
+  {
+   "n": 88,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 39
+  },
+  {
+   "n": 88,
+   "kind": "single_pass",
+   "detail": "seen only in psm6",
+   "page": 39
+  },
+  {
+   "n": 89,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 39
+  },
+  {
+   "n": 90,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 39
+  },
+  {
+   "n": 91,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 41
+  },
+  {
+   "n": 93,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 41
+  },
+  {
+   "n": 94,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 41
+  },
+  {
+   "n": 95,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 41
+  },
+  {
+   "n": 98,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 43
+  },
+  {
+   "n": 100,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 43
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "page": 3,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to Mughal India, what is/are the difference/ differences between Jagirdar and Zamindar? | 1. Jagirdars were holders of land assignments in lieu of judicial and police duties, whereas Zamindars were holders of revenue rights without obligation to perform any duty other than revenue collection. , 2. Land assignments to Jagirdars were hereditary and revenue rights ; of Zamindars were not hereditary. Select the correct answer using the code given below.",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 2,
+   "page": 3,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to land reforms it independent India, which one of th following statements is correct?",
+   "options": {
+    "a": "The ceiling laws were aimed a family holdings and not individue holdings.",
+    "b": "The major aim of land reforms wa providing agricultural land to a the landiess.",
+    "c": "It resulted in cultivation of cas crops as a predominant form « cultivation.",
+    "d": "Land reforms permitted 1 exemptions to the ceiling limits. BKL-F-GHP/54A",
+    "e": ""
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 3,
+   "page": 3,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The Global Competitiveness Report is published by the ;",
+   "options": {
+    "a": "International Monetary Fund",
+    "b": "United Nations Conference on Trade and Development",
+    "c": "World Economic Forum",
+    "d": "World Bank"
+   },
+   "notes": []
+  },
+  {
+   "n": 4,
+   "page": 3,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements about ‘the Charter Act of 1813’: © 1. It ended the trade monopoly of the East India Company in India except for trade in tea and trade with China. 2. It asserted the sovereignty of the British Crown over the Indian territories held by the Company. 3. The revenues of India were now controlled by the British Parliament. Which of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3 [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 5,
+   "page": 5,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to Swadeshi Movement, consider the following statements : 1. It contributed to the revival of the indigenous artisan crafts and industries. 2. The National Council of Education was established as a part of Swadeshi Movement. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 6,
+   "page": 5,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : Movement/ Leader Organization 1. All India Anti- : Mahatma Gandhi Untouchability League 2. All India Kisan : Swami Sahajanand Sabha Saraswati 3. Self-Respect : E. V. Ramaswami Movement _ Naicker Which of the pairs given above is/at correctly matched? fa) 1 only",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 7,
+   "page": 5,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following is not Harappan site? fa) Chanhudaro",
+   "options": {
+    "a": "Kot Diji",
+    "b": "Sohgaura",
+    "c": "Desalpur BKL-F-GHP/54A $. In which of the following relief sculpture inscriptions is ‘Ranyo Ashoka’ (King Ashoka) mentioned along with the stone portrait of Ashoka?",
+    "d": "Kanganahalli"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_c",
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 9,
+   "page": 5,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following : 1. Deification of the Buddha . 2. ‘Treading the path of Bodhisattvas 3. Image worship and rituals Which of the above is/are the feature/ features of Mahayana Buddhism?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 10,
+   "page": 5,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to forced labour (Vishti) in , e India during the Gupta period, which one of the following statements is correct?",
+   "options": {
+    "a": "It was considered a source of income for the State, a sort of tax paid by the people.",
+    "b": "It was totally absent in the Madhya a Pradesh and Kathiawar regions of the Gupta Empire.",
+    "c": "The forced labourer was entitled to weekly wages.",
+    "d": "The eldest son of the labourer was sent as the forced labourer."
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 11,
+   "page": 7,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Building ‘Kalyaana Mandapas’ was a notable feature in the temple . construction in the kingdom of fa) Chalukya",
+   "options": {
+    "a": "Chandela _",
+    "b": "Rashtrakuta (d@) Vijayanagara ° 12. Consider the following statements : 1. In the revenue administration of . Delhi Sultanate, the in-charge of revenue collection was known as ‘Amil’. 2. The Iqta system of Sultans of Dethi was an ancient indigenous institution. 3. The office of Mir Bakshi’ came intc existence during the reign of Khalj: Sultans of Delhi. Which of the statements given above is/are correct? * - - fa) 1 only",
+    "c": "1 and 2 only",
+    "d": "3 only (d@} 1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 12,
+   "page": 7,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "Consider the following statements : 1, In the revenue administration of Delhi Sultanate, the in-charge of revenue collection was known as ‘Amil’, 2. The Iqta system of Sultans of Dethi was an ancient indigenous institution. 3. The office of Mir Bakshi’ came intc existence during the reign of Khalj: Sultans of Delhi. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "3 only (d@} 1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 13,
+   "page": 7,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1. Saint Nimbarka was a contem porary of Akbar. , 2. Saint Kabir was greatly influence by Shaikh Ahmad Sirhindi. ‘ Which of the statements given abov is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only fc) Both 1 and 2",
+    "c": "Neither 1 nor 2 BKL-F-GHP/54A"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_c"
+   ]
+  },
+  {
+   "n": 14,
+   "page": 7,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the British colonial rule in India, consider the following statements : 1. Mahatma Gandhi was instrumental in the abolition of the system of ndentured labour’. ; 2. In Lord  Chelmsford’s ‘War Conference’, Mahatma Gandhi did not support the resolution on recruiting Indians for World War. 3. Consequent upon the breaking of Salt Law by Indian people, the | Indian National Congress was declared illegal by the colonial | rulers. j Which of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "1 and 3 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 15,
+   "page": 7,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to Indian National Movement, consider the following pairs : Person Position held 1. Sir Te] Bahadur : President, All India Sapru Liberal Federation 2. K. C. Neogy : Member, The - Constituent Assembly 3. P. C. Joshi : General Secretary, i Communist Party of India C Which of the pairs given above is/are correctly matched? fa} 1 only .",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "3 only",
+    "c": "1, 2 and 3 7. [ P.T.O."
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_c"
+   ]
+  },
+  {
+   "n": 16,
+   "page": 9,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to Mian Tansen, which one of the following statements is not correct?",
+   "options": {
+    "a": "Tansen was the title given to him by Emperor Akbar.",
+    "b": "Tansen composed Dhrupads on Hindu gods and goddesses.",
+    "c": "Tansen composed. songs on his patrons. ; (dq) Tansen invented many Ragas."
+   },
+   "notes": []
+  },
+  {
+   "n": 17,
+   "page": 9,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Who among the following Mughal Emperors shifted emphasis from illustrated manuscripts to album and individual portrait? fa} Humayun",
+   "options": {
+    "a": "Akbar",
+    "b": "Jahangir",
+    "c": "Shah Jahan"
+   },
+   "notes": [
+    "option_label_ocr_ec_read_as_b"
+   ]
+  },
+  {
+   "n": 18,
+   "page": 9,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following National Parks lies completely in the temperate alpine zone?",
+   "options": {
+    "a": "Manas National Park",
+    "b": "Namdapha National Park",
+    "c": "Neora Valley National Park",
+    "d": "Valley of Flowers National Park BKL-F-GHP/54A"
+   },
+   "notes": []
+  },
+  {
+   "n": 19,
+   "page": 9,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Atal Innovation Mission is set up under the :",
+   "options": {
+    "a": "Department of Science and Technology",
+    "b": "Ministry of Labour and Employment",
+    "c": "NITI Aayog",
+    "d": "Ministry of Skill Development and . Entrepreneurship"
+   },
+   "notes": []
+  },
+  {
+   "n": 20,
+   "page": 9,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "On 21st June, the Sun",
+   "options": {
+    "a": "does not set below the horizon at the Arctic Circle",
+    "b": "does not set below the horizon at Antarctic Circle",
+    "c": "shines vertically overhead at noon on the Equator",
+    "d": "shines vertically overhead at the Tropic of Capricorn [ P.T.0.'"
+   },
+   "notes": []
+  },
+  {
+   "n": 21,
+   "page": 11,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following groups of plants was domesticated in the ‘New World’ and introduced into the ‘Old World’?",
+   "options": {
+    "a": "Tobacco, cocoa and rubber",
+    "b": "Tobacco, cotton and rubber",
+    "c": ") Cotton, coffee and sugarcane",
+    "d": "Rubber, coffee and wheat"
+   },
+   "notes": []
+  },
+  {
+   "n": 22,
+   "page": 11,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1. Asiatic lion is naturally found in ‘ India only. 2. Double-humped camel is naturally found in India only. 3. One-horned rhinoceros is naturally found in India only. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 23,
+   "page": 11,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : , Famous place River 1. Pandharpur : Chandrabhaga 2. ‘Viruchirappalli : Canuvery . 3. Hampi : .Malaprabha Which of the pairs given above are ‘ correctly matched? (aj) 1 and 2 only",
+   "options": {
+    "a": "2 and 3 only fp 1 and 3 only (dq) 1, 2-and 3 BKL-F-GHP/54A"
+   },
+   "notes": []
+  },
+  {
+   "n": 24,
+   "page": 11,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In a given year in India, official poverty lines are higher in some States than in others because",
+   "options": {
+    "a": "poverty rates vary from State to State ,",
+    "b": "price levels vary from State to State",
+    "c": "Gross State Product varies from State to State",
+    "d": "quality of public distribution varies from State to State"
+   },
+   "notes": []
+  },
+  {
+   "n": 25,
+   "page": 11,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the context of which of the following do some scientists suggest the use of cirrus cloud thinning technique and the | injection of sulphate aerosol into — stratosphere?",
+   "options": {
+    "a": "Creating the artificial rains in some regions",
+    "b": "Reducing the frequency and intensity of tropical cyclones",
+    "c": "Reducing the adverse effects of solar wind on the Earth",
+    "d": ". Reducing the global warming"
+   },
+   "notes": []
+  },
+  {
+   "n": 26,
+   "page": 11,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the context of which one of the following are the terms ‘pyrolysis and plasma gasification’ mentioned?",
+   "options": {
+    "a": "Extraction of rare earth elements",
+    "b": "Natural gas extraction technologies",
+    "c": "Hydrogen fuel-based automobiles",
+    "d": "Waste-to-energy technologies { P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 27,
+   "page": 13,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "Which of the following are in Agasthyamala Biosphere Reserve?",
+   "options": {
+    "a": "Neyyar, Peppara and Shendurney Wildlife Sanctuaries; and Kalakad Mundanthurai Tiger Reserve",
+    "b": "Mudumalai, Sathyamangalam and Wayanad Wildlife Sanctuaries; and Silent Valley National Park",
+    "c": "Kaundinya, Gundla Brahme- swaram and Papikonda Wildlife Sanctuaries; and Mukurthi National Park (dq) Kawal and Sri Venkateswara Wildlife Sanctuaries; and Nagarjunasagar-Srisailam Tiger Reserve"
+   },
+   "notes": []
+  },
+  {
+   "n": 28,
+   "page": 13,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1. Some species of turtles’ are herbivores. 2. Some species of fish are herbivores. 3. Some species of marine mammals are herbivores. 4. Some species of snakes are viviparous. . Which of the statements given above are correct?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2, 3 and 4 only",
+    "c": "2 and 4 only",
+    "d": "1, 2, 3 and 4 BKL-F-GHP/54A"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 29,
+   "page": 13,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : : Wildlife Naturally found in 1. Blue-finned Mahseer : Cauvery River 2. Irrawaddy Dolphin : Chambal River 3. Rusty-spotted Cat : ‘Eastern Ghats Which of the pairs given above are correctly matched?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only .",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 30,
+   "page": 13,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Why is there a great concern about the ‘microbeads’ that are released into environment? a",
+   "options": {
+    "a": "They are considered harmful to marine ecosystems. ‘",
+    "b": "They are considered to cause skin cancer in children.",
+    "c": "They are small enough to be absorbed by crop plants in irrigated fields.",
+    "d": "They are often found to be used as food adulterants. [ P.T.0."
+   },
+   "notes": []
+  },
+  {
+   "n": 31,
+   "page": 15,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Recently, there was a growing awareness in our country about the importance of Himalayan nettle (Girardinia diversifolia) because it is found to be a sustainable source of",
+   "options": {
+    "a": "anti-malarial drug",
+    "b": "biodiesel",
+    "c": "pulp for paper industry",
+    "d": "textile fibre"
+   },
+   "notes": []
+  },
+  {
+   "n": 32,
+   "page": 15,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "For the measurement/estimation of which of the following are satellite : images/remote sensing data used? 1. Chlorophyll content in the vegetation of a specific location 2. Greenhouse gas emissions from rice paddies of a specific location 3. Land surface temperatures of a specific location Select the correct answer using the code given below. fa) 1 only |",
+   "options": {
+    "a": ".2 and 3 only",
+    "b": "3 only (dq) 1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 33,
+   "page": 15,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following States : 1. Chhattisgarh 2. Madhya Pradesh 3. Maharashtra 4. Odisha . With reference to the States mentioned above, in terms of percentage of forest _ cover to the total area of State, which , one of the following is the correct ascending order?",
+   "options": {
+    "a": "2-3-1-4",
+    "b": "2-3-4-1",
+    "c": "3-2-4-1",
+    "d": "3-2-1-4 BKL-F-GHP/54A"
+   },
+   "notes": []
+  },
+  {
+   "n": 34,
+   "page": 15,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following statements are correct about the deposits of ‘methane . hydrate’? a 1. Global warming might trigger the release of methane gas from these deposits. ; 2. Large deposits of ‘methane hydrate’ are found in Arctic Tundra and under the seafloor. 3. Methane in atmosphere oxidizes to carbon dioxide after a decade or two. Select the correct answer using the code given below.",
+   "options": {
+    "a": "1 and 2 only —",
+    "b": "2 and 3 only",
+    "c": ". 1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 35,
+   "page": 15,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following : 1. Carbon monoxide 2. Methane ~ 3. Ozone 4. Sulphur dioxide Which of the above are released into atmosphere due to the burning of crop/biomass residue?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": ") 2, 3 and 4 only",
+    "c": "1 and 4 only",
+    "d": "1, 2, 3 and 4 {P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 36,
+   "page": 17,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : Sea Bordering country 1. Adriatic Sea : Albania 2. Black Sea : Croatia 3. Caspian Sea : Kazakhstan 4. Mediterranean Sea: Morocco 5. Red Sea : Syria Which of the pairs given above are correctly matched? ,",
+   "options": {
+    "a": "1, 2 and 4 only",
+    "b": "1, 3 and 4 only",
+    "c": "2.and 5 only",
+    "d": "1, 2, 3, 4 and 5"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 37,
+   "page": 17,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Among the following, which one is the largest exporter of rice in the world in the last five years?",
+   "options": {
+    "a": "China",
+    "b": "India",
+    "c": "Myanmar (d@) Vietnam"
+   },
+   "notes": []
+  },
+  {
+   "n": 38,
+   "page": 17,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : Glacier River 1. Bandarpunch : Yamuna 2. Bara Shigri : Chenab - 3. Milam : Mandakini 4, Siachen : Nubra 5. Zemu : Manas Which of the pairs given above are correctly matched? fa} 1,2 and 4",
+   "options": {
+    "a": "1, 3 and 4",
+    "b": "2 and 5",
+    "c": "3 and 5 BKL-F-GHP/54A"
+   },
+   "notes": []
+  },
+  {
+   "n": 39,
+   "page": 17,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In India, the use of carbofuran, methyl parathion, phorate and triazophos is viewed with apprehension. These chemicals are used as",
+   "options": {
+    "a": "pesticides in agriculture",
+    "b": "preservatives in processed foods",
+    "c": "fruit-ripening agents",
+    "d": "moisturising agents in cosmetics"
+   },
+   "notes": []
+  },
+  {
+   "n": 40,
+   "page": 17,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1. Under Ramsar Convention, it is mandatory on the part of the Government of India to protect and conserve all the wetlands in the territory of India. 2, The Wetlands (Conservation and Management) Rules, 2010 were framed by the Government of India based on the recommendations of Ramsar Convention. 3. The Wetlands (Conservation and Management) Rules, 2010 also encompass the drainage area or catchment regions of the wetlands as determined by the authority. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "3 only (d@) 1,2 and 3 17 | P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 41,
+   "page": 19,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1. Agricultural soils release nitrogen oxides into environment. 2. Cattle release ammonia into environment. 3. Poultry industry releases reactive nitrogen compounds into environment. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2 and 3 only",
+    "c": "2 only",
+    "d": "1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 42,
+   "page": 19,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is common to the places known as Aliyar, Isapur and Kangsabati?",
+   "options": {
+    "a": "Recently discovered uranium deposits",
+    "b": "Tropical rain forests",
+    "c": "Underground cave systems",
+    "d": "Water reservoirs"
+   },
+   "notes": []
+  },
+  {
+   "n": 43,
+   "page": 19,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the context of proposals to the use of hydrogen-enriched CNG (H-CNG) as fuel for buses in public transport, consider the following statements : 1. The main advantage of the use of : H-CNG is the elimination of carbon monoxide emissions. 2. H-CNG as fuel reduces carbon : dioxide \" and hydrocarbon emissions. 3. Hydrogen up to one-fifth by volume can be blended with CNG as fuel for buses. 4. H-CNG makes the fuel less expensive than CNG. BKL-F-GHP/54A Which of the statements given above ) is/are correct? _(a) 1 only",
+   "options": {
+    "a": "2 and 3 only",
+    "b": "4 only",
+    "c": "1, 2,3 and 4"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_c"
+   ]
+  },
+  {
+   "n": 44,
+   "page": 19,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Why are dewdrops not formed on a cloudy night?",
+   "options": {
+    "a": "Clouds absorb the radiation released from the Earth’s surface.",
+    "b": "Clouds reflect back the Earth’s radiation.",
+    "c": "The Earth’s surface would have low temperature on cloudy nights.",
+    "d": "Clouds deflect the blowing wind to ground level. ©"
+   },
+   "notes": []
+  },
+  {
+   "n": 45,
+   "page": 19,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1. The 44th Amendment to the Constitution of India introduced an Article placing the election of the Prime Minister beyond judicial review. 2. The Supreme Court of India struck down the 99th Amendment to the Constitution of India as being violative of the independence of judiciary. . Which of the statements given above is/are correct? |",
+   "options": {
+    "a": "1 only ,",
+    "b": "2 only",
+    "c": ". Both 1 and 2",
+    "d": "Neither 1 nor 2 . 19 -{P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 46,
+   "page": 21,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements - 1. The motion to impeach a Judge of the Supreme Court of India cannot be rejected by the Speaker of the Lok Sabha as per the Judges (Inquiry) Act, 1968. 2. The Constitution of India defines and gives details of what constitutes ‘incapacity and proved misbehaviour’ of the Judges of the Supreme Court of India. 3. The details of the process of impeachment of the Judges of the Supreme Court of India are given in the Judges (Inquiry) Act, 1968. 4. lf the motion for the impeachment of a Judge is taken up for voting, the law requires the motion to be backed by each House of the Parliament and supported by a majority of total membership of that House and by not less than two-thirds of total members of that House present and voting. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2",
+    "b": "3 only",
+    "c": "3 and 4 only",
+    "d": "1,3 and 4"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 47,
+   "page": 21,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The Ninth Schedule was introduced in . the Constitution of India during the prime ministership of",
+   "options": {
+    "a": "Jawaharlal Nehru",
+    "b": "Lal Bahadur Shastri",
+    "c": "Indira Gandhi",
+    "d": "Morarji Desai BKL-F-GHP/54A )"
+   },
+   "notes": []
+  },
+  {
+   "n": 48,
+   "page": 21,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1. Coal sector was nationalized by the Government of India under Indira Gandhi. 2. Now, coal blocks are. allocated on lottery basis. . 3. Till recently, India imported coal to 3 meet the shortages of domestic supply, but now India is self- sufficient in coal production. Which of the statements given above : is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": ") 2 and 3 only",
+    "c": "3 only",
+    "d": "1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 49,
+   "page": 21,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 4, ‘The Parliament (Prevention of Disqualification) Act, 1959 exempts several posts from disqualification on the grounds of ‘Office of Profit’. 2. The above-mentioned Act was amended five times. 3. The term ‘Office of Profit’ is well- defined in the Constitution of India. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": ") 3 only",
+    "c": "2 and 3 only (dj) 1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 50,
+   "page": 21,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Under which Schedule of the : Constitution of India can the transfer of tribal land to private parties for mining be declared null and void?",
+   "options": {
+    "a": "Third Schedule",
+    "b": "Fifth Schedule",
+    "c": "Ninth Schedule :",
+    "d": "Twelfth Schedule | 21 . . [ P.T.O."
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 51,
+   "page": 23,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements about _.. Particularly Vulnerable Tribal Groups (PVTGs) in India : . 1. PVTGs reside in 18 States and one _ Union Territory. 2. A-stagnant or declining population. is one of the criteria for determining . PVTG status. 3. There are 95 PVTGs officially ; notified in the country so far. 4. Irular and Konda Reddi tribes are. included in the list of PVTGs. Which of the statements given above are correct? ‘ . fa) 1,2 and 3 5",
+   "options": {
+    "a": "2, 3 and 4 (ly 2and 4",
+    "b": "1, 3 and 4 §2. With reference to the Constitution o: ; India, prohibitions or limitations 01 provisions contained in ordinary law: cannot act as prohibitions or limitations ; on the constitutional powers unde. Article 142. It could mean which one o the following?",
+    "c": "The decisions taken by the Electior Commission of India whil discharging its duties cannot b challenged in any court of law. BKL-F-GHP/54A , (b). The Supreme Court of India is not .. .. eonstrained in the exercise of its _ powers by laws made by the Parliament.",
+    "d": "In the event of grave financial crisis . _ in the country, the President of India can declare Financial ‘Emergency’ without the counsel . from. the Cabinet. . laws on certain matters without the concurrence of Union Legislature."
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_c"
+   ]
+  },
+  {
+   "n": 53,
+   "page": 23,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the Legislative Assembly of a State in India, consider the following statements : 1. The Governor makes a customary address to Members of the House at the commencement of the first session of the year. 2. When a State Legislature does not have a rule on a particular matter, it follows the Lok Sabha rule on that matter. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2 [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 54,
+   "page": 25,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : -1.° The United Nations Convention against Corruption (UNCAC) has a Protocol against the Smuggling of Migrants -by Land, Sea and Air’. 2. ‘The UNCAC is the ever-first legally binding global anti-corruption f instrument,: . 3. A highlight of the United Nations ( Convention against Transnational . Organized Crime (UNTOC) is the inclusion of a_ specific chapter aimed at returning assets to their rightful owners from whom they had been taken illicitly. 4. The United Nations Office on Drugs and Crime (UNODC) is mandated by its member States to assist in the implementation of both UNCAC and UNTOC. ; Which of the statements given above are correct?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2, 3 and 4 only",
+    "c": "2 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "notes": []
+  },
+  {
+   "n": 55,
+   "page": 25,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1. As per recent amendment to the Indian Forest Act, 1927, fores dwellers have the right to fell the bamboos grown on forest areas. BKL-F-GHP/54A \\ | i 2. As per the Scheduled Tribes and Other Traditional Forest Dwellers {Recognition of Forest Rights) Act, . 2006, bamboo is a minor forest produce. 3. The Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006 allows ownership of minor forest produce to forest dwellers. Which of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "3 only (d@) 1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 56,
+   "page": 25,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which Article of the Constitution of India safeguards one’s right to marry the person of one’s choice? (aj Article 19 ,",
+   "options": {
+    "a": "Article 21 .",
+    "b": "Article 25",
+    "c": "Article 29 ; 25 [ P.T.O. ' 87. Consider the following statements :- ; 1. According to the Indian Patents ; Act, a biological process to create a seed can be patented in India. i 2. In India, there is no Intellectual Property Appellate Board. 3. Plant varieties are not eligible to be | patented in India. Which of the statements given above is/are correct?",
+    "d": "1 and 3 only | (b) 2 and 3 only - (c) 3 only * (fd) 1,2 and 3"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 58,
+   "page": 27,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : The Environment Protection Act, 198¢ empowers the Government of India to 1. state the requirement of publi participation in the process Cc environmental protection, and th procedure and manner in which | is sought 2. lay down the standards = { emission or discharge environmental pollutants — fro . various sources Which of the statements given abo ° is/are correct? fa) 1 only",
+   "options": {
+    "a": "2 only",
+    "b": "Both 1 and 2",
+    "c": "Neither 1 nor 2 BKL-F-GHP/54A : \\"
+   },
+   "notes": []
+  },
+  {
+   "n": 59,
+   "page": 27,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "As per the Solid Waste Management Rules, 2016 in India, which one of the following statements is correct? fa) Waste generator has to segregate waste into five categories.",
+   "options": {
+    "a": "The Rules are applicable to notified urban local bodies, notified towns ‘and all industrial townships only.",
+    "b": "The Rules provide for exact and _ elaborate criteria for the identification of sites for landfills and waste processing facilities.",
+    "c": "It is mandatory on the part of waste generator that the waste generated in one district cannot be moved to another district."
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_c"
+   ]
+  },
+  {
+   "n": 60,
+   "page": 27,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements ; ‘ ) As per the Industrial Employment (Standing Orders) Central (Amendment) Rules, 2018 C f 1. if rules for fixed-term employment c are implemented, it becomes easier t for the firms/companies to lay off workers - 2. no notice of termination of > employment shall be necessary in mn the case of temporary workman Je Which of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2 : 27 [ P.T.O."
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 61,
+   "page": 29,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The Service Area Approach was { implemented under the purview of",
+   "options": {
+    "a": "Integrated Rural Development Programme",
+    "b": "Lead Bank Scheme",
+    "c": "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "d": "National Skill Development Mission"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 62,
+   "page": 29,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the management o minor minerals in India, consider th following statements : 1. Sand is a ‘minor mineral’ accordin; to the prevailing law in the country 2. State Governments have the powe to grant mining leases of mino minerals, but the powers regardin the formation of rules related to th grant of minor minerals lie with th Central Government. 3. State Governments have the powe to frame rules to prevent illeg mining of minor minerals. Which of the statements given abo is/are correct?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2 and 3 only",
+    "c": "3 only",
+    "d": "1,2 and 3 BKL-F-GHP/54A ¢ Tr 29"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 63,
+   "page": 29,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1. Most of India’s external debt is owed by governmental entities. 2. All of India’s external debt is denominated in US dollars. Which of the statements given above is/are correct? . | fa) 1 only",
+   "options": {
+    "a": "2 only , {c) Both 1 and 2 29 | P.T.O.",
+    "b": "Neither 1 nor 2 i 64. Which of the following is not included in ° the assets of a commercial bank in India? 4 (a) Advances , \" (b} Deposits r (c) Investments : (a) Money at call and short notice e . e 65. In the context of India, which of the following factors is/are contributor/ contributors to reducing the risk of a 7 currency crisis? 1. The foreign currency earnings of India’s IT sector © 2. Increasing the government ve expenditure — 3. Remittances from Indians abroad Select the correct answer using the code given. below.",
+    "c": "1 only",
+    "d": "1 and 3 only :"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_c"
+   ]
+  },
+  {
+   "n": 64,
+   "page": 29,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "Which of the following is not included in the assets of a commercial bank in India?",
+   "options": {
+    "a": "Advances",
+    "b": "Deposits",
+    "c": "Investments",
+    "d": "Money at call and short notice"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 65,
+   "page": 29,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "In the context of India, which of the following factors is/are contributor/ contributors to reducing the risk of a currency crisis? 1. The foreign currency earnings of India’s IT sector © 2. Increasing the government expenditure 3. Remittances from Indians abroad Select the correct answer using the code given. below.",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 3 only",
+    "c": "2 only",
+    "d": "1,2 and 3 | P.T.O."
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 66,
+   "page": 31,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following suggested that the Governor should be an eminent person from outside the State and should be a detached figure without intense political links or should not have taken part in politics in the recent past?",
+   "options": {
+    "a": "First Administrative Reforms Commission (1966)",
+    "b": "Rajamannar Committee (1969)",
+    "c": "Sarkaria Commission {1983)",
+    "d": "National Commission to Review the Working of the Constitution (2000)"
+   },
+   "notes": []
+  },
+  {
+   "n": 67,
+   "page": 31,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following is issued by registered foreign portfolio investors to overseas investors who want to be part of the Indian stock market without registering themselves directly? fa) Certificate of Deposit",
+   "options": {
+    "a": "Commercial Paper",
+    "b": "Promissory Note",
+    "c": "’ Participatory Note"
+   },
+   "notes": []
+  },
+  {
+   "n": 68,
+   "page": 31,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1. As per law, the Compensatory Afforestation Fund Management and Planning Authority exists at | both National and State levels. 2. People’s participation is mandatory in the compensatory afforestatior programmes carried out under the Compensatory Afforestation Func Act, 2016. Which of the statements given abov is/are correct?",
+   "options": {
+    "a": "1 only ,",
+    "b": "2 only .",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2 BKL-F-GHP/54A I )"
+   },
+   "notes": []
+  },
+  {
+   "n": 69,
+   "page": 31,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In India, which of the following review the independent regulators in sectors like telecommunications, insurance, electricity, etc.? 1. Ad Hoc Committees set up by the Parliament 2. Parliamentary Department Related Standing Committees 3. Finance Commission 4. Financial Sector Legislative Reforms Commission _ 5, NITI Aayog Select the correct answer using the code given below. : . fa} 1 and 2",
+   "options": {
+    "a": "1, 3 and 4 .",
+    "b": "3, 4 and 5",
+    "c": "2and5"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_c"
+   ]
+  },
+  {
+   "n": 70,
+   "page": 31,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to India’s Five-Year Plans, which of the following statements is/are correct? 1. From the Second Five-Year Plan, there was a determined thrust towards substitution of basic and - | capital good iridustries. | 2. The Fourth Five-Year Plan adopted | the objective of correcting the : earlier trend of increased concentration of wealth and economic power. 3. In the Fifth Five-Year Plan, for the first time, the financial sector was | included as an integral part of the Plan. , Select the correct answer using the code given below.",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 only .",
+    "c": "3 only",
+    "d": "1, 2 and 3 . 31 (PTO."
+   },
+   "notes": []
+  },
+  {
+   "n": 71,
+   "page": 33,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to Asian Infrastructure | Investment Bank (AIIB), consider the following statements : 1, AIIB has more than 80 member nations. 2. India is the largest shareholder in AIIB. 3. AIIB does not have any members from outside Asia. . Which of the statements given above is/are correct? 4 fa) 1 only",
+   "options": {
+    "a": ") 2 and 3 only",
+    "b": "1 and 3 only (d@) 1, 2 and 3 ."
+   },
+   "notes": []
+  },
+  {
+   "n": 72,
+   "page": 33,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What was the purpose of Inter-Creditor Agreement signed by Indian banks and | financial institutions recently?",
+   "options": {
+    "a": "To lessen the Government of India’s : perennial burden of fiscal deficit and current account deficit",
+    "b": "To support. the infrastructure | projects of Central and State | Governments . | (c) To act as independent regulator ir case of applications for loans o @ 50 crore or more (@} To aim at faster resolution o stressed assets of ®50 crore o . more which are under consortiun ; lending i 73. The Chairmen of public sector banks ar selected by the ; (a) Banks Board Bureau",
+    "c": "Reserve Bank of India : (c) Union Ministry of Finance",
+    "d": "Management of concerned bank BKL-F-GHP/54A"
+   },
+   "notes": []
+  },
+  {
+   "n": 73,
+   "page": 33,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "The Chairmen of public sector banks ar selected by the",
+   "options": {
+    "a": "Banks Board Bureau",
+    "b": "Reserve Bank of India",
+    "c": "Union Ministry of Finance",
+    "d": "Management of concerned bank BKL-F-GHP/54A 33"
+   },
+   "notes": []
+  },
+  {
+   "n": 74,
+   "page": 33,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1. Petroleum and Natural Gas Regulatory Board (PNGRB) is the first regulatory .body set up by the Government of India. 2. One of the tasks of PNGRB is to ensure competitive markets for gas. 3. Appeals against the decisions of PNGRB go before the Appellate Tribunals for Electricity. Which of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1,2 and 3"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 75,
+   "page": 33,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to communication technologies, what is/are the difference/differences between LTE _ (Long-Term Evolution) and VoLTE- (Voice over Long-Term Evolution)? L 1. LTE is commonly marketed as 3G f and VoLTE is commonly marketed as advanced 3G. f 2. LTE is data-only technology and r VoLTE is voice-only technology. a ; ; Select the correct answer using the code given below. e",
+   "options": {
+    "a": "1 only ,",
+    "b": "2 only :",
+    "c": "Both 1 and 2 , (d) Neither 1 nor 2 33 [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 76,
+   "page": 35,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following statements is/are correct regarding the Maternity Benefit (Amendment) Act, 2017? . 1. Pregnant women are entitled for three months pre-delivery and three months post-delivery paid leave. 2. Enterprises with créches must allow the mother minimum six créche visits daily. 3. Women with two children get reduced entitlements. Select the correct answer using the code given below.",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 only",
+    "c": "3 only",
+    "d": "1,2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 77,
+   "page": 35,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following is not a sub-index of the World Bank’s ‘Ease of Doing Business Index’?",
+   "options": {
+    "a": "Maintenance of law and order",
+    "b": "Paying taxes",
+    "c": "Registering property",
+    "d": "Dealing with construction permits BKL-F-GHP/54A 35"
+   },
+   "notes": []
+  },
+  {
+   "n": 78,
+   "page": 35,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In India, ‘extended producer . responsibility’ was introduced as an important feature in which of the following?",
+   "options": {
+    "a": "The Bio-medical Waste (Management and Handling) Rules, 1998",
+    "b": "The Recycled. Plastic (Manufacturing and Usage) Rules, 1999 ;",
+    "c": "The e-Waste (Management and Handling) Rules, 2011",
+    "d": ") The Food Safety. and Standard - Regulations, 2011"
+   },
+   "notes": []
+  },
+  {
+   "n": 79,
+   "page": 35,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The economic cost of food grains to the. Food Corporation of India is Minimum : Support Price and bonus {if any) paid to the farmers plus",
+   "options": {
+    "a": "transportation cost only",
+    "b": "interest cost only",
+    "c": "procurement incidentals and distribution cost",
+    "d": "procurement incidentals and charges for godowns"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_d"
+   ]
+  },
+  {
+   "n": 80,
+   "page": 35,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the context of any country, which one. of the following would be considered as part of its social capital?",
+   "options": {
+    "a": "The proportion ‘of literates in the population",
+    "b": "The stock of its buildings, other infrastructure and machines :",
+    "c": "The size of population in the working age group (dj) The level of mutual trust and harmony in the society | P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 81,
+   "page": 37,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the Constitution of India, consider the following statements : 1. No High Court shall have the jurisdiction to declare any central law to be constitutionally invalid. 2. An amendment to the Constitution of India cannot be called into - question by the Supreme Court of India. Which of the statements given above is/are correct? fa) 1 only",
+   "options": {
+    "a": "2 only",
+    "b": "Both 1 and 2",
+    "c": "Neither 1 nor 2"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_c"
+   ]
+  },
+  {
+   "n": 82,
+   "page": 37,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : . 1. Purchasing Power Parity (PPP) exchange rates are calculated by comparing the prices of the same basket of goods and services in different countries. 2. In terms of PPP dollars, India is the sixth largest economy in the world. Which of the statements given above j is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": ") Both 1 and 2",
+    "d": "Neither 1 nor 2 BKL-F-GHP/54A ,"
+   },
+   "notes": []
+  },
+  {
+   "n": 83,
+   "page": 37,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the cultivation of Kharif crops in India in the last five years, . consider the following statements : 1. Area under rice cultivation is the highest. ; 2. Area under the cultivation of jowar is more than that of oilseeds. 3. Area of cotton cultivgtion is more than that of sugarcane. — 4. Area under sugarcane cultivation has steadily decreased. so Which of the statements given above are correct?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2, 3 and 4 only a .",
+    "c": "2 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "notes": []
+  },
+  {
+   "n": 84,
+   "page": 37,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Among the agricultural commodities imported by India, which one of the following accounts for the highest imports in terms of value in the last five years?",
+   "options": {
+    "a": "Spices",
+    "b": "Fresh fruits",
+    "c": "Pulses",
+    "d": "Vegetable oils"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 85,
+   "page": 37,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the context of polity, which one of the following would you accept as the most appropriate definition of liberty?",
+   "options": {
+    "a": "Protection against the tyranny of political rulers",
+    "b": "Absence of restraint",
+    "c": "Opportunity to do whatever one likes",
+    "d": "Opportunity to develop oneself fully [ P.T.O."
+   },
+   "notes": []
+  },
+  {
+   "n": 86,
+   "page": 39,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following is not the most: likely measure the Government/ RBI takes to stop the slide of Indian rupee?",
+   "options": {
+    "a": ". Curbing imports of non-essential goods and promoting exports",
+    "b": "Encouraging Indian borrowers to issue rupee denominated Masala Bonds Ped",
+    "c": "Easing conditions relating to external commercial borrowing",
+    "d": "Following... an. expansionary monetary policy $7. Consider the following statements : The Reserve Bank of India’s recent directives relating to ‘Storage of _ Payment . System Data’, popularly -Iknown as data. diktat, command the payment system providers that 1. they shall ensure that entire data relating to payment “systems operated by them are stored in a system only in India 2. they shall ensure that the systems are owned and operated by public sector enterprises , 3. - they shall submit the consolidated system audit report to the Comptroller and Auditor General of India by the end of ‘the calendar year : Which of the statements given above is/are correct? BKL-F-GHP/54A 88: Which of the following adopted a law on data protection and privacy for its citizens known as ‘General Data Protection Regulation’ in April 2016 and started implementation of it from 25th May, 2018? ."
+   },
+   "notes": []
+  },
+  {
+   "n": 87,
+   "page": 39,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm6"
+   ],
+   "stem": "Consider the following statements : - The Reserve Bank of India’s recent directives relating to ‘Storage of _ Paytment System Data’, popularly known as.data. diktat, command the payment system providers that 1. they shall ensure that entire data relating to payment systems operated by them are stored in a system only in India 2. they shall ensure that the systems are owned and operated by public sector enterprises , 3. - they shall submit the consolidated system audit report to the Comptroller and Auditor General of -- India by the end of ‘the calendar , | year : .. Which of the statements given above : ° is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only .",
+    "c": "3 only ) (dq) 1, 2 and 3 BKL-F-GHP/54A"
+   },
+   "notes": []
+  },
+  {
+   "n": 88,
+   "page": 39,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm6"
+   ],
+   "stem": "Which of the following adopted a law on data protection and privacy for its citizens known as ‘General. Data Protection Regulation’ in April 2016 , and started implementation of it from 25th May, 2018? . -. (@) Australia /",
+   "options": {
+    "a": "Canada .",
+    "b": ") The European Union",
+    "c": ".. The United States. of America"
+   },
+   "notes": []
+  },
+  {
+   "n": 89,
+   "page": 39,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Recently, India signed a deal known as ‘Action Plan — for Prioritization and ~ Implementation of Cooperation Areas in ' ° the Nuclear Field’ with which of the : following countries?",
+   "options": {
+    "a": "Japan . “ - (b}) Russia — ,",
+    "b": ". ‘The United Kingdom",
+    "c": "The United States of America"
+   },
+   "notes": []
+  },
+  {
+   "n": 90,
+   "page": 39,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The. money multiplier in an economy ... inereases with which one of the following?",
+   "options": {
+    "a": "Increase in the cash reserve ratio",
+    "b": "Increase in the banking habit of the population _{c}) Increase in the. statutory liquidity ratio",
+    "c": "Increase in the population of the country ;"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_c"
+   ]
+  },
+  {
+   "n": 91,
+   "page": 41,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the context of digital technologies for entertainment, consider the following ' statements : 1. In Augmented Reality (AR), a simulated environment is created and the physical world is completely shut out. 2. In Virtual Reality (VR), images generated from a computer are . projected onto real-life objects or surroundings. 3. AR allows individuals to be present ‘ in the world and improves the experience using the camera of smart-phone or PC. 4. VR closes the world, and transposes an individual, providing complete immersion experience. Which of the statements given above is/are correct? fa) 1 and 2 only",
+   "options": {
+    "a": "3 and 4",
+    "b": "1, 2 and 3",
+    "c": "4 only"
+   },
+   "notes": []
+  },
+  {
+   "n": 92,
+   "page": 41,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The word ‘TDenisovan’ is sometimes mentioned in media in reference to",
+   "options": {
+    "a": "fossils of a kind of dinosaurs",
+    "b": "an early human species",
+    "c": "a cave system found in North-East India",
+    "d": "a geological period in the history of Indian subcontinent"
+   },
+   "notes": []
+  },
+  {
+   "n": 93,
+   "page": 41,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the recent developments in science, which one of ‘ the following statements is not correct? fa) Functional chromosomes can be created by joining segments of DNA taken from cells of different 7 species.",
+   "options": {
+    "a": "Pieces of artificial functional DNA can be created in laboratories. BKL~F—-GHP/54A",
+    "b": "A piece of DNA taken out from an animal cell can be made to replicate outside a living cell in a laboratory.",
+    "c": "Cells taken out from plants and animals can be made to undergo celi division in laboratory petri dishes."
+   },
+   "notes": []
+  },
+  {
+   "n": 94,
+   "page": 41,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : A digital signature is 1. an electronic record that identifies the certifying authority issuing it 2. used to serve as a proof of identity of an individual to access information or server on Internet ; 3. an electronic method of signing an electronic document and ensuring that the original content is unchanged Which of the statements given above is/are correct? fa) 1 only",
+   "options": {
+    "a": "2 and 3 only",
+    "b": "3 only (dj) 1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 95,
+   "page": 41,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the context of wearable technology, which of the following tasks is/are accomplished by wearable devices? 1. Location identification of a person 2. Sleep monitoring of a person 3. Assisting the hearing impaired person Select the correct answer using the code given below. fa) 1 only",
+   "options": {
+    "a": "2 and 3 only",
+    "b": "-3 only",
+    "c": "1, 2 and 3 [ P.T.O."
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_c"
+   ]
+  },
+  {
+   "n": 96,
+   "page": 43,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "RNA interference (RNAi)’ technology has — gained popularity in the last few years. Why? 1. It is used in developing gene silencing therapies. 2. It can be used in developing therapies for the treatment of cancer. . 3. It can be used to develop hormone replacement therapies. 4. it can be used to produce crop t plants that are resistant to viral pathogens. Select the correct answer using the code given below.",
+   "options": {
+    "a": "1, 2 and 4",
+    "b": "2 and 3",
+    "c": "1 and 3",
+    "d": "1 and 4 only"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 97,
+   "page": 43,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Recently, scientists observed the merger of giant ‘blackholes’ billions of light- ' - years away from the Earth. What is the significance of this observation?",
+   "options": {
+    "a": "Higgs boson particles’ were detected.",
+    "b": "‘Gravitational waves’ were detected.",
+    "c": "Possibility of inter-galactic space travel through ‘wormhole’ was confirmed. . (a) It enabled the _ scientists to understand ‘singularity’. ‘ 98. Which of the following are the reasons for the occurrence of multi-drug resistance in microbial pathogens in India? 1. Genetic predisposition of some people 2. Taking incorrect doses of antibiotics to cure diseases BKL-F-GHP/54A 4 : 3. Using antibiotics in livestock farming 4. Multiple chronic diseases in some people . , Select the correct answer using the code given below. ; (ad) 2, 3 and 4",
+    "d": "1 and 2"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 98,
+   "page": 43,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "Which of the following are the reasons for the occurrence of multi-drug resistance in microbial pathogens in India? 1. Genetic predisposition of some people 2. Taking incorrect doses of antibiotics to cure diseases BKL-F-GHP/54A 3. Using antibiotics in livestock farming 4. Multiple chronic diseases in some people . Select the correct answer using the code given below.",
+   "options": {
+    "a": "1 and 2",
+    "b": "2 and 3 only",
+    "c": "1,3 and4 ©",
+    "d": "2,3 and 4"
+   },
+   "notes": []
+  },
+  {
+   "n": 99,
+   "page": 43,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is Cas9 protein that is often mentioned in news?",
+   "options": {
+    "a": "A molecular scissors used in targeted gene editing",
+    "b": "A biosensor used in the accurate detection of pathogens in patients",
+    "c": "A gene that makes plants pest- resistant",
+    "d": "A herbicidal substance synthesized in genetically modified crops"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 100,
+   "page": 43,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following statements is not correct?",
+   "options": {
+    "a": "Hepatitis B virus is transmitted much like HIV.",
+    "b": "Hepatitis B, unlike Hepatitis C, does not have a vaccine.",
+    "c": "Globally, the number of people infected with Hepatitis B and C viruses are several times more than those infected with HIV. (aq) Some of those infected with . Hepatitis B and C viruses do not show the symptoms for many years. [ P.T.O."
+   },
+   "notes": []
+  }
+ ],
+ "note": "OCR candidates only. Not a verified question bank: every flagged item needs a check against the page image."
+}

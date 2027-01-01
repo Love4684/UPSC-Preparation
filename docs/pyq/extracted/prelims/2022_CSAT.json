@@ -1,0 +1,2963 @@
+{
+ "expected": 80,
+ "found": 80,
+ "missing": [],
+ "validator_passed": false,
+ "questions": [
+  {
+   "qid": "2022-P-CSAT-Q001",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 1,
+   "text_ocr": "Unsustainability in production pattern is due to which of the following? 1. Heavy dependence on fossil fuels 2. Limited availability of resources 3. Expansion of recycling Select the correct answer using the code given below.",
+   "text_normalized": "Unsustainability in production pattern is due to which of the following? 1. Heavy dependence on fossil fuels 2. Limited availability of resources 3. Expansion of recycling Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "1 and 2 only",
+    "b": "2 only",
+    "c": "1 and 3 only (dq) 1, 2 and 3 VGYH-D-CST/46A"
+   },
+   "options_normalized": {
+    "a": "1 and 2 only",
+    "b": "2 only",
+    "c": "1 and 3 only (dq) 1, 2 and 3"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect",
+    "option_label_ocr_ec_read_as_c",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q002",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 2,
+   "text_ocr": "Consider the following statements : Developed countries can support developing countries’ transition to sustainable human development by 1. making clean energy sources available at low cost 2. providing loans for improving their public transport at nominal interest rates 3. encouraging them to change their production and consumption patterns Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements : Developed countries can support developing countries’ transition to sustainable human development by 1. making clean energy sources available at low cost 2. providing loans for improving their public transport at nominal interest rates 3. encouraging them to change their production and consumption patterns Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only (dq) 1, 2 and 3 Passage—2 Unless the forces and tendencies which are responsible for destroying the country’s environment are checked in the near future and afforestation of denuded areas is taken up on a massive scale, the harshness of the climatic conditions and soil erosion by wind and water will increase to such an extent that agriculture, which is the mainstay of our people, will gradually become impossible. The desert countries of the world and our own desert areas in Rajasthan are a_ grim reminder of the consequences of large-scale deforestation. Pockets of desert-like landscape are now appearing in other parts of the [ P.T.O. country including the Sutlej-Ganga Plains and the Deccan Plateau. Where only a few decades back there used to be lush green forests with perennial streams and springs, there is only brown earth, bare of vegetation, without any water in the streams and springs except in the rainy season."
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only (dq) 1, 2 and 3 Passage—2 Unless the forces and tendencies which are responsible for destroying the country’s environment are checked in the near future and afforestation of denuded areas is taken up on a massive scale, the harshness of the climatic conditions and soil erosion by wind and water will increase to such an extent that agriculture, which is the mainstay of our people, will gradually become impossible. The desert countries of the world and our own desert areas in Rajasthan are a_ grim reminder of the consequences of large-scale deforestation. Pockets of desert-like landscape are now appearing in other parts of the"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q003",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 3,
+   "text_ocr": "According to the passage given above, deforestation and denudation will ultimately lead to which of the following? 1. Depletion of soil resource 2. Shortage of land for the common man 3. Lack of water for cultivation Select the correct answer using the code given below.",
+   "text_normalized": "According to the passage given above, deforestation and denudation will ultimately lead to which of the following? 1. Depletion of soil resource 2. Shortage of land for the common man 3. Lack of water for cultivation Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "options_normalized": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q004",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 4,
+   "text_ocr": "What is the value of X in the sequence 20, 10, 10, 15,30, (75,2?",
+   "text_normalized": "What is the value of X in the sequence 20, 10, 10, 15,30, (75,2?",
+   "options_ocr": {
+    "a": "105",
+    "b": "120",
+    "c": "150",
+    "d": "225 VGYH-D-CST/46A"
+   },
+   "options_normalized": {
+    "a": "105",
+    "b": "120",
+    "c": "150",
+    "d": "225"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q005",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 5,
+   "text_ocr": "An Identity Card has the number ABCDEFG, not necessarily in that order, where each letter represents a distinct digit (1, 2, 4, 5, 7, 8, 9 only). The number is divisible by 9. After deleting the first digit from the right, the resulting number is divisible by 6. After deleting two digits from the right of original number, the resulting number is divisible by 5. After deleting three digits from the right of original number, the resulting number is divisible by 4. After deleting four digits from the right of original number, the resulting number is divisible by 3. After deleting five digits from the right of original number, the resulting number is divisible by 2. Which of the following is a possible value for the sum of the middle three digits of the number?",
+   "text_normalized": "An Identity Card has the number ABCDEFG, not necessarily in that order, where each letter represents a distinct digit (1, 2, 4, 5, 7, 8, 9 only). The number is divisible by 9. After deleting the first digit from the right, the resulting number is divisible by 6. After deleting two digits from the right of original number, the resulting number is divisible by 5. After deleting three digits from the right of original number, the resulting number is divisible by 4. After deleting four digits from the right of original number, the resulting number is divisible by 3. After deleting five digits from the right of original number, the resulting number is divisible by 2. Which of the following is a possible value for the sum of the middle three digits of the number?",
+   "options_ocr": {
+    "a": "8",
+    "b": "9",
+    "c": "11",
+    "d": "12"
+   },
+   "options_normalized": {
+    "a": "8",
+    "b": "9",
+    "c": "11",
+    "d": "12"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q006",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 6,
+   "text_ocr": "Two friends X and Y start running and they run together for 50 m in the same direction and reach a point. X turns right and runs 60 m, while Y turns left and runs 40 m. Then X turns left and runs 50 m and stops, while Y turns right and runs 50 m and then stops. How far are the two friends from each other now?",
+   "text_normalized": "Two friends X and Y start running and they run together for 50 m in the same direction and reach a point. X turns right and runs 60 m, while Y turns left and runs 40 m. Then X turns left and runs 50 m and stops, while Y turns right and runs 50 m and then stops. How far are the two friends from each other now?",
+   "options_ocr": {
+    "a": "100m",
+    "b": "90m",
+    "c": "60m (dq) 50m [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "100m",
+    "b": "90m",
+    "c": "60m (dq) 50m"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q007",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 7,
+   "text_ocr": "Which date of June 2099 among the following is Sunday?",
+   "text_normalized": "Which date of June 2099 among the following is Sunday?",
+   "options_ocr": {
+    "a": "4",
+    "b": "5",
+    "c": "6",
+    "d": "7"
+   },
+   "options_normalized": {
+    "a": "4",
+    "b": "5",
+    "c": "6",
+    "d": "7"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q008",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 8,
+   "text_ocr": "A bill for 1,840 is paid in the denominations of *50, ®20 and #10 notes. 50 notes in all are used. Consider the following statements : 1. 25 notes of ?50 are used and the remaining are in the denominations of 20 and #10. 2. 35 notes of ®20 are used and the remaining are in the denominations of #50 and #10. 3. 20 notes of ® 10 are used and the remaining are in the denominations of #50 and #20. Which of the above statements are not correct?",
+   "text_normalized": "A bill for 1,840 is paid in the denominations of *50, ®20 and #10 notes. 50 notes in all are used. Consider the following statements : 1. 25 notes of ?50 are used and the remaining are in the denominations of 20 and #10. 2. 35 notes of ®20 are used and the remaining are in the denominations of #50 and #10. 3. 20 notes of ® 10 are used and the remaining are in the denominations of #50 and #20. Which of the above statements are not correct?",
+   "options_ocr": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1,2 and3 VGYH-D-CST/46A"
+   },
+   "options_normalized": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1,2 and3"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q009",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 9,
+   "text_ocr": "Which number amongst gf0. 3?! 418 and 8!2 is the smallest?",
+   "text_normalized": "Which number amongst gf0. 3?! 418 and 8!2 is the smallest?",
+   "options_ocr": {
+    "a": "940",
+    "b": "321"
+   },
+   "options_normalized": {
+    "a": "940",
+    "b": "321"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q010",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 10,
+   "text_ocr": "The digits 1 to 9 are arranged in three rows in such a way that each row contains three digits, and the number formed in the second row is twice the number formed in the first row; and the number formed in the third row is thrice the number formed in the first row. Repetition of digits is not allowed. If only three of the four digits 2, 3, 7 and 9 are allowed to use in the first row, how many such combinations are possible to be arranged in the three rows?",
+   "text_normalized": "The digits 1 to 9 are arranged in three rows in such a way that each row contains three digits, and the number formed in the second row is twice the number formed in the first row; and the number formed in the third row is thrice the number formed in the first row. Repetition of digits is not allowed. If only three of the four digits 2, 3, 7 and 9 are allowed to use in the first row, how many such combinations are possible to be arranged in the three rows?",
+   "options_ocr": {
+    "a": "4",
+    "b": "3",
+    "c": "2",
+    "d": "1 [ P.T.O. Directions for the following 4 (four) items : Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only. Passage—1 “In simple matters like shoe-making, we think only a specially trained person will serve our purpose, but in politics, we presume that everyone who knows how to get votes knows how to administer a State. When we are ill, we call for a trained physician, whose degree is a guarantee of specific preparation and technical competence—we do not ask for the handsomest physician, or the most eloquent one : well then, when the whole State is ill should we not look for the service and guidance of the wisest and the best?”"
+   },
+   "options_normalized": {
+    "a": "4",
+    "b": "3",
+    "c": "2",
+    "d": "1"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q011",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 11,
+   "text_ocr": "Which one of the following statements best reflects the message of the author of the passage?",
+   "text_normalized": "Which one of the following statements best reflects the message of the author of the passage?",
+   "options_ocr": {
+    "a": "We assume that in a democracy, any politician is qualified to administer a State.",
+    "b": "Politicians should be selected from those trained in administration.",
+    "c": "We need to devise a method of barring incompetence from public office.",
+    "d": "As voters select their adminis- trators, the eligibility of politicians to administer a State cannot be questioned. VGYH-D-CST/46A Passage—2 The poverty line is quite unsatisfactory when it comes to grasping the extent of poverty in India. It is not only because of its extremely narrow definition of ‘who is poor’ and the debatable methodology used to count the poor, but also because of a more fundamental assumption underlying it. It exclusively relies on the notion of poverty as insufficient income or insufficient purchasing power. One can better categorize it by calling it income poverty. If poverty is ultimately about deprivations affecting human well-being, then income poverty is only one aspect of it. Poverty of a life, in our view, lies not merely in the impoverished state in which the person actually lives, but also in the lack of real opportunity given by social constraints as well as personal circumstances—to choose other types of living. Even the relevance of low incomes, meagre possessions, and other aspects of what are standardly seen as economic poverty relate ultimately to their role in curtailing capabilities, i.e., their role in severely restricting the choices people have to lead variable and valued lives."
+   },
+   "options_normalized": {
+    "a": "We assume that in a democracy, any politician is qualified to administer a State.",
+    "b": "Politicians should be selected from those trained in administration.",
+    "c": "We need to devise a method of barring incompetence from public office.",
+    "d": "As voters select their adminis- trators, the eligibility of politicians to administer a State cannot be questioned."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "single_ocr_pass",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q012",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 12,
+   "text_ocr": "Why is the methodology adopted in India to count the ‘poor’ debatable?",
+   "text_normalized": "Why is the methodology adopted in India to count the ‘poor’ debatable?",
+   "options_ocr": {
+    "a": "There is some confusion regarding what should constitute the ‘poverty line’.",
+    "b": "There are wide diversities in the condition of the rural and urban poor.",
+    "c": "There is no_ uniform — global standard for measuring income poverty.",
+    "d": "It is based on the proposition of poverty as meagre income or buying capacity. [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "There is some confusion regarding what should constitute the ‘poverty line’.",
+    "b": "There are wide diversities in the condition of the rural and urban poor.",
+    "c": "There is no_ uniform — global standard for measuring income poverty.",
+    "d": "It is based on the proposition of poverty as meagre income or buying capacity."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q013",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 13,
+   "text_ocr": "Why is income poverty only one measure of counting the ‘poor’ ?",
+   "text_normalized": "Why is income poverty only one measure of counting the ‘poor’ ?",
+   "options_ocr": {
+    "a": "It talks of only one kind of deprivation ignoring all others.",
+    "b": "Other deprivations in a human life have nothing to do with lack of purchasing power.",
+    "c": "Income poverty is not a permanent condition, it changes from time to time.",
+    "d": "Income poverty restricts human choices only at a point of time."
+   },
+   "options_normalized": {
+    "a": "It talks of only one kind of deprivation ignoring all others.",
+    "b": "Other deprivations in a human life have nothing to do with lack of purchasing power.",
+    "c": "Income poverty is not a permanent condition, it changes from time to time.",
+    "d": "Income poverty restricts human choices only at a point of time."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q014",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 14,
+   "text_ocr": "What does the author mean by ‘poverty of a life’?",
+   "text_normalized": "What does the author mean by ‘poverty of a life’?",
+   "options_ocr": {
+    "a": "All deprivations in a human life which stem not only from lack of income but lack of real opportunities",
+    "b": "Impoverished state of poor people in rural and urban areas",
+    "c": "Missed opportunities in diverse personal circumstances",
+    "d": "Material as well as non-material deprivations in a human life which restrict human _ choices permanently VGYH-D-CST/46A"
+   },
+   "options_normalized": {
+    "a": "All deprivations in a human life which stem not only from lack of income but lack of real opportunities",
+    "b": "Impoverished state of poor people in rural and urban areas",
+    "c": "Missed opportunities in diverse personal circumstances",
+    "d": "Material as well as non-material deprivations in a human life which restrict human _ choices permanently"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q015",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 15,
+   "text_ocr": "X and Y runa 3 km race along a circular course of length 300 m. Their speeds are in the ratio 3:2. If they start together in the same direction, how many times would the first one pass the other (the start-off is not counted as passing)?",
+   "text_normalized": "X and Y runa 3 km race along a circular course of length 300 m. Their speeds are in the ratio 3:2. If they start together in the same direction, how many times would the first one pass the other (the start-off is not counted as passing)?",
+   "options_ocr": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5"
+   },
+   "options_normalized": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q016",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 16,
+   "text_ocr": "If the order of the letters in the English alphabet is reversed and each letter represents the letter whose position it occupies, then which one of the following represents ‘LUCKNOW’?",
+   "text_normalized": "If the order of the letters in the English alphabet is reversed and each letter represents the letter whose position it occupies, then which one of the following represents ‘LUCKNOW’?",
+   "options_ocr": {
+    "a": "OGXPMLD",
+    "b": "OGXQMLE",
+    "c": "OFXPMLE (4) OFXPMLD [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "OGXPMLD",
+    "b": "OGXQMLE",
+    "c": "OFXPMLE (4) OFXPMLD"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q017",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 17,
+   "text_ocr": "In a tournament of Chess _ having 150 entrants, a player is eliminated _ whenever he loses a match. It is given that: no match results in a tie/draw. How many matches are played in the c entire tournament?",
+   "text_normalized": "In a tournament of Chess _ having 150 entrants, a player is eliminated _ whenever he loses a match. It is given that: no match results in a tie/draw. How many matches are played in the c entire tournament?",
+   "options_ocr": {
+    "a": "151",
+    "b": "150",
+    "c": "149",
+    "d": "148"
+   },
+   "options_normalized": {
+    "a": "151",
+    "b": "150",
+    "c": "149",
+    "d": "148"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q018",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 18,
+   "text_ocr": "How many 3-digit natural numbers (without repetition of digits) are there such that each digit is odd and the number is divisible by 5 ?",
+   "text_normalized": "How many 3-digit natural numbers (without repetition of digits) are there such that each digit is odd and the number is divisible by 5 ?",
+   "options_ocr": {
+    "a": "8",
+    "b": "12",
+    "c": "16",
+    "d": "24 VGYH-D-CST/46A 13"
+   },
+   "options_normalized": {
+    "a": "8",
+    "b": "12",
+    "c": "16",
+    "d": "24"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q019",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 19,
+   "text_ocr": "Consider the Question and _ two Statements given below : Question : Is x an integer? Statement-1 ; x /3 is not an integer. Statement-2 : 3x is an integer. Which one of the following is correct ‘ in respect of the Question and the Statements?",
+   "text_normalized": "Consider the Question and _ two Statements given below : Question : Is x an integer? Statement-1 ; x /3 is not an integer. Statement-2 : 3x is an integer. Which one of the following is correct ‘ in respect of the Question and the Statements?",
+   "options_ocr": {
+    "a": "Statement-1 alone is sufficient to answer the Question",
+    "b": "Statement-2 alone is sufficient to — answer the Question",
+    "c": "Both Statement-1 and Statement—2 are sufficient to answer the Question",
+    "d": "Both Statement-1 and Statement—2 are not sufficient to answer the Question"
+   },
+   "options_normalized": {
+    "a": "Statement-1 alone is sufficient to answer the Question",
+    "b": "Statement-2 alone is sufficient to — answer the Question",
+    "c": "Both Statement-1 and Statement—2 are sufficient to answer the Question",
+    "d": "Both Statement-1 and Statement—2 are not sufficient to answer the Question"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q020",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 20,
+   "text_ocr": "The increase in the price of a certain item was 25%. Then the price was decreased by 20% and then again increased by 10%. What is the resultant increase in the price?",
+   "text_normalized": "The increase in the price of a certain item was 25%. Then the price was decreased by 20% and then again increased by 10%. What is the resultant increase in the price?",
+   "options_ocr": {
+    "a": "5%",
+    "b": "10%",
+    "c": "125%",
+    "d": "15% [ P.T.O. Directions for the following 3 (three) items : Read the following passage and answer the items that follow the passage. Your answers to these items should be based on the passage only. Passage In some places in the world, the productivity of staples such as rice and wheat has reached a plateau. Neither new strains nor fancy agrochemicals are raising the yields. Nor is there much unfarmed land left that is suitable to be brought under the plough. If global temperature continues to rise, some places will become unsuitable for farming. Application of technology can help overcome these problems. Agricultural technology is changing fast. Much of this change is brought about by affluent farmers in the West/Americas. Techniques developed in the West are being adapted in some places to make tropical crops more productive. Technology is of little use if it is not adapted. In the developing world, that applies as much to existing farming techniques as it does to the latest advances in genetic modification. Extending to the smallholders and subsistence farmers of Africa and Asia the best of today’s agricultural practices, in such simple matters as how much fertilizers to apply and when, would lead to a greatly increased availability of food for humanity. So would things like better roads and storage facilities, to allow for the carriage of surpluses to markets and reduce wastage."
+   },
+   "options_normalized": {
+    "a": "5%",
+    "b": "10%",
+    "c": "125%",
+    "d": "15%"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q021",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 21,
+   "text_ocr": "Based on the above passage, the following assumptions have been made : 1. Development of agricultural tech- nology is confined to developed countries. 2. Agricultural technology is not adapted in developing countries. VGYH-D-CST/46A I Which of the above assumptions is/are valid?",
+   "text_normalized": "Based on the above passage, the following assumptions have been made : 1. Development of agricultural tech- nology is confined to developed countries. 2. Agricultural technology is not adapted in developing countries.",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q022",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 22,
+   "text_ocr": "Based on the above passage, the following assumptions have been made : 1. Poor countries need to bring about change in their existing farming techniques. 2. Developed countries have better infrastructure and they waste less food. Which of the above assumptions is/are valid?",
+   "text_normalized": "Based on the above passage, the following assumptions have been made : 1. Poor countries need to bring about change in their existing farming techniques. 2. Developed countries have better infrastructure and they waste less food. Which of the above assumptions is/are valid?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q023",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 23,
+   "text_ocr": "Based on the above passage, the following assumptions have been made : 1. Growing enough food for future generations will be a challenge. 2. Corporate farming is a viable option for food security in poor countries. Which of the above assumptions is/are valid?",
+   "text_normalized": "Based on the above passage, the following assumptions have been made : 1. Growing enough food for future generations will be a challenge. 2. Corporate farming is a viable option for food security in poor countries. Which of the above assumptions is/are valid?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2 [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q024",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 24,
+   "text_ocr": "The letters A, B, C, D and E are arranged in such a way that there are exactly two letters between A and E. How many such arrangements are possible?",
+   "text_normalized": "The letters A, B, C, D and E are arranged in such a way that there are exactly two letters between A and E. How many such arrangements are possible?",
+   "options_ocr": {
+    "a": "12",
+    "b": "18",
+    "c": "24",
+    "d": "36"
+   },
+   "options_normalized": {
+    "a": "12",
+    "b": "18",
+    "c": "24",
+    "d": "36"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q025",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 25,
+   "text_ocr": "Consider the Question and_ two Statements given below : Question : Is Z brother of X? Statement-1 : X is a brother of Y and Y is a brother of Z. Statement-2 : X,Y and Z are siblings. Which one of the following is correct in respect of the Question and the Statements?",
+   "text_normalized": "Consider the Question and_ two Statements given below : Question : Is Z brother of X? Statement-1 : X is a brother of Y and Y is a brother of Z. Statement-2 : X,Y and Z are siblings. Which one of the following is correct in respect of the Question and the Statements?",
+   "options_ocr": {
+    "a": "Statement-1 alone is sufficient to answer the Question",
+    "b": "Statement-2 alone is sufficient to answer the Question",
+    "c": "Both Statement-1 and Statement-2 - are sufficient to answer the Question",
+    "d": "Both Statement-1 and Statement-2 are not sufficient to answer the Question"
+   },
+   "options_normalized": {
+    "a": "Statement-1 alone is sufficient to answer the Question",
+    "b": "Statement-2 alone is sufficient to answer the Question",
+    "c": "Both Statement-1 and Statement-2 - are sufficient to answer the Question",
+    "d": "Both Statement-1 and Statement-2 are not sufficient to answer the Question"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q026",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 26,
+   "text_ocr": "On one side of a 1:01 km long road, 101 plants are planted at equal distance from each other. What is the total distance between 5 consecutive plants?",
+   "text_normalized": "On one side of a 1:01 km long road, 101 plants are planted at equal distance from each other. What is the total distance between 5 consecutive plants?",
+   "options_ocr": {
+    "a": "40m",
+    "b": "40-4 m",
+    "c": "50m",
+    "d": "505 m VGYH-D-CST/46A"
+   },
+   "options_normalized": {
+    "a": "40m",
+    "b": "40-4 m",
+    "c": "50m",
+    "d": "505 m"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q027",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 27,
+   "text_ocr": "A, B and C are three places such that there are three different roads from A to B, four different roads from B to C and three different roads from A to C. In how many different ways can one travel from A to C using these roads?",
+   "text_normalized": "A, B and C are three places such that there are three different roads from A to B, four different roads from B to C and three different roads from A to C. In how many different ways can one travel from A to C using these roads?",
+   "options_ocr": {
+    "a": "10",
+    "b": "13",
+    "c": "15",
+    "d": "36"
+   },
+   "options_normalized": {
+    "a": "10",
+    "b": "13",
+    "c": "15",
+    "d": "36"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q028",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 28,
+   "text_ocr": "A has some coins. He gives half of the coins and 2 more to B. B gives half of the coins and 2 more to C. Cgives half of the coins and 2 more to D. The number of coins D has now, is the smallest two- digit number. How many coins does A have in the beginning?",
+   "text_normalized": "A has some coins. He gives half of the coins and 2 more to B. B gives half of the coins and 2 more to C. Cgives half of the coins and 2 more to D. The number of coins D has now, is the smallest two- digit number. How many coins does A have in the beginning?",
+   "options_ocr": {
+    "a": "76",
+    "b": "68",
+    "c": "60",
+    "d": "52"
+   },
+   "options_normalized": {
+    "a": "76",
+    "b": "68",
+    "c": "60",
+    "d": "52"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q029",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 29,
+   "text_ocr": "In the series AABABCABCDABCDE..., which letter appears at the 100th place?",
+   "text_normalized": "In the series AABABCABCDABCDE..., which letter appears at the 100th place?",
+   "options_ocr": {
+    "a": "G",
+    "b": "H",
+    "c": "I",
+    "d": "J"
+   },
+   "options_normalized": {
+    "a": "G",
+    "b": "H",
+    "c": "I",
+    "d": "J"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q030",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 30,
+   "text_ocr": "Three persons A, B and C are standing in a queue not necessarily in the same order. There are 4 persons between A and B, and 7 persons between B and C. If there are 11 persons ahead of C and 13 behind A, what could be the minimum number of persons in the queue?",
+   "text_normalized": "Three persons A, B and C are standing in a queue not necessarily in the same order. There are 4 persons between A and B, and 7 persons between B and C. If there are 11 persons ahead of C and 13 behind A, what could be the minimum number of persons in the queue?",
+   "options_ocr": {
+    "a": "22",
+    "b": "28",
+    "c": "32",
+    "d": "38 [ P.T.O. Directions for the following 4 (four) items : Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only. Passage—1 Natural selection cannot anticipate future environments on the earth. Therefore, the set of existing organisms can never be fully prepared for environmental catastrophes that await life. An outcome of this is the extinction of those species which cannot overcome environmental adversity. This failure to survive, in modern terms, can be attributed to the genomes which are unable to withstand geological vagaries or biological mishaps (infections, diseases and so on). In biological evolution on the earth, extinction of species has been a major feature. The earth may presently have up to ten million species, yet more than 90% of species that have ever lived on the earth are now extinct. Once again, the creationist doctrines fail to satisfactorily address why a divine creator will firstly bother to create millions of species and then allow them to perish. The Darwinian explanation for extinct life is once again simple, elegant and at once convincing—organisms go extinct as a function of environmental or biological assaults for which their inheritance deems them ill-equipped. Therefore, the so-called Darwinian theory of evolution is not a theory at all. Evolution happens—this is a fact. The mechanism of evolution (Darwin proposed natural selection) is amply supported by scientific data. Indeed, to date no single zoological, botanical, geological, paleontological, genetic or physical evidence has _ refuted either of the central two main Darwinian ideas. If religion is not taken into consideration, VGYH-D-CST/46A 19 Darwinian laws are acceptable just like the laws proposed by Copernicus, Galileo, Newton and Einstein—sets of natural laws that explain natural phenomena in the universe."
+   },
+   "options_normalized": {
+    "a": "22",
+    "b": "28",
+    "c": "32",
+    "d": "38"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q031",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 31,
+   "text_ocr": "According to the passage, natural selection cannot anticipate future © environments on the earth as 1. species not ‘fully prepared to face the environmental changes that await them will face extinction 2. all the existing species would get extinct as their genomes will not withstand biological mishaps 3. inability of the genome to withstand environmental changes would result in extinction 4. extinction of species is a common feature Select the correct answer using the code given below.",
+   "text_normalized": "According to the passage, natural selection cannot anticipate future © environments on the earth as 1. species not ‘fully prepared to face the environmental changes that await them will face extinction 2. all the existing species would get extinct as their genomes will not withstand biological mishaps 3. inability of the genome to withstand environmental changes would result in extinction 4. extinction of species is a common feature Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "1, 2 and 3",
+    "b": "2, 3 and 4",
+    "c": "1, 3 and 4",
+    "d": "1, 2 and 4"
+   },
+   "options_normalized": {
+    "a": "1, 2 and 3",
+    "b": "2, 3 and 4",
+    "c": "1, 3 and 4",
+    "d": "1, 2 and 4"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q032",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 32,
+   "text_ocr": "The passage suggests that Darwinian theory of evolution is not a theory at all because",
+   "text_normalized": "The passage suggests that Darwinian theory of evolution is not a theory at all because",
+   "options_ocr": {
+    "a": "it does not satisfy the creationist doctrine",
+    "b": "extinction is a function of environment and biological assaults",
+    "c": "there are no evidences to refute it",
+    "d": "existence of organisms is attributed to a creator [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "it does not satisfy the creationist doctrine",
+    "b": "extinction is a function of environment and biological assaults",
+    "c": "there are no evidences to refute it",
+    "d": "existence of organisms is attributed to a creator"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q033",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 33,
+   "text_ocr": "With reference to the passage, the following assumptions have been made : 1. Only species that have the ability to overcome environmental catastrophes will survive and perpetuate. 2. More than 90% of the species on the earth are in the danger of getting extinct due to drastic changes in the environment. 3. Darwin’s theory explains all the natural phenomena. Which of the above assumptions is/are valid?",
+   "text_normalized": "With reference to the passage, the following assumptions have been made : 1. Only species that have the ability to overcome environmental catastrophes will survive and perpetuate. 2. More than 90% of the species on the earth are in the danger of getting extinct due to drastic changes in the environment. 3. Darwin’s theory explains all the natural phenomena. Which of the above assumptions is/are valid?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "3 only",
+    "d": "1,2 and 3 Passage—2 With steady economic growth, higher literacy and increasing skill levels, the number of Indian middle-class families has gone up exponentially. Direct results of the affluence have been changes in dietary patterns and energy consumption levels. People have moved to a higher protein-based diet like milk products, fish and meat, all of which need significantly more water to produce than cereal- based diets. Increasing use of electronic and electric machines/gadgets and motor vehicles needs more and more energy and generation of energy needs water. VGYH-D-CST/46A"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "3 only",
+    "d": "1,2 and 3 Passage—2 With steady economic growth, higher literacy and increasing skill levels, the number of Indian middle-class families has gone up exponentially. Direct results of the affluence have been changes in dietary patterns and energy consumption levels. People have moved to a higher protein-based diet like milk products, fish and meat, all of which need significantly more water to produce than cereal- based diets. Increasing use of electronic and electric machines/gadgets and motor vehicles needs more and more energy and generation of energy needs water."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q034",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 34,
+   "text_ocr": "Which one of the following statements best reflects the crux of the passage?",
+   "text_normalized": "Which one of the following statements best reflects the crux of the passage?",
+   "options_ocr": {
+    "a": "People should be persuaded to continue with the mainly Indian traditional cereal-based diets.",
+    "b": "India needs to focus on developing agricultural productivity and capacity for more energy generation in the coming years.",
+    "c": "Modern technological developments result in the change of cultural and social behaviour of the people.",
+    "d": "Water management practices in India need to change dramatically in the coming years."
+   },
+   "options_normalized": {
+    "a": "People should be persuaded to continue with the mainly Indian traditional cereal-based diets.",
+    "b": "India needs to focus on developing agricultural productivity and capacity for more energy generation in the coming years.",
+    "c": "Modern technological developments result in the change of cultural and social behaviour of the people.",
+    "d": "Water management practices in India need to change dramatically in the coming years."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q035",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 35,
+   "text_ocr": "How many seconds in total are there in x weeks, x days, x hours, x minutes and x seconds?",
+   "text_normalized": "How many seconds in total are there in x weeks, x days, x hours, x minutes and x seconds?",
+   "options_ocr": {
+    "a": "11580x",
+    "b": "11581x",
+    "c": "694860x",
+    "d": "694861x"
+   },
+   "options_normalized": {
+    "a": "11580x",
+    "b": "11581x",
+    "c": "694860x",
+    "d": "694861x"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q036",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 36,
+   "text_ocr": "P, Q, R, S, T and U are six members of a family. R is the spouse of Q. U is the mother of T and Sis the daughter of U. P’s daughter is T and R’s son is P. There are two couples in the family. Which one of the following is correct?",
+   "text_normalized": "P, Q, R, S, T and U are six members of a family. R is the spouse of Q. U is the mother of T and Sis the daughter of U. P’s daughter is T and R’s son is P. There are two couples in the family. Which one of the following is correct?",
+   "options_ocr": {
+    "a": "Qis the grandfather of T",
+    "b": "Q is the grandmother of T",
+    "c": "Ris the mother of P",
+    "d": "T is the granddaughter of O 1 [ P.T:0: j"
+   },
+   "options_normalized": {
+    "a": "Qis the grandfather of T",
+    "b": "Q is the grandmother of T",
+    "c": "Ris the mother of P",
+    "d": "T is the granddaughter of O 1"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q037",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 37,
+   "text_ocr": "Consider the Question and _ two Statements given below in respect of three cities P, Q and R in a State : Question: How far is city P from city QO? Statement-1 : City Q is 18 km from city R. Statement-2 : City P is 43 km from city R. Which one of the following is correct in respect of the Question and the Statements?",
+   "text_normalized": "Consider the Question and _ two Statements given below in respect of three cities P, Q and R in a State : Question: How far is city P from city QO? Statement-1 : City Q is 18 km from city R. Statement-2 : City P is 43 km from city R. Which one of the following is correct in respect of the Question and the Statements?",
+   "options_ocr": {
+    "a": "Statement-1 alone is sufficient to answer the Question",
+    "b": "Statement-2 alone is sufficient to answer the Question",
+    "c": "Both Statement—1 and Statement-2 are sufficient to answer the Question",
+    "d": "Both Statement-1 and Statement-—2 are not sufficient to answer the Question"
+   },
+   "options_normalized": {
+    "a": "Statement-1 alone is sufficient to answer the Question",
+    "b": "Statement-2 alone is sufficient to answer the Question",
+    "c": "Both Statement—1 and Statement-2 are sufficient to answer the Question",
+    "d": "Both Statement-1 and Statement-—2 are not sufficient to answer the Question"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q038",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 38,
+   "text_ocr": "Two Statements followed by four Conclusions are given below. You have to take the Statements to be true even if they seem to be at variance from the commonly known facts. Read all the Conclusions and then -decide which of the given Conclusions logically follows/ follow from the Statements, disregarding the commonly known facts : Statement-1 : All pens are books. Statement-2 : No chair is a pen. Conclusion-I : All chairs are books. Conclusion-II : Some chairs are pens. Conclusion-III : All books are chairs. Conclusion-IV : No chair is a book. Which one of the following is correct?",
+   "text_normalized": "Two Statements followed by four Conclusions are given below. You have to take the Statements to be true even if they seem to be at variance from the commonly known facts. Read all the Conclusions and then -decide which of the given Conclusions logically follows/ follow from the Statements, disregarding the commonly known facts : Statement-1 : All pens are books. Statement-2 : No chair is a pen. Conclusion-I : All chairs are books. Conclusion-II : Some chairs are pens. Conclusion-III : All books are chairs. Conclusion-IV : No chair is a book. Which one of the following is correct?",
+   "options_ocr": {
+    "a": "Only Conclusion-I",
+    "b": "Only Conclusion-II",
+    "c": "Both Conclusion-III and Conclusion-IV",
+    "d": "None of the Conclusions follows VGYH-D-CST/46A 23"
+   },
+   "options_normalized": {
+    "a": "Only Conclusion-I",
+    "b": "Only Conclusion-II",
+    "c": "Both Conclusion-III and Conclusion-IV",
+    "d": "None of the Conclusions follows"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q039",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 39,
+   "text_ocr": "Three Statements followed by three Conclusions are given below. You have to take the Statements to be true even if they seem to be at variance from the commonly known facts. Read all the Conclusions and then decide which of the given Conclusions logically follows/ follow from the Statements, disregarding the commonly known facts : Statement-1 : Some doctors are teachers. Statement-2 _ : All teachers are engineers. Statement-3 =: All engineers are scientists. Conclusion-I :; Some scientists are doctors. Conclusion-II : All engineers are doctors. Conclusion-III : Some engineers are doctors. Which one of the following is correct?",
+   "text_normalized": "Three Statements followed by three Conclusions are given below. You have to take the Statements to be true even if they seem to be at variance from the commonly known facts. Read all the Conclusions and then decide which of the given Conclusions logically follows/ follow from the Statements, disregarding the commonly known facts : Statement-1 : Some doctors are teachers. Statement-2 _ : All teachers are engineers. Statement-3 =: All engineers are scientists. Conclusion-I :; Some scientists are doctors. Conclusion-II : All engineers are doctors. Conclusion-III : Some engineers are doctors. Which one of the following is correct?",
+   "options_ocr": {
+    "a": "Only Conclusion-I",
+    "b": "Only Conclusion-Il",
+    "c": "Both Conclusion-I and Conclusion-III",
+    "d": "Both Conclusion-I and Conclusion-Il"
+   },
+   "options_normalized": {
+    "a": "Only Conclusion-I",
+    "b": "Only Conclusion-II",
+    "c": "Both Conclusion-I and Conclusion-III",
+    "d": "Both Conclusion-I and Conclusion-II"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q040",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 40,
+   "text_ocr": "Eight students A, B, C, D, E, F, Gand H sit around a circular table, equidistant from each other, facing the centre of the table, not necessarily in the same order. B and D sit neither adjacent to C nor opposite to C. A sits in between E and D, and F sits in between B and H. Which one of the following is definitely correct?",
+   "text_normalized": "Eight students A, B, C, D, E, F, Gand H sit around a circular table, equidistant from each other, facing the centre of the table, not necessarily in the same order. B and D sit neither adjacent to C nor opposite to C. A sits in between E and D, and F sits in between B and H. Which one of the following is definitely correct?",
+   "options_ocr": {
+    "a": "B sits in between A and G",
+    "b": "C sits opposite to G",
+    "c": "E sits opposite to F",
+    "d": "None of the above [ P.T.O. Directions for the following 4 (four) items : Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only. Passage—1 For two or three generations past, ever- increasing numbers of individuals have been living as workers merely, not as human beings. An excessive amount of labour is rule today in every circle of society, with the result that man’s spiritual element cannot thrive. He finds it very difficult to spend his little leisure in serious activities. He does not want to think; or he cannot even if he wants to. He seeks not self-improvement, but entertainment which would enable him to be mentally idle and to forget his usual activities. Therefore, the so-called culture of our age is dependant more on cinema than on theatre, more on newspapers, magazines and crime stories than on serious literature."
+   },
+   "options_normalized": {
+    "a": "B sits in between A and G",
+    "b": "C sits opposite to G",
+    "c": "E sits opposite to F",
+    "d": "None of the above"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q041",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 41,
+   "text_ocr": "The passage is based on the idea that",
+   "text_normalized": "The passage is based on the idea that",
+   "options_ocr": {
+    "a": "man should not work hard",
+    "b": "the great evil of our age is overstrain",
+    "c": "man cannot think well",
+    "d": "man cannot care for his spiritual welfare"
+   },
+   "options_normalized": {
+    "a": "man should not work hard",
+    "b": "the great evil of our age is overstrain",
+    "c": "man cannot think well",
+    "d": "man cannot care for his spiritual welfare"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q042",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 42,
+   "text_ocr": "Man does not seek self-improvement because he",
+   "text_normalized": "Man does not seek self-improvement because he",
+   "options_ocr": {
+    "a": "is not intellectually capable",
+    "b": "has no time to do so",
+    "c": "is distracted by materialism",
+    "d": "loves amusement and is mentally idle VGYH-D-CST/46A Passage—2 The demographic dividend, which has begun in India and is expected to last another few decades, is a great window of opportunity. The demographic dividend is basically a swelling in the working age population, which conversely means that the relative ratio of very young and very old will, for a while, be on the decline. From the experience of Ireland and China, we know that this can be a source of energy and an engine of economic growth. The demographic dividend tends to raise a nation’s savings rate since in any nation, it is the working age population that is the main saver. And since the savings rate is an important driver of growth, this should help elevate our growth rate. However, the benefits of demographic dividend depend on the quality of the working age population. And this implies bringing back the importance of education, acquisition of skills and human capital."
+   },
+   "options_normalized": {
+    "a": "is not intellectually capable",
+    "b": "has no time to do so",
+    "c": "is distracted by materialism",
+    "d": "loves amusement and is mentally idle"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q043",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 43,
+   "text_ocr": "Which of the following would invariably happen in a country, when the demographic dividend has begun to operate? 1. The number of illiterate people will decrease. 2. The ratio of very old and very young will decrease for a while. 3. Population growth rate will quickly stabilize. Select the correct answer using the code given below.",
+   "text_normalized": "Which of the following would invariably happen in a country, when the demographic dividend has begun to operate? 1. The number of illiterate people will decrease. 2. The ratio of very old and very young will decrease for a while. 3. Population growth rate will quickly stabilize. Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "1 and 2 only",
+    "b": "2 only",
+    "c": "1 and 3 only",
+    "d": "1,2 and3 [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "1 and 2 only",
+    "b": "2 only",
+    "c": "1 and 3 only",
+    "d": "1,2 and3"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q044",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 44,
+   "text_ocr": "With reference to the passage, which of the following inferences can be drawn? 1. Demographic dividend is an essential condition for a country to rapidly increase its economic growth rate. 2. Promotion of higher education is an essential condition for a country for its rapid economic growth. Select the correct answer using the code given below.",
+   "text_normalized": "With reference to the passage, which of the following inferences can be drawn? 1. Demographic dividend is an essential condition for a country to rapidly increase its economic growth rate. 2. Promotion of higher education is an essential condition for a country for its rapid economic growth. Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": ". Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": ". Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q045",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 45,
+   "text_ocr": "Five friends P, Q, X, Y and Z purchased some notebooks. The relevant information is given below : 1. Z purchased 8 notebooks more than X did. 2. P and Q together purchased 21 notebooks. 3. Q purchased 5 notebooks less than P did. 4. X and Y together purchased 28 notebooks. 5. P purchased 5 notebooks more than X did. If each notebook is priced *40, then what is the total cost of all the notebooks?",
+   "text_normalized": "Five friends P, Q, X, Y and Z purchased some notebooks. The relevant information is given below : 1. Z purchased 8 notebooks more than X did. 2. P and Q together purchased 21 notebooks. 3. Q purchased 5 notebooks less than P did. 4. X and Y together purchased 28 notebooks. 5. P purchased 5 notebooks more than X did. If each notebook is priced *40, then what is the total cost of all the notebooks?",
+   "options_ocr": {
+    "a": "®2,600",
+    "b": "© 2,400",
+    "c": "© 2,360",
+    "d": "®2,320 VGYH-D-CST/46A"
+   },
+   "options_normalized": {
+    "a": "®2,600",
+    "b": "© 2,400",
+    "c": "© 2,360",
+    "d": "®2,320"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q046",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 46,
+   "text_ocr": "A man started from home at 14:30 hours and drove to village, arriving there when the village clock indicated 15:15 hours. After staying for 25 minutes, he drove back by a different route of length 1-25 times the first route at a rate twice as fast reaching home at 16:00 hours. As compared to the clock at home, the village clock is",
+   "text_normalized": "A man started from home at 14:30 hours and drove to village, arriving there when the village clock indicated 15:15 hours. After staying for 25 minutes, he drove back by a different route of length 1-25 times the first route at a rate twice as fast reaching home at 16:00 hours. As compared to the clock at home, the village clock is",
+   "options_ocr": {
+    "a": "10 minutes slow",
+    "b": "5S minutes slow",
+    "c": "10 minutes fast",
+    "d": "5 minutes fast"
+   },
+   "options_normalized": {
+    "a": "10 minutes slow",
+    "b": "5S minutes slow",
+    "c": "10 minutes fast",
+    "d": "5 minutes fast"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q047",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 47,
+   "text_ocr": "A person X wants to distribute some pens among six children A, B, C, D, E and F. Suppose A gets twice the number of pens received by B, three times that of C, four times that of D, five times that of E and six times that of F. What is the minimum number of pens X should buy so that the number of pens each one gets is an even number?",
+   "text_normalized": "A person X wants to distribute some pens among six children A, B, C, D, E and F. Suppose A gets twice the number of pens received by B, three times that of C, four times that of D, five times that of E and six times that of F. What is the minimum number of pens X should buy so that the number of pens each one gets is an even number?",
+   "options_ocr": {
+    "a": "147",
+    "b": "150",
+    "c": "294",
+    "d": "300 | P.T.O."
+   },
+   "options_normalized": {
+    "a": "147",
+    "b": "150",
+    "c": "294",
+    "d": "300 |"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q048",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 48,
+   "text_ocr": "Six persons A, B, C, D, E and F are sitting equidistant from each other around a circular table (facing the centre of the table). Consider the Question and_ two Statements given below : Question : Who is _ sitting on the immediate left of A? Statement-1 : Bis sitting opposite to C and D is sitting opposite to E. Statement-2:F is sitting on the } immediate left of B. Which one of the following is correct in respect of the Question and the Statements?",
+   "text_normalized": "Six persons A, B, C, D, E and F are sitting equidistant from each other around a circular table (facing the centre of the table). Consider the Question and_ two Statements given below : Question : Who is _ sitting on the immediate left of A? Statement-1 : Bis sitting opposite to C and D is sitting opposite to E. Statement-2:F is sitting on the } immediate left of B. Which one of the following is correct in respect of the Question and the Statements?",
+   "options_ocr": {
+    "a": "Statement-1 alone is sufficient to answer the Question",
+    "b": "Statement-2 alone is sufficient to answer the Question",
+    "c": "Both Statement-1 and Statement-2 are sufficient to answer the Question",
+    "d": "Both Statement-1 and Statement-2 are not sufficient to answer the Question"
+   },
+   "options_normalized": {
+    "a": "Statement-1 alone is sufficient to answer the Question",
+    "b": "Statement-2 alone is sufficient to answer the Question",
+    "c": "Both Statement-1 and Statement-2 are sufficient to answer the Question",
+    "d": "Both Statement-1 and Statement-2 are not sufficient to answer the Question"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q049",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 49,
+   "text_ocr": "Consider the Question and _ two Statements given below : Question: What is the age of Manisha? Statement-1 : Manisha is 24 years younger than her mother. Statement-2 : 5 years later, the ages of Manisha and her mother will be in the ratio 3: 5. VGYH-D-CST/46A 2 Which one of the following is correct in respect of the Question and the Statements?",
+   "text_normalized": "Consider the Question and _ two Statements given below : Question: What is the age of Manisha? Statement-1 : Manisha is 24 years younger than her mother. Statement-2 : 5 years later, the ages of Manisha and her mother will be in the ratio 3: 5.",
+   "options_ocr": {
+    "a": "Statement-1 alone is sufficient to answer the Question",
+    "b": "Statement-2 alone is sufficient to answer the Question",
+    "c": "Both Statement-1 and Statement—2 are sufficient to answer the Question",
+    "d": "Both Statement-1 and Statement—2 are not sufficient to answer the Question"
+   },
+   "options_normalized": {
+    "a": "Statement-1 alone is sufficient to answer the Question",
+    "b": "Statement-2 alone is sufficient to answer the Question",
+    "c": "Both Statement-1 and Statement—2 are sufficient to answer the Question",
+    "d": "Both Statement-1 and Statement—2 are not sufficient to answer the Question"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q050",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 50,
+   "text_ocr": "Six lectures A, B, C, D, E and F, each of one hour duration, are scheduled between 8:00 a.m. and 2:00 p.m. Consider the Question and_ two Statements given below : Question : Which lecture is in the third period? Statement-1 : Lecture F is preceded by A and followed by C. Statement-2 : There is no lecture after lecture B. Which one of the following is correct in respect of the Question and the Statements?",
+   "text_normalized": "Six lectures A, B, C, D, E and F, each of one hour duration, are scheduled between 8:00 a.m. and 2:00 p.m. Consider the Question and_ two Statements given below : Question : Which lecture is in the third period? Statement-1 : Lecture F is preceded by A and followed by C. Statement-2 : There is no lecture after lecture B. Which one of the following is correct in respect of the Question and the Statements?",
+   "options_ocr": {
+    "a": "Statement-1 alone is sufficient to answer the Question",
+    "b": "Statement-2 alone is sufficient to answer the Question",
+    "c": "Both Statement-1 and Statement-—2 are sufficient to answer the Question",
+    "d": "Both Statement-1 and Statement-2 are not sufficient to answer the Question | P.T.O. Directions for the following 3 (three) items : Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only. Passage—1 In an economic organization, allowing mankind to benefit by the productivity of machines should lead to a very good life of leisure, and much leisure is apt to be tedious except to those who have intelligent activities and interests. If a leisured population is to be happy, it must be an educated population, and must be educated with a view to enjoyment as well as to the direct usefulness of technical knowledge."
+   },
+   "options_normalized": {
+    "a": "Statement-1 alone is sufficient to answer the Question",
+    "b": "Statement-2 alone is sufficient to answer the Question",
+    "c": "Both Statement-1 and Statement-—2 are sufficient to answer the Question",
+    "d": "Both Statement-1 and Statement-2 are not sufficient to answer the Question |"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q051",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 51,
+   "text_ocr": "Which of the following statements best reflects the underlying tone of the passage?",
+   "text_normalized": "Which of the following statements best reflects the underlying tone of the passage?",
+   "options_ocr": {
+    "a": "Only an educated population can best make use of the benefits of economic progress.",
+    "b": "All economic development should be aimed at the creation of leisure.",
+    "c": "An increase in the educated population of a country leads to an increase in the happiness of its people. (dq) Use of machines’ should be encouraged in order to create a large leisured population. VGYH-D-CST/46A 1 Passage—2 If presents bring less thrill now that we are grown up, perhaps it is because we have too much already; or perhaps it is because we have lost the fullness of the joy of giving, and with it the fullness of the joy of receiving. Children’s fears are poignant, their miseries are acute, but they do not look too forward nor too far backward. Their joys are clear and complete, because they have not yet learnt always to add ‘but’ to every proposition. Perhaps we are too cautious, too anxious, too sceptical. Perhaps some of our cares would shrink if we thought less about them and entered with more single- minded enjoyment into the happiness that come our way."
+   },
+   "options_normalized": {
+    "a": "Only an educated population can best make use of the benefits of economic progress.",
+    "b": "All economic development should be aimed at the creation of leisure.",
+    "c": "An increase in the educated population of a country leads to an increase in the happiness of its people. (dq) Use of machines’ should be encouraged in order to create a large leisured population."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q052",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 52,
+   "text_ocr": "With reference to the passage, which one of the following statements is correct?",
+   "text_normalized": "With reference to the passage, which one of the following statements is correct?",
+   "options_ocr": {
+    "a": "It is not possible for adults to feel thrilled by presents.",
+    "b": "There can be more than one reason why adults feel less thrilled by presents.",
+    "c": "The author does not know why adults feel less thrilled by presents.",
+    "d": "Adults have less capacity to feel the joy of loving or being loved. [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "It is not possible for adults to feel thrilled by presents.",
+    "b": "There can be more than one reason why adults feel less thrilled by presents.",
+    "c": "The author does not know why adults feel less thrilled by presents.",
+    "d": "Adults have less capacity to feel the joy of loving or being loved."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q053",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 53,
+   "text_ocr": "The author of the passage is against",
+   "text_normalized": "The author of the passage is against",
+   "options_ocr": {
+    "a": "worrying too much about the past and future",
+    "b": "being in the habit of thinking about presents",
+    "c": "not being thrilled by new things",
+    "d": "giving and receiving joy only partially"
+   },
+   "options_normalized": {
+    "a": "worrying too much about the past and future",
+    "b": "being in the habit of thinking about presents",
+    "c": "not being thrilled by new things",
+    "d": "giving and receiving joy only partially"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q054",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 54,
+   "text_ocr": "Let A, B and C represent distinct non- zero digits. Suppose x is the sum of all possible 3-digit numbers formed by A, B and C without repetition. Consider the following statements : 1. The 4-digit least value of x is 1332. 2. The 3-digit greatest value of x is 888. Which of the above statements is/are correct?",
+   "text_normalized": "Let A, B and C represent distinct non- zero digits. Suppose x is the sum of all possible 3-digit numbers formed by A, B and C without repetition. Consider the following statements : 1. The 4-digit least value of x is 1332. 2. The 3-digit greatest value of x is 888. Which of the above statements is/are correct?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2 VGYH-D-CST/46A 33"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q055",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 55,
+   "text_ocr": "There is a numeric lock which has a 3-digit PIN. The PIN contains digits 1 to 7. There is no repetition of digits. The digits in the PIN from left to right are in decreasing order. Any two digits in the PIN differ by at least 2. How many maximum attempts does one need to find out the PIN with certainty?",
+   "text_normalized": "There is a numeric lock which has a 3-digit PIN. The PIN contains digits 1 to 7. There is no repetition of digits. The digits in the PIN from left to right are in decreasing order. Any two digits in the PIN differ by at least 2. How many maximum attempts does one need to find out the PIN with certainty?",
+   "options_ocr": {
+    "a": "6",
+    "b": "8",
+    "c": "10",
+    "d": "12"
+   },
+   "options_normalized": {
+    "a": "6",
+    "b": "8",
+    "c": "10",
+    "d": "12"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q056",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 56,
+   "text_ocr": "There are eight equidistant points on a circle. How many right-angled triangles can be drawn using these points as vertices and taking the diameter as one side of the triangle?",
+   "text_normalized": "There are eight equidistant points on a circle. How many right-angled triangles can be drawn using these points as vertices and taking the diameter as one side of the triangle?",
+   "options_ocr": {
+    "a": "24",
+    "b": "16",
+    "c": "12",
+    "d": "8 | P.T.O."
+   },
+   "options_normalized": {
+    "a": "24",
+    "b": "16",
+    "c": "12",
+    "d": "8 |"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q057",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 57,
+   "text_ocr": "24 men and 12 women can do a piece of work in 30 days. In how many days can 12 men and 24 women do the same piece of work?",
+   "text_normalized": "24 men and 12 women can do a piece of work in 30 days. In how many days can 12 men and 24 women do the same piece of work?",
+   "options_ocr": {
+    "a": "30 days",
+    "b": "More than 30 days",
+    "c": "Less than 30 days or more than 30 days",
+    "d": "Data is inadequate to draw any conclusion"
+   },
+   "options_normalized": {
+    "a": "30 days",
+    "b": "More than 30 days",
+    "c": "Less than 30 days or more than 30 days",
+    "d": "Data is inadequate to draw any conclusion"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q058",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 58,
+   "text_ocr": "What is the remainder when 91x92x93x94x95x96x97x98x99 is divided by 1261?",
+   "text_normalized": "What is the remainder when 91x92x93x94x95x96x97x98x99 is divided by 1261?",
+   "options_ocr": {
+    "a": "3",
+    "b": "2",
+    "c": "1",
+    "d": "0 VGYH-D-CST/46A"
+   },
+   "options_normalized": {
+    "a": "3",
+    "b": "2",
+    "c": "1",
+    "d": "0"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect",
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q059",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 59,
+   "text_ocr": "Consider the following statements in respect of a rectangular sheet of length 20 cm and breadth 8 cm : 1. It is possible to cut the sheet exactly into 4 square sheets. 2. It is possible to cut the sheet into 10 triangular sheets of equal area. Which of the above statements is/are correct?",
+   "text_normalized": "Consider the following statements in respect of a rectangular sheet of length 20 cm and breadth 8 cm : 1. It is possible to cut the sheet exactly into 4 square sheets. 2. It is possible to cut the sheet into 10 triangular sheets of equal area. Which of the above statements is/are correct?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q060",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 60,
+   "text_ocr": "When 70% of a number x is added to another number y, the sum becomes 165% of the value of y. When 60% of the number x is added to another number z, then the sum becomes 165% of the value of z. Which one of the following is correct? (@ 2<x<y",
+   "text_normalized": "When 70% of a number x is added to another number y, the sum becomes 165% of the value of y. When 60% of the number x is added to another number z, then the sum becomes 165% of the value of z. Which one of the following is correct? (@ 2<x<y",
+   "options_ocr": {
+    "a": "x<y<z (cl) y<x<z",
+    "b": "z<y<x | P.T.O. Directions for the following 3 (three) items : Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only. Passage—1 The majority of people who fail to accumulate money sufficient for their needs, are generally, easily influenced by the opinions of others. They permit the newspapers and the gossiping neighbours to do their thinking for them. Opinions are the cheapest commodities on the earth. Everyone has a flock of opinions ready to be wished upon by anyone who will accept them. If you are influenced by opinions when you reach decisions, you will not succeed in any undertaking."
+   },
+   "options_normalized": {
+    "a": "x<y<z (cl) y<x<z",
+    "b": "z<y<x |"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_b",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q061",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 61,
+   "text_ocr": "Which one of the following is implied by the passage?",
+   "text_normalized": "Which one of the following is implied by the passage?",
+   "options_ocr": {
+    "a": "Most of the people do _ not accumulate money for their needs.",
+    "b": "Most of the people never fail to accumulate money for their needs.",
+    "c": "There are people who fail to accumulate money for their needs. (dq) There is no need to accumulate money."
+   },
+   "options_normalized": {
+    "a": "Most of the people do _ not accumulate money for their needs.",
+    "b": "Most of the people never fail to accumulate money for their needs.",
+    "c": "There are people who fail to accumulate money for their needs. (dq) There is no need to accumulate money."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q062",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 62,
+   "text_ocr": "What is the main idea of the passage?",
+   "text_normalized": "What is the main idea of the passage?",
+   "options_ocr": {
+    "a": "People should not be influenced by the opinions of others.",
+    "b": "People should accumulate as much money as they can.",
+    "c": "People should neither give nor accept the opinions. (dq) People will succeed in any undertaking if they do not accept any opinion at all. VGYH-D-CST/46A 37 Passage—2 “The social order is a sacred right which is the basis of all other rights. Nevertheless, this right does not come from nature, and must therefore be founded on conventions.”"
+   },
+   "options_normalized": {
+    "a": "People should not be influenced by the opinions of others.",
+    "b": "People should accumulate as much money as they can.",
+    "c": "People should neither give nor accept the opinions. (dq) People will succeed in any undertaking if they do not accept any opinion at all."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q063",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 63,
+   "text_ocr": "With reference to the above passage, which of the following statements is/are correct? 1. Conventions are the sources of rights of man. 2. Rights of man can be exercised only when there is a social order. Select the correct answer using the code given below.",
+   "text_normalized": "With reference to the above passage, which of the following statements is/are correct? 1. Conventions are the sources of rights of man. 2. Rights of man can be exercised only when there is a social order. Select the correct answer using the code given below.",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q064",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 64,
+   "text_ocr": "Two candidates X and Y contested an election. 80% of voters cast their vote and there were no invalid votes. There was no NOTA (None of the above) option. X got 56% of the votes cast and won by 1440 votes. What is the total number of voters in the voters list?",
+   "text_normalized": "Two candidates X and Y contested an election. 80% of voters cast their vote and there were no invalid votes. There was no NOTA (None of the above) option. X got 56% of the votes cast and won by 1440 votes. What is the total number of voters in the voters list?",
+   "options_ocr": {
+    "a": "15000",
+    "b": "12000",
+    "c": "9600",
+    "d": "* 5000 [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "15000",
+    "b": "12000",
+    "c": "9600",
+    "d": "* 5000"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q065",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 65,
+   "text_ocr": "What is the smallest number greater than 1000 that when divided by any one of the numbers 6, 9, 12, 15, 18 leaves a remainder of 3?",
+   "text_normalized": "What is the smallest number greater than 1000 that when divided by any one of the numbers 6, 9, 12, 15, 18 leaves a remainder of 3?",
+   "options_ocr": {
+    "a": "1063",
+    "b": "1073",
+    "c": "1083",
+    "d": "1183"
+   },
+   "options_normalized": {
+    "a": "1063",
+    "b": "1073",
+    "c": "1083",
+    "d": "1183"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q066",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 66,
+   "text_ocr": "Let p be a two-digit number and q be the number consisting of same digits written in reverse order. If px q = 2430, then what is the difference between p and q?",
+   "text_normalized": "Let p be a two-digit number and q be the number consisting of same digits written in reverse order. If px q = 2430, then what is the difference between p and q?",
+   "options_ocr": {
+    "a": "45",
+    "b": "27",
+    "c": "18",
+    "d": "9"
+   },
+   "options_normalized": {
+    "a": "45",
+    "b": "27",
+    "c": "18",
+    "d": "9"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q067",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 67,
+   "text_ocr": "Consider the following statements in respect of two natural numbers p and q such that p is a prime number and qis a composite number : 1. pxqcan be an odd number. 2. qj/pcan be a prime number. 3. p+qcan be a prime number. Which of the above statements are correct?",
+   "text_normalized": "Consider the following statements in respect of two natural numbers p and q such that p is a prime number and qis a composite number : 1. pxqcan be an odd number. 2. qj/pcan be a prime number. 3. p+qcan be a prime number. Which of the above statements are correct?",
+   "options_ocr": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3 VGYH-D-CST/46A 9"
+   },
+   "options_normalized": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q068",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 68,
+   "text_ocr": "Consider the following statements : 1. Between 3:16 p.m. and 3:17 p.m., both hour hand and minute hand coincide. 2. Between 4:58 p.m. and 4:59 p.m., both minute hand and _ second hand coincide. Which of the above statements is/are correct?",
+   "text_normalized": "Consider the following statements : 1. Between 3:16 p.m. and 3:17 p.m., both hour hand and minute hand coincide. 2. Between 4:58 p.m. and 4:59 p.m., both minute hand and _ second hand coincide. Which of the above statements is/are correct?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q069",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 69,
+   "text_ocr": "There are two containers X and Y, X contains 100 ml of milk and Y contains 100 ml of water. 20 ml of milk from X is transferred to Y. After mixing well, 20 ml of the mixture in Y is transferred back to X. If m denotes the proportion of milk in X and n denotes the proportion of water in Y, then which one of the following is correct?",
+   "text_normalized": "There are two containers X and Y, X contains 100 ml of milk and Y contains 100 ml of water. 20 ml of milk from X is transferred to Y. After mixing well, 20 ml of the mixture in Y is transferred back to X. If m denotes the proportion of milk in X and n denotes the proportion of water in Y, then which one of the following is correct?",
+   "options_ocr": {
+    "a": "m=n",
+    "b": "m>n",
+    "c": "m<n (aq) Cannot be determined due _ to insufficient data"
+   },
+   "options_normalized": {
+    "a": "m=n",
+    "b": "m>n",
+    "c": "m<n (aq) Cannot be determined due _ to insufficient data"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q070",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 70,
+   "text_ocr": "A pie chart gives the expenditure on five different items A, B, C, D and E in a household. If B, C, Dand E correspond to 90°, 50°, 45° and 75° respectively, then what is the percentage of expenditure on item A? 112 125 a — —e",
+   "text_normalized": "A pie chart gives the expenditure on five different items A, B, C, D and E in a household. If B, C, Dand E correspond to 90°, 50°, 45° and 75° respectively, then what is the percentage of expenditure on item A? 112 125 a — —e",
+   "options_ocr": {
+    "a": "5",
+    "b": "6 155 250 c) — dj) —",
+    "c": "5",
+    "d": "5 39 [PTC : Directions for the following 3 (three) items : Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only. Passage—1 To encourage research is one of the functions of a university. Contemporary universities have encouraged research, not only in those cases where research is necessary, but on all sorts of entirely unprofitable subjects as_ well. Scientific research is probably never completely valueless. However silly and insignificant it may seem, however mechanical and unintelligent the labours of the researchers, there is always a chance that the results may be of value to the investigator of talent, who can use the facts collected for him by uninspired but industrious researchers as the basis of some fruitful generalization. But where research is not original, but consists in the mere rearrangement of existing materials, where its object is not scientific but literary or historical, then there is a risk of the whole business becoming merely futile."
+   },
+   "options_normalized": {
+    "a": "5",
+    "b": "6 155 250 c) — dj) —",
+    "c": "5",
+    "d": "5 39 [PTC : Directions for the following 3 (three) items : Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only. Passage—1 To encourage research is one of the functions of a university. Contemporary universities have encouraged research, not only in those cases where research is necessary, but on all sorts of entirely unprofitable subjects as_ well. Scientific research is probably never completely valueless. However silly and insignificant it may seem, however mechanical and unintelligent the labours of the researchers, there is always a chance that the results may be of value to the investigator of talent, who can use the facts collected for him by uninspired but industrious researchers as the basis of some fruitful generalization. But where research is not original, but consists in the mere rearrangement of existing materials, where its object is not scientific but literary or historical, then there is a risk of the whole business becoming merely futile."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q071",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 71,
+   "text_ocr": "The author’s assumption about scientific research is that",
+   "text_normalized": "The author’s assumption about scientific research is that",
+   "options_ocr": {
+    "a": "it is never very valuable",
+    "b": "it is sometimes very valuable",
+    "c": "it is never without some value",
+    "d": "it is always very valuable VGYH-D-CST/46A"
+   },
+   "options_normalized": {
+    "a": "it is never very valuable",
+    "b": "it is sometimes very valuable",
+    "c": "it is never without some value",
+    "d": "it is always very valuable"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q072",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 72,
+   "text_ocr": "According to the author",
+   "text_normalized": "According to the author",
+   "options_ocr": {
+    "a": "not many research results can be of value to an intelligent investigator",
+    "b": "aresearch result is always valuable to an intelligent investigator",
+    "c": "any research result can be of value to an intelligent investigator",
+    "d": "a research result must always be of some value to an intelligent investigator Passage—2 How best can the problems of floods and droughts be addressed so that the losses are minimal and the system becomes resilient? In this context, one important point that needs to be noted is that India gets ‘too much’ water (about 75% of annual’ precipitation) during 120 days (June to September) and ‘too little’ for the remaining 245 days. This skewed water availability has to be managed and regulated for its consumption throughout the year."
+   },
+   "options_normalized": {
+    "a": "not many research results can be of value to an intelligent investigator",
+    "b": "aresearch result is always valuable to an intelligent investigator",
+    "c": "any research result can be of value to an intelligent investigator",
+    "d": "a research result must always be of some value to an intelligent investigator Passage—2 How best can the problems of floods and droughts be addressed so that the losses are minimal and the system becomes resilient? In this context, one important point that needs to be noted is that India gets ‘too much’ water (about 75% of annual’ precipitation) during 120 days (June to September) and ‘too little’ for the remaining 245 days. This skewed water availability has to be managed and regulated for its consumption throughout the year."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q073",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 73,
+   "text_ocr": "Which one of the following best reflects the practical, rational and lasting solution?",
+   "text_normalized": "Which one of the following best reflects the practical, rational and lasting solution?",
+   "options_ocr": {
+    "a": "Constructing huge concrete storage tanks and canals across. the country",
+    "b": "Changing the cropping patterns and farming practices",
+    "c": "Interlinking of rivers across the country",
+    "d": "Buffer stocking of water through dams and recharging aquifers [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Constructing huge concrete storage tanks and canals across. the country",
+    "b": "Changing the cropping patterns and farming practices",
+    "c": "Interlinking of rivers across the country",
+    "d": "Buffer stocking of water through dams and recharging aquifers"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q074",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 74,
+   "text_ocr": "If 15x14x13x-+-x3x2x1=3\"xn where m and n are positive integers, then what is the maximum value of m?",
+   "text_normalized": "If 15x14x13x-+-x3x2x1=3\"xn where m and n are positive integers, then what is the maximum value of m?",
+   "options_ocr": {
+    "a": "7",
+    "b": "6",
+    "c": "5",
+    "d": "4"
+   },
+   "options_normalized": {
+    "a": "7",
+    "b": "6",
+    "c": "5",
+    "d": "4"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q075",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 75,
+   "text_ocr": "What is the value of X in the sequence 2, 12, 36, 80, 150, X?",
+   "text_normalized": "What is the value of X in the sequence 2, 12, 36, 80, 150, X?",
+   "options_ocr": {
+    "a": "248",
+    "b": "252",
+    "c": "258",
+    "d": "262"
+   },
+   "options_normalized": {
+    "a": "248",
+    "b": "252",
+    "c": "258",
+    "d": "262"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q076",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 76,
+   "text_ocr": "One non-zero digit, one vowel and one consonant from English alphabet (in capital) are to be used in forming passwords, such that each password has to start with a vowel and end with a consonant. How many such passwords can be generated?",
+   "text_normalized": "One non-zero digit, one vowel and one consonant from English alphabet (in capital) are to be used in forming passwords, such that each password has to start with a vowel and end with a consonant. How many such passwords can be generated?",
+   "options_ocr": {
+    "a": "105",
+    "b": "525",
+    "c": "945",
+    "d": "1050"
+   },
+   "options_normalized": {
+    "a": "105",
+    "b": "525",
+    "c": "945",
+    "d": "1050"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q077",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 77,
+   "text_ocr": "There are 9 cups placed on a table arranged in equal number of rows and columns out of which 6 cups contain coffee and 3 cups contain tea. In how many ways can they be arranged so that each row should contain at least one cup of coffee?",
+   "text_normalized": "There are 9 cups placed on a table arranged in equal number of rows and columns out of which 6 cups contain coffee and 3 cups contain tea. In how many ways can they be arranged so that each row should contain at least one cup of coffee?",
+   "options_ocr": {
+    "a": "18",
+    "b": "27",
+    "c": "54",
+    "d": "81 VGYH-D-CST/46A"
+   },
+   "options_normalized": {
+    "a": "18",
+    "b": "27",
+    "c": "54",
+    "d": "81"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ec_read_as_c",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q078",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 78,
+   "text_ocr": "The sum of three consecutive integers is equal to their product. How many such possibilities are there?",
+   "text_normalized": "The sum of three consecutive integers is equal to their product. How many such possibilities are there?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "No such possibility is there"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "No such possibility is there"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q079",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 79,
+   "text_ocr": "What is the number of numbers of the form 0: XY, where X and Y are distinct non-zero digits?",
+   "text_normalized": "What is the number of numbers of the form 0: XY, where X and Y are distinct non-zero digits?",
+   "options_ocr": {
+    "a": "72",
+    "b": "81",
+    "c": "90",
+    "d": "100"
+   },
+   "options_normalized": {
+    "a": "72",
+    "b": "81",
+    "c": "90",
+    "d": "100"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2022-P-CSAT-Q080",
+   "year": 2022,
+   "stage": "Prelims",
+   "paper": "CSAT",
+   "number": 80,
+   "text_ocr": "The average weight of A, B, Cis 40 kg, the average weight of B, D, E is 42 kg and the weight of F is equal to that of B. What is the average weight of A, B, C, D, E and F?",
+   "text_normalized": "The average weight of A, B, Cis 40 kg, the average weight of B, D, E is 42 kg and the weight of F is equal to that of B. What is the average weight of A, B, C, D, E and F?",
+   "options_ocr": {
+    "a": "405 kg",
+    "b": "40:8 kg",
+    "c": "41 kg",
+    "d": "Cannot be determined as data is inadequate [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "405 kg",
+    "b": "40:8 kg",
+    "c": "41 kg",
+    "d": "Cannot be determined as data is inadequate"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": null,
+   "marks_source": null,
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2022/Preliminary/general-studies-paper-ii-7-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  }
+ ]
+}
