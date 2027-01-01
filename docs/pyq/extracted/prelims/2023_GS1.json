@@ -1,0 +1,3659 @@
+{
+ "expected": 100,
+ "found": 99,
+ "missing": [
+  34
+ ],
+ "validator_passed": false,
+ "questions": [
+  {
+   "qid": "2023-P-GS1-Q001",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 1,
+   "text_ocr": "Consider the following statements : 1, Jhelum River passes through Wular Lake. 2. Krishna River directly feeds Kolleru Lake. 3. Meandering of Gandak River formed Kanwar Lake. How many of the statements given above are correct?",
+   "text_normalized": "Consider the following statements : 1, Jhelum River passes through Wular Lake. 2. Krishna River directly feeds Kolleru Lake. 3. Meandering of Gandak River formed Kanwar Lake. How many of the statements given above are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q002",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 2,
+   "text_ocr": "Consider the following pairs : Port ‘ Well known as 1. Kamarajar Port : First major port in India registered as a company « 2. Mundra Port : Largest privately owned port in India 3. Visakhapatnam : Largest container port in Port India How many of the above pairs are correctly matched?",
+   "text_normalized": "Consider the following pairs : Port ‘ Well known as 1. Kamarajar Port : First major port in India registered as a company « 2. Mundra Port : Largest privately owned port in India 3. Visakhapatnam : Largest container port in Port India How many of the above pairs are correctly matched?",
+   "options_ocr": {
+    "a": "Only one pair",
+    "b": "Only two pairs",
+    "c": "All three pairs",
+    "d": "None of the pairs"
+   },
+   "options_normalized": {
+    "a": "Only one pair",
+    "b": "Only two pairs",
+    "c": "All three pairs",
+    "d": "None of the pairs"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q003",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 3,
+   "text_ocr": "Consider the following trees : 1. Jackfruit (Artocarpus heterophyllus) 2. Mahua (Madhuca indica) 3. Teak (Tectona grandis) How many of the above are deciduous trees?",
+   "text_normalized": "Consider the following trees : 1. Jackfruit (Artocarpus heterophyllus) 2. Mahua (Madhuca indica) 3. Teak (Tectona grandis) How many of the above are deciduous trees?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None XDTG-F-GST/62A"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q004",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 4,
+   "text_ocr": "Consider the following statements : 1. India has more arable area than China. 2. The proportion of irrigated area is more in India as compared to China. 3. The average productivity per hectare in Indian agriculture is higher than that in China. How many of the above statements are correct? -",
+   "text_normalized": "Consider the following statements : 1. India has more arable area than China. 2. The proportion of irrigated area is more in India as compared to China. 3. The average productivity per hectare in Indian agriculture is higher than that in China. How many of the above statements are correct? -",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three (dq) None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three (dq) None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q005",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 5,
+   "text_ocr": "Which one of the following is the best example of repeated falls in sea level, giving rise to present-day extensive marshland?",
+   "text_normalized": "Which one of the following is the best example of repeated falls in sea level, giving rise to present-day extensive marshland?",
+   "options_ocr": {
+    "a": "Bhitarkanika Mangroves",
+    "b": "Marakkanam Salt Pans",
+    "c": "Naupada Swamp",
+    "d": "Rann of Kutch"
+   },
+   "options_normalized": {
+    "a": "Bhitarkanika Mangroves",
+    "b": "Marakkanam Salt Pans",
+    "c": "Naupada Swamp",
+    "d": "Rann of Kutch"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q006",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 6,
+   "text_ocr": "Ilmenite and rutile, abundantly available in certain coastal tracts of India, are rich sources of which one of the following?",
+   "text_normalized": "Ilmenite and rutile, abundantly available in certain coastal tracts of India, are rich sources of which one of the following?",
+   "options_ocr": {
+    "a": "Aluminium",
+    "b": "Copper",
+    "c": "Iron",
+    "d": "Titanium"
+   },
+   "options_normalized": {
+    "a": "Aluminium",
+    "b": "Copper",
+    "c": "Iron",
+    "d": "Titanium"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q007",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 7,
+   "text_ocr": "About three-fourths of world’s cobalt, a metal required for the manufacture of batteries for electric motor vehicles, is produced by",
+   "text_normalized": "About three-fourths of world’s cobalt, a metal required for the manufacture of batteries for electric motor vehicles, is produced by",
+   "options_ocr": {
+    "a": "Argentina",
+    "b": "Botswana",
+    "c": "the Democratic Republic of the Congo",
+    "d": "Kazakhstan [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Argentina",
+    "b": "Botswana",
+    "c": "the Democratic Republic of the Congo",
+    "d": "Kazakhstan"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 3,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q008",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 8,
+   "text_ocr": "Which one of the following is a part of the Congo Basin?",
+   "text_normalized": "Which one of the following is a part of the Congo Basin?",
+   "options_ocr": {
+    "a": "Cameroon",
+    "b": "Nigeria",
+    "c": "South Sudan",
+    "d": "Uganda"
+   },
+   "options_normalized": {
+    "a": "Cameroon",
+    "b": "Nigeria",
+    "c": "South Sudan",
+    "d": "Uganda"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q009",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 9,
+   "text_ocr": "Consider the following statements : 1. Amarkantak Hills are at the confluence of Vindhya and Sahyadri Ranges. 2. Biligirirangan Hills constitute the easternmost part of Satpura Range. 3. Seshachalam Hills constitute the southernmost part of Western Ghats. How many of the statements given above are correct?",
+   "text_normalized": "Consider the following statements : 1. Amarkantak Hills are at the confluence of Vindhya and Sahyadri Ranges. 2. Biligirirangan Hills constitute the easternmost part of Satpura Range. 3. Seshachalam Hills constitute the southernmost part of Western Ghats. How many of the statements given above are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q010",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 10,
+   "text_ocr": "With reference to India’s projects on connectivity, consider the following statements : 1. East-West Corridor under Golden Quadrilateral Project connects : Dibrugarh and Surat. 2. - Trilateral Highway connects Moreh in Manipur and Chiang Mai in . Thailand via Myanmar. 3. Bangladesh-China-India-Myanmar Economic Corridor connects Varanasi. in Uttar Pradesh with Kunming in China. - How many of the above statements are correct?",
+   "text_normalized": "With reference to India’s projects on connectivity, consider the following statements : 1. East-West Corridor under Golden Quadrilateral Project connects : Dibrugarh and Surat. 2. - Trilateral Highway connects Moreh in Manipur and Chiang Mai in . Thailand via Myanmar. 3. Bangladesh-China-India-Myanmar Economic Corridor connects Varanasi. in Uttar Pradesh with Kunming in China. - How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": ". Only two",
+    "c": "All three",
+    "d": "None ; XDTG-F-GST/62A 5"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": ". Only two",
+    "c": "All three",
+    "d": "None ;"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q011",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 11,
+   "text_ocr": "Consider the following statements : Statement-I : India, despite having uranium deposits, depends on coal for most of its electricity production. Statement-II : Uranium, enriched to the extent of at least 60%, is required for the production of electricity. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement-I : India, despite having uranium deposits, depends on coal for most of its electricity production. Statement-II : Uranium, enriched to the extent of at least 60%, is required for the production of electricity. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-Il are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q012",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 12,
+   "text_ocr": "Consider the following statements : . Statement-I : Marsupials are not naturally found in India. Statement-II : i Marsupials can thrive only in montane grasslands with no predators. Which one of the following is correct 5 in respect of the above statements?",
+   "text_normalized": "Consider the following statements : . Statement-I : Marsupials are not naturally found in India. Statement-II : i Marsupials can thrive only in montane grasslands with no predators. Which one of the following is correct 5 in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-Il is the — correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-Il is not the correct explanation for  . Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct . [ P.T.O. |"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the — correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for  . Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct ."
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 5,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q013",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 13,
+   "text_ocr": "‘Invasive Species Specialist Group’ (that develops Global Invasive Species Database) belongs to which one of the following organizations?",
+   "text_normalized": "‘Invasive Species Specialist Group’ (that develops Global Invasive Species Database) belongs to which one of the following organizations?",
+   "options_ocr": {
+    "a": "The International Union for Conservation of Nature",
+    "b": "The United Nations Environment Programme .",
+    "c": "The United Nations World Commission for Environment and Development",
+    "d": "The World Wide Fund for Nature"
+   },
+   "options_normalized": {
+    "a": "The International Union for Conservation of Nature",
+    "b": "The United Nations Environment Programme .",
+    "c": "The United Nations World Commission for Environment and Development",
+    "d": "The World Wide Fund for Nature"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q014",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 14,
+   "text_ocr": "Consider the following fauna : 1. Lion-tailed Macaque : 2. Malabar Civet 3. Sambar Deer . How many of the above are generally nocturnal or most active after sunset?",
+   "text_normalized": "Consider the following fauna : 1. Lion-tailed Macaque : 2. Malabar Civet 3. Sambar Deer . How many of the above are generally nocturnal or most active after sunset?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two . (c) All three",
+    "c": "None _ 15. Which of the following organisms perform waggle dance for others of their kin to indicate the direction and _ the distance to a source of their food? . (a) Butterflies - 8 (d) Wasps XDTG-F-GST/62A 7",
+    "d": "Dragonflies"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two . (c) All three",
+    "c": "None _ 15. Which of the following organisms perform waggle dance for others of their kin to indicate the direction and _ the distance to a source of their food? . (a) Butterflies - 8 (d) Wasps",
+    "d": "Dragonflies"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q015",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 15,
+   "text_ocr": "Which of the following organisms perform waggle dance for others of their kin to indicate the direction and the distance to a source of their food? . (a) Butterflies",
+   "text_normalized": "Which of the following organisms perform waggle dance for others of their kin to indicate the direction and the distance to a source of their food? . (a) Butterflies",
+   "options_ocr": {
+    "a": "Dragonflies",
+    "b": "Honeybees",
+    "c": "Wasps XDTG-F-GST/62A"
+   },
+   "options_normalized": {
+    "a": "Dragonflies",
+    "b": "Honeybees",
+    "c": "Wasps"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "single_ocr_pass",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q016",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 16,
+   "text_ocr": "Consider the following statements : 1. Some mushrooms have medicinal properties. 2. Some mushrooms have. psycho- ; active properties. 3. Some mushrooms have insecticidal properties. 4. Some mushrooms have biolumi- nescent properties. How many of the above statements are correct?",
+   "text_normalized": "Consider the following statements : 1. Some mushrooms have medicinal properties. 2. Some mushrooms have. psycho- ; active properties. 3. Some mushrooms have insecticidal properties. 4. Some mushrooms have biolumi- nescent properties. How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q017",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 17,
+   "text_ocr": "Consider the following statements regarding the Indian squirrels : 1. They build nests by making burrows in the ground. 2. They store their food materials like nuts and seeds in the ground. 3. They are omnivorous. How many of the above statements are correct?",
+   "text_normalized": "Consider the following statements regarding the Indian squirrels : 1. They build nests by making burrows in the ground. 2. They store their food materials like nuts and seeds in the ground. 3. They are omnivorous. How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 7,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q018",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 18,
+   "text_ocr": "Consider the following ‘statements : 1. Some microorganisms can grow in environments with temperature above the boiling point of water. 2. Some microorganisms can grow in environments with temperature below the freezing point of water. 3. Some microorganisms can grow in highly acidic environment with a pH below 3. How many of the above statements are correct?",
+   "text_normalized": "Consider the following ‘statements : 1. Some microorganisms can grow in environments with temperature above the boiling point of water. 2. Some microorganisms can grow in environments with temperature below the freezing point of water. 3. Some microorganisms can grow in highly acidic environment with a pH below 3. How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three _ (a) None ."
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three _ (a) None ."
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q019",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 19,
+   "text_ocr": "Which one of the following makes a tool : with a stick to scrape insects from a hole in a tree or a log of wood?",
+   "text_normalized": "Which one of the following makes a tool : with a stick to scrape insects from a hole in a tree or a log of wood?",
+   "options_ocr": {
+    "a": "Fishing cat",
+    "b": "Orangutan",
+    "c": "_ Otter",
+    "d": "Sloth bear"
+   },
+   "options_normalized": {
+    "a": "Fishing cat",
+    "b": "Orangutan",
+    "c": "_ Otter",
+    "d": "Sloth bear"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q020",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 20,
+   "text_ocr": "Consider the following : 1. Aerosols 2. Foam agents 3. Fire retardants 4. Lubricants In the making of how many of the above are hydrofluorocarbons used?",
+   "text_normalized": "Consider the following : 1. Aerosols 2. Foam agents 3. Fire retardants 4. Lubricants In the making of how many of the above are hydrofluorocarbons used?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four XDTG-F-GST/62A"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q021",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 21,
+   "text_ocr": "Consider the following statements : Statement-I : Interest income from the deposits in Infrastructure Investment Trusts (InvITs) distributed to their investors is exempted from tax, but the dividend is taxable. Statement-Il : InvITs are recognized as borrowers under the ‘Securitization and Recon- struction of Financial Assets and ; Enforcement of Security Interest Act, 2002’, Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement-I : Interest income from the deposits in Infrastructure Investment Trusts (InvITs) distributed to their investors is exempted from tax, but the dividend is taxable. Statement-II : InvITs are recognized as borrowers under the ‘Securitization and Recon- struction of Financial Assets and ; Enforcement of Security Interest Act, 2002’, Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-Il are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-Il are correct and Statement-Il is not the correct explanation for Statement-I ‘",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect’ but Statement-II is correct '"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I ‘",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect’ but Statement-II is correct '"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q022",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 22,
+   "text_ocr": "Consider the following statements : Statement-I : : In the post-pandemic recent past, many Central Banks worldwide had carried out interest rate hikes. Statement-II : Central Banks generally assume that they have the ability to counteract the rising consumer prices via monetary policy means. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement-I : : In the post-pandemic recent past, many Central Banks worldwide had carried out interest rate hikes. Statement-II : Central Banks generally assume that they have the ability to counteract the rising consumer prices via monetary policy means. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-Il are correct and Statement-II is the ’ correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the ’ correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 9,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q023",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 23,
+   "text_ocr": "Consider the following statements : Statement-I : Carbon markets are likely to be one of the most widespread tools in the fight against climate change. Statement-II : ; Carbon markets transfer resources from the private sector to the State. , Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement-I : Carbon markets are likely to be one of the most widespread tools in the fight against climate change. Statement-II : ; Carbon markets transfer resources from the private sector to the State. , Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-II ¢ . . are correct and Statement-II is the correct explanation for Statement-I _ (b) Both Statement-I and Statement-II : are correct and Statement-II is , not the correct explanation for Statement-I",
+    "b": "Statement-I is correct but Statement-II is incorrect",
+    "c": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II ¢ . . are correct and Statement-II is the correct explanation for Statement-I _ (b) Both Statement-I and Statement-II : are correct and Statement-II is , not the correct explanation for Statement-I",
+    "b": "Statement-I is correct but Statement-II is incorrect",
+    "c": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q024",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 24,
+   "text_ocr": "Which one of the following activities of the Reserve Bank of India is considered to be part of ‘sterilization’?",
+   "text_normalized": "Which one of the following activities of the Reserve Bank of India is considered to be part of ‘sterilization’?",
+   "options_ocr": {
+    "a": "Conducting ‘Open Market | Operations’",
+    "b": "Oversight of settlement and payment systems :",
+    "c": "Debt and cash management for the Central and State Governments (dq) Regulating the functions of Non- banking Financial Institutions"
+   },
+   "options_normalized": {
+    "a": "Conducting ‘Open Market | Operations’",
+    "b": "Oversight of settlement and payment systems :",
+    "c": "Debt and cash management for the Central and State Governments (dq) Regulating the functions of Non- banking Financial Institutions"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q025",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 25,
+   "text_ocr": "Consider the following markets : 1. Government Bond Market 2. Call Money Market 3. Treasury Bill Market 4. Stock Market How many of the above are included in capital markets?",
+   "text_normalized": "Consider the following markets : 1. Government Bond Market 2. Call Money Market 3. Treasury Bill Market 4. Stock Market How many of the above are included in capital markets?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four XDTG-F-GST/62A"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q026",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 26,
+   "text_ocr": "Which one of the following best describes the concept of ‘Small Farmer Large Field’?",
+   "text_normalized": "Which one of the following best describes the concept of ‘Small Farmer Large Field’?",
+   "options_ocr": {
+    "a": "Resettlement of a large number of people, uprooted from their countries due to war, by giving them a large cultivable land which they cultivate collectively and share the produce",
+    "b": "Many marginal farmers in an area organize themselves into groups’ and synchronize and harmonize selected agricultural operations",
+    "c": "Many marginal farmers in an area together make a contract with a corporate body and surrender their land to the corporate body for a fixed term for which the corporate body makes a payment of agreed amount to the farmers",
+    "d": "Acompany extends loans, technical knowledge and material inputs to a number of small farmers in an area so that they produce the agricultural commodity required by the company for its manufacturing process and commercial production"
+   },
+   "options_normalized": {
+    "a": "Resettlement of a large number of people, uprooted from their countries due to war, by giving them a large cultivable land which they cultivate collectively and share the produce",
+    "b": "Many marginal farmers in an area organize themselves into groups’ and synchronize and harmonize selected agricultural operations",
+    "c": "Many marginal farmers in an area together make a contract with a corporate body and surrender their land to the corporate body for a fixed term for which the corporate body makes a payment of agreed amount to the farmers",
+    "d": "Acompany extends loans, technical knowledge and material inputs to a number of small farmers in an area so that they produce the agricultural commodity required by the company for its manufacturing process and commercial production"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q027",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 27,
+   "text_ocr": "Consider the following statements : 1. The Government of India provides Minimum Support Price for niger (Guizotia abyssinica) seeds. : 2. Niger is cultivated as a Kharif crop. 3. Some tribal people in India use niger seed oil for cooking. — How many of the above statements are correct?",
+   "text_normalized": "Consider the following statements : 1. The Government of India provides Minimum Support Price for niger (Guizotia abyssinica) seeds. : 2. Niger is cultivated as a Kharif crop. 3. Some tribal people in India use niger seed oil for cooking. — How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three ,",
+    "d": "None 11 [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three ,",
+    "d": "None 11"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 11,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q028",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 28,
+   "text_ocr": "Consider the investments in the following | assets : 1. Brand recognition 2. Inventory | 3. Intellectual property 4. Mailing list of clients |” How many of the above are considered intangible investments?",
+   "text_normalized": "Consider the investments in the following | assets : 1. Brand recognition 2. Inventory | 3. Intellectual property 4. Mailing list of clients |” How many of the above are considered intangible investments?",
+   "options_ocr": {
+    "a": "Only one . 30. Consider the following infrastructure sectors : 1. Affordable housing . 2. Mass rapid transport 3. Health care 4. Renewable energy On how many of the above does UNOPS Sustainable Investments in Infrastructure and Innovation (S3i) initiative focus for its investments? i (a) Only one : (b) Only two :",
+    "b": "Only two , (c) Only three | (a) All four . ; 29. Consider the following : 1. Demographic performance 2. Forest and ecology 3. Governance reforms : 4. Stable government 5. Tax and fiscal efforts For the horizontal tax devolution, the Fifteenth Finance Commission used how many of the above as criteria other than population area and income distance?",
+    "c": "Only two (d@) All four XDTG-F-GST/62A :",
+    "d": "Only three"
+   },
+   "options_normalized": {
+    "a": "Only one . 30. Consider the following infrastructure sectors : 1. Affordable housing . 2. Mass rapid transport 3. Health care 4. Renewable energy On how many of the above does UNOPS Sustainable Investments in Infrastructure and Innovation (S3i) initiative focus for its investments? i (a) Only one : (b) Only two :",
+    "b": "Only two , (c) Only three | (a) All four . ; 29. Consider the following : 1. Demographic performance 2. Forest and ecology 3. Governance reforms : 4. Stable government 5. Tax and fiscal efforts For the horizontal tax devolution, the Fifteenth Finance Commission used how many of the above as criteria other than population area and income distance?",
+    "c": "Only two (d@) All four",
+    "d": "Only three"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "table_in_stem_ocr_scrambled",
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_c"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q029",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 29,
+   "text_ocr": "Consider the following : 1. Demographic performance 2. Forest and ecology 3. Governance reforms 4. Stable government 5. Tax and fiscal efforts For the horizontal tax devolution, the Fifteenth Finance Commission used how many of the above as criteria other than population area and income distance?",
+   "text_normalized": "Consider the following : 1. Demographic performance 2. Forest and ecology 3. Governance reforms 4. Stable government 5. Tax and fiscal efforts For the horizontal tax devolution, the Fifteenth Finance Commission used how many of the above as criteria other than population area and income distance?",
+   "options_ocr": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "All five"
+   },
+   "options_normalized": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "All five"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "single_ocr_pass",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q030",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 30,
+   "text_ocr": "Consider the following infrastructure sectors : 1. Affordable housing 2. Mass rapid transport 3. Health care 4. Renewable energy On how many of the above does UNOPS Sustainable Investments in Infrastructure and Innovation (S3i) initiative focus for its investments?",
+   "text_normalized": "Consider the following infrastructure sectors : 1. Affordable housing 2. Mass rapid transport 3. Health care 4. Renewable energy On how many of the above does UNOPS Sustainable Investments in Infrastructure and Innovation (S3i) initiative focus for its investments?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two :",
+    "c": "Only three (d@) All four XDTG-F-GST/62A 13"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two :",
+    "c": "Only three (d@) All four"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "single_ocr_pass",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q031",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 31,
+   "text_ocr": "In essence, what does ‘Due Process of Law’ mean? ;",
+   "text_normalized": "In essence, what does ‘Due Process of Law’ mean? ;",
+   "options_ocr": {
+    "a": "The principle of natural justice _",
+    "b": "The procedure established by law",
+    "c": "Fair application of law",
+    "d": "Equality before law"
+   },
+   "options_normalized": {
+    "a": "The principle of natural justice _",
+    "b": "The procedure established by law",
+    "c": "Fair application of law",
+    "d": "Equality before law"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q032",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 32,
+   "text_ocr": "Consider the following statements : Statement-I : In India, prisons are managed. by State Governments with their own rules and _ regulations for the day-to-day administration of prisons. Statement-II : ’ In India, prisons are governed by the Prisons Act, 1894 which expressly kept the subject of prisons in the control of Provincial Governments. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement-I : In India, prisons are managed. by State Governments with their own rules and _ regulations for the day-to-day administration of prisons. Statement-II : ’ In India, prisons are governed by the Prisons Act, 1894 which expressly kept the subject of prisons in the control of Provincial Governments. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-Il are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-Il are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-Il is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q033",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 33,
+   "text_ocr": "Which one of the following statements best reflects the Chief purpose of the ‘Constitution’ of a country?",
+   "text_normalized": "Which one of the following statements best reflects the Chief purpose of the ‘Constitution’ of a country?",
+   "options_ocr": {
+    "a": "It determines the objective for the making of necessary laws.",
+    "b": "-It enables the creation of political offices and a government.",
+    "c": "It defines and limits the powers of government.",
+    "d": "It secures social justice, social equality and social security. [ P.T.O. .34.'In India, which one of the following Constitutional Amendments was widely believed to be enacted to overcome the judicial interpretations of the Fundamental Rights?"
+   },
+   "options_normalized": {
+    "a": "It determines the objective for the making of necessary laws.",
+    "b": "-It enables the creation of political offices and a government.",
+    "c": "It defines and limits the powers of government.",
+    "d": "It secures social justice, social equality and social security."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 13,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q035",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 35,
+   "text_ocr": "Consider the following organizations/ bodies in India : 1. The National Commission for Backward Classes 2. The National Human _ Rights Commission 3. The National Law Commission 4. The National Consumer Disputes Redressal Commission How many of the above are constitutional bodies?",
+   "text_normalized": "Consider the following organizations/ bodies in India : 1. The National Commission for Backward Classes 2. The National Human _ Rights Commission 3. The National Law Commission 4. The National Consumer Disputes Redressal Commission How many of the above are constitutional bodies?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q036",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 36,
+   "text_ocr": "Consider the following statements : 1. If the election of the President of India is declared void by the Supreme Court of India, all acts done by him/her in the performance of duties of his/her office of President before the date of decision become invalid. Pr 2. Election for the post of the President of India can be postponed on the ground that some Legislative Assemblies have been dissolved . and elections are yet to take place. 3. When a Bill is presented to the President of India, the Constitution prescribes time limits within which he/she has to declare his/her assent. How many of the above statements are correct?",
+   "text_normalized": "Consider the following statements : 1. If the election of the President of India is declared void by the Supreme Court of India, all acts done by him/her in the performance of duties of his/her office of President before the date of decision become invalid. Pr 2. Election for the post of the President of India can be postponed on the ground that some Legislative Assemblies have been dissolved . and elections are yet to take place. 3. When a Bill is presented to the President of India, the Constitution prescribes time limits within which he/she has to declare his/her assent. How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None , XDTG-F-GST/62A }"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None ,"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q037",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 37,
+   "text_ocr": "With reference to Finance Bill and Money Bill in the Indian Parliament, consider the following statements : 1. When the Lok Sabha transmits Finance Bill to the Rajya Sabha, it can amend or reject the Bill. 2. When the Lok Sabha transmits Money Bill to the Rajya Sabha, ’ it cannot amend or reject the Bill, it can only make recommendations. 3. In the case of disagreement between the Lok Sabha and the Rajya Sabha, there is no joint sitting for Money Bill, but a joint sitting becomes necessary for Finance Bill. How many of the above statements are correct?",
+   "text_normalized": "With reference to Finance Bill and Money Bill in the Indian Parliament, consider the following statements : 1. When the Lok Sabha transmits Finance Bill to the Rajya Sabha, it can amend or reject the Bill. 2. When the Lok Sabha transmits Money Bill to the Rajya Sabha, ’ it cannot amend or reject the Bill, it can only make recommendations. 3. In the case of disagreement between the Lok Sabha and the Rajya Sabha, there is no joint sitting for Money Bill, but a joint sitting becomes necessary for Finance Bill. How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two .",
+    "c": "All three (dq) None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two .",
+    "c": "All three (dq) None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q038",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 38,
+   "text_ocr": "Consider the following statements : Once the Central Government notifies an area as a ‘Community Reserve’ 1. the Chief Wildlife Warden of the. State becomes the governing authority of such forest 2. hunting is not allowed in such area 3. people of such area are allowed to collect non-timber forest produce 4. people of such area are allowed traditional agricultural practices : How many of the above statements are , correct?",
+   "text_normalized": "Consider the following statements : Once the Central Government notifies an area as a ‘Community Reserve’ 1. the Chief Wildlife Warden of the. State becomes the governing authority of such forest 2. hunting is not allowed in such area 3. people of such area are allowed to collect non-timber forest produce 4. people of such area are allowed traditional agricultural practices : How many of the above statements are , correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two :",
+    "c": "Only three",
+    "d": "All four 15 [ P.T.O,"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two :",
+    "c": "Only three",
+    "d": "All four 15"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 15,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q039",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 39,
+   "text_ocr": "With reference to ‘Scheduled Areas’ in India, consider the following statements : 1. Within a State, the notification of an area as Scheduled Area takes place through an Order of the President. ; 2. The largest administrative unit forming the Scheduled Area is the District and the lowest is the cluster of villages in the Block. 3. The Chief Ministers of the concerned States are required to submit annual reports to the Union Home Ministry on _ the administration of Scheduled Areas in the States. , How many of the above statements are correct?",
+   "text_normalized": "With reference to ‘Scheduled Areas’ in India, consider the following statements : 1. Within a State, the notification of an area as Scheduled Area takes place through an Order of the President. ; 2. The largest administrative unit forming the Scheduled Area is the District and the lowest is the cluster of villages in the Block. 3. The Chief Ministers of the concerned States are required to submit annual reports to the Union Home Ministry on _ the administration of Scheduled Areas in the States. , How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q040",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 40,
+   "text_ocr": "Consider the following statements : | Statement-I : | The Supreme Court of India has held in some judgements that the | reservation policies made under Article 16(4) of the Constitution of India would be limited by Article 335 | for maintenance of efficiency of administration. . Statement-II : | ‘ Article 335 of the Constitution of India defines the term ‘efficiency of administration’. , Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : | Statement-I : | The Supreme Court of India has held in some judgements that the | reservation policies made under Article 16(4) of the Constitution of India would be limited by Article 335 | for maintenance of efficiency of administration. . Statement-II : | ‘ Article 335 of the Constitution of India defines the term ‘efficiency of administration’. , Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-Il are correct and Statement-II is the correct explanation for Statement—I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-Il is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but eS Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct XDTG-F-GST/62A"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement—I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but eS Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "table_in_stem_ocr_scrambled",
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q041",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 41,
+   "text_ocr": "In which one of the following regions was Dhanyakataka, which flourished as a prominent Buddhist centre under the Mahasanghikas, located?",
+   "text_normalized": "In which one of the following regions was Dhanyakataka, which flourished as a prominent Buddhist centre under the Mahasanghikas, located?",
+   "options_ocr": {
+    "a": "Andhra",
+    "b": "Gandhara",
+    "c": "Kalinga (dq) Magadha"
+   },
+   "options_normalized": {
+    "a": "Andhra",
+    "b": "Gandhara",
+    "c": "Kalinga (dq) Magadha"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q042",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 42,
+   "text_ocr": "With reference to ancient India, consider the following statements : 1. The concept of Stupa is Buddhist in origin. 2. Stupa was generally a repository of relics. ; 3. Stupa was a_ votive and commemorative structure in Buddhist tradition. How many of the statements given above are correct? :",
+   "text_normalized": "With reference to ancient India, consider the following statements : 1. The concept of Stupa is Buddhist in origin. 2. Stupa was generally a repository of relics. ; 3. Stupa was a_ votive and commemorative structure in Buddhist tradition. How many of the statements given above are correct? :",
+   "options_ocr": {
+    "a": "Only one - (b) Only two . -(c) All three ;",
+    "b": "None"
+   },
+   "options_normalized": {
+    "a": "Only one - (b) Only two . -(c) All three ;",
+    "b": "None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q043",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 43,
+   "text_ocr": "With reference to ancient South India, Korkai, Poompuhar and Muchiri were well known as",
+   "text_normalized": "With reference to ancient South India, Korkai, Poompuhar and Muchiri were well known as",
+   "options_ocr": {
+    "a": "capital cities",
+    "b": "ports",
+    "c": "centres of iron-and-steel making",
+    "d": "shrines of Jain Tirthankaras [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "capital cities",
+    "b": "ports",
+    "c": "centres of iron-and-steel making",
+    "d": "shrines of Jain Tirthankaras"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 17,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q044",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 44,
+   "text_ocr": "Which one of the following explains the practice of ‘Vattakirutal’ as mentioned in Sangam poems?",
+   "text_normalized": "Which one of the following explains the practice of ‘Vattakirutal’ as mentioned in Sangam poems?",
+   "options_ocr": {
+    "a": "Kings employing women ' bodyguards",
+    "b": "Learned persons assembling in royal courts to discuss religious and philosophical matters",
+    "c": "Young girls keeping watch over agricultural fields and driving away birds and animals",
+    "d": "A king defeated in a battle committing ritual suicide by starving himself to death"
+   },
+   "options_normalized": {
+    "a": "Kings employing women ' bodyguards",
+    "b": "Learned persons assembling in royal courts to discuss religious and philosophical matters",
+    "c": "Young girls keeping watch over agricultural fields and driving away birds and animals",
+    "d": "A king defeated in a battle committing ritual suicide by starving himself to death"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q045",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 45,
+   "text_ocr": "Consider the following dynasties : 1. Hoysala 2. Gahadavala 3. Kakatiya 4. Yadava How many of the above dynasties established their kingdoms in early eighth century AD? :",
+   "text_normalized": "Consider the following dynasties : 1. Hoysala 2. Gahadavala 3. Kakatiya 4. Yadava How many of the above dynasties established their kingdoms in early eighth century AD? :",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q046",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 46,
+   "text_ocr": "With reference to ancient Indian History, consider the following pairs : Literary work Author 1. -Devichandragupta : Bilhana 2. Hammira-Mahakavya : Nayachandra Suri 3. Milinda-panha : Nagarjuna 4. Nitivakyamrita : Somadeva Suri How many of the above pairs are correctly matched?",
+   "text_normalized": "With reference to ancient Indian History, consider the following pairs : Literary work Author 1. -Devichandragupta : Bilhana 2. Hammira-Mahakavya : Nayachandra Suri 3. Milinda-panha : Nagarjuna 4. Nitivakyamrita : Somadeva Suri How many of the above pairs are correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four XDTG-F-GST/62A 19"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q047",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 47,
+   "text_ocr": "“Souls are not only the property~ of animal and plant life, but also of rocks, running water and: many other natural objects not looked on as living by other religious sects.” The above statement reflects one of the core beliefs of which one of the following religious sects of ancient India? ' (a) Buddhism",
+   "text_normalized": "“Souls are not only the property~ of animal and plant life, but also of rocks, running water and: many other natural objects not looked on as living by other religious sects.” The above statement reflects one of the core beliefs of which one of the following religious sects of ancient India? ' (a) Buddhism",
+   "options_ocr": {
+    "a": "Jainism",
+    "b": "Shaivism",
+    "c": "Vaishnavism"
+   },
+   "options_normalized": {
+    "a": "Jainism",
+    "b": "Shaivism",
+    "c": "Vaishnavism"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_da_read_as_c",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q048",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 48,
+   "text_ocr": "Who among the following rulers of Vijayanagara Empire constructed a large dam across Tungabhadra River and a _canal-cum-aqueduct several ‘kilometres long from the river to the capital city?",
+   "text_normalized": "Who among the following rulers of Vijayanagara Empire constructed a large dam across Tungabhadra River and a _canal-cum-aqueduct several ‘kilometres long from the river to the capital city?",
+   "options_ocr": {
+    "a": "Devaraya I",
+    "b": "Mallikarjuna",
+    "c": "Vira Vijaya",
+    "d": "Virupaksha"
+   },
+   "options_normalized": {
+    "a": "Devaraya I",
+    "b": "Mallikarjuna",
+    "c": "Vira Vijaya",
+    "d": "Virupaksha"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q049",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 49,
+   "text_ocr": "Who among the following rulers of medieval Gujarat surrendered Diu to Portuguese?",
+   "text_normalized": "Who among the following rulers of medieval Gujarat surrendered Diu to Portuguese?",
+   "options_ocr": {
+    "a": "Ahmad Shah",
+    "b": "Mahmud Begarha",
+    "c": "Bahadur Shah (a2) Muhammad Shah"
+   },
+   "options_normalized": {
+    "a": "Ahmad Shah",
+    "b": "Mahmud Begarha",
+    "c": "Bahadur Shah (a2) Muhammad Shah"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q050",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 50,
+   "text_ocr": "By which one of the following Acts was the Governor General of Bengal . designated as the Governor General - of India?",
+   "text_normalized": "By which one of the following Acts was the Governor General of Bengal . designated as the Governor General - of India?",
+   "options_ocr": {
+    "a": "The Regulating Act",
+    "b": "The Pitt’s India Act.",
+    "c": "The Charter Act of 1793",
+    "d": "The Charter Act of 1833 [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "The Regulating Act",
+    "b": "The Pitt’s India Act.",
+    "c": "The Charter Act of 1793",
+    "d": "The Charter Act of 1833"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 19,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q051",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 51,
+   "text_ocr": "Consider the following statements in relation to Janani Suraksha Yojana : 1. Itis a safe motherhood intervention . of the State Health Departments. 2. Its objective is to reduce maternal and neonatal mortality among poor pregnant women. 3. It aims to promote institutional delivery among poor pregnant women. , 4. Its objective includes providing public health facilities to sick infants up to one year of age. How many of the statements given above are correct?",
+   "text_normalized": "Consider the following statements in relation to Janani Suraksha Yojana : 1. Itis a safe motherhood intervention . of the State Health Departments. 2. Its objective is to reduce maternal and neonatal mortality among poor pregnant women. 3. It aims to promote institutional delivery among poor pregnant women. , 4. Its objective includes providing public health facilities to sick infants up to one year of age. How many of the statements given above are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q052",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 52,
+   "text_ocr": "Consider the following statements in the context of interventions being undertaken under Anaemia Mukt Bharat Strategy : | 1. It provides prophylactic calcium supplementation for pre-school children, adolescents and pregnant women. 2. It runs a campaign for delayed . cord clamping at the time of child- 3. It provides for periodic deworming . to children and adolescents. 4. It addresses non-nutritional causes of anaemia in endemic pockets with special focus on malaria, hemoglobinopathies and fluorosis. How many of the statements given above are correct?",
+   "text_normalized": "Consider the following statements in the context of interventions being undertaken under Anaemia Mukt Bharat Strategy : | 1. It provides prophylactic calcium supplementation for pre-school children, adolescents and pregnant women. 2. It runs a campaign for delayed . cord clamping at the time of child- 3. It provides for periodic deworming . to children and adolescents. 4. It addresses non-nutritional causes of anaemia in endemic pockets with special focus on malaria, hemoglobinopathies and fluorosis. How many of the statements given above are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four - XDTG-F-GST/62A | ,"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four -"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q053",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 53,
+   "text_ocr": "Consider the following statements : 1. Carbon fibres are used in the manufacture of components used in automobiles and aircrafts. 2. Carbon fibres once used cannot be recycled. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements : 1. Carbon fibres are used in the manufacture of components used in automobiles and aircrafts. 2. Carbon fibres once used cannot be recycled. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q054",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 54,
+   "text_ocr": "Consider the following actions : 1. Detection of car crash/collision which results in the deployment of airbags almost instantaneously 2. Detection of accidental free fall of a laptop towards the ground which results in the immediate turning off of the hard drive 3. Detection of the tilt of the smart- phone which results in the rotation of display between portrait and landscape mode In how many of the above actions is the function of accelerometer required?",
+   "text_normalized": "Consider the following actions : 1. Detection of car crash/collision which results in the deployment of airbags almost instantaneously 2. Detection of accidental free fall of a laptop towards the ground which results in the immediate turning off of the hard drive 3. Detection of the tilt of the smart- phone which results in the rotation of display between portrait and landscape mode In how many of the above actions is the function of accelerometer required?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 21,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q055",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 55,
+   "text_ocr": "With reference to the role of biofilters in Recirculating Aquaculture System, consider the following statements : | 1. Biofilters provide waste treatment | by removing uneaten fish feed. 2. Biofilters convert ammonia present in fish waste to nitrate. : 3. Biofilters increase phosphorus as nutrient for fish in water. How many of the statements given above are correct?",
+   "text_normalized": "With reference to the role of biofilters in Recirculating Aquaculture System, consider the following statements : | 1. Biofilters provide waste treatment | by removing uneaten fish feed. 2. Biofilters convert ammonia present in fish waste to nitrate. : 3. Biofilters increase phosphorus as nutrient for fish in water. How many of the statements given above are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "table_in_stem_ocr_scrambled"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q056",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 56,
+   "text_ocr": "Consider the following pairs : Objects in Description space 1. Cepheids : Giant clouds of dust and gas in space 2. Nebulae : Stars which brighten and dim periodically 3. Pulsars : Neutron stars that are formed when massive stars run out of fuel and collapse How .many of the above pairs are correctly matched?",
+   "text_normalized": "Consider the following pairs : Objects in Description space 1. Cepheids : Giant clouds of dust and gas in space 2. Nebulae : Stars which brighten and dim periodically 3. Pulsars : Neutron stars that are formed when massive stars run out of fuel and collapse How .many of the above pairs are correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None XDTG-F-GST/62A"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q057",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 57,
+   "text_ocr": "Which one of the following countries has its own Satellite Navigation System?",
+   "text_normalized": "Which one of the following countries has its own Satellite Navigation System?",
+   "options_ocr": {
+    "a": "Australia",
+    "b": "Canada",
+    "c": "Israel",
+    "d": "Japan"
+   },
+   "options_normalized": {
+    "a": "Australia",
+    "b": "Canada",
+    "c": "Israel",
+    "d": "Japan"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q058",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 58,
+   "text_ocr": "Consider the following statements : : : 1. Ballistic missiles are jet-propelled at subsonic speeds throughout their flights, while cruise missiles are rocket-powered only in the initial phase of flight. 2. Agni-V is a medium-range supersonic cruise missile, while BrahMos is a solid-fuelled intercontinental ballistic missile. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements : : : 1. Ballistic missiles are jet-propelled at subsonic speeds throughout their flights, while cruise missiles are rocket-powered only in the initial phase of flight. 2. Agni-V is a medium-range supersonic cruise missile, while BrahMos is a solid-fuelled intercontinental ballistic missile. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2 23 [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2 23"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 23,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q059",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 59,
+   "text_ocr": "Consider the following statements regarding mercury pollution : 1. Gold mining activity is a source of mercury pollution in the world. 2. Coal-based thermal power plants cause mercury pollution. 3. There is no known ‘safe level of exposure to mercury. How many of the above statements are correct?",
+   "text_normalized": "Consider the following statements regarding mercury pollution : 1. Gold mining activity is a source of mercury pollution in the world. 2. Coal-based thermal power plants cause mercury pollution. 3. There is no known ‘safe level of exposure to mercury. How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q060",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 60,
+   "text_ocr": "With reference to green hydrogen, - consider the following statements : 1. It can be used directly as a fuel for internal combustion. 2. It can be blended with natural gas and used as fuel for heat or power ‘ generation. 3. It can be used in the hydrogen ; fuel cell to run vehicles. How many of the above statements are correct?",
+   "text_normalized": "With reference to green hydrogen, - consider the following statements : 1. It can be used directly as a fuel for internal combustion. 2. It can be blended with natural gas and used as fuel for heat or power ‘ generation. 3. It can be used in the hydrogen ; fuel cell to run vehicles. How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None XDTG-F-—GST/62A"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None XDTG-F-—GST/62A"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q061",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 61,
+   "text_ocr": "Consider the following countries : 1. Bulgaria 2. Czech Republic 3. Hungary } 4. Latvia S. Lithuania 6. Romania How many of the above-mentioned countries share a land border with Ukraine?",
+   "text_normalized": "Consider the following countries : 1. Bulgaria 2. Czech Republic 3. Hungary } 4. Latvia S. Lithuania 6. Romania How many of the above-mentioned countries share a land border with Ukraine?",
+   "options_ocr": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "Only five"
+   },
+   "options_normalized": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "Only five"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q062",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 62,
+   "text_ocr": "With reference to the Earth’s atmosphere, which one of the following statements is correct?",
+   "text_normalized": "With reference to the Earth’s atmosphere, which one of the following statements is correct?",
+   "options_ocr": {
+    "a": "The total amount of insolation received at the equator is roughly about 10 times of that received at the poles.",
+    "b": "Infrared rays constitute roughly two-thirds of insolation.",
+    "c": "Infrared waves are largely absorbed by water vapour that is concentrated in the lower atmosphere.",
+    "d": "Infrared waves are a part of visible spectrum of electromagnetic waves of solar radiation. [P.T.O. |"
+   },
+   "options_normalized": {
+    "a": "The total amount of insolation received at the equator is roughly about 10 times of that received at the poles.",
+    "b": "Infrared rays constitute roughly two-thirds of insolation.",
+    "c": "Infrared waves are largely absorbed by water vapour that is concentrated in the lower atmosphere.",
+    "d": "Infrared waves are a part of visible spectrum of electromagnetic waves of solar radiation."
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 25,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q063",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 63,
+   "text_ocr": "Consider the following statements : Statement-I : The soil in tropical rain forests is rich in nutrients. . Statement-II : The high temperature and moisture of tropical rain forests cause dead organic matter in the soil to decompose quickly. i Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement-I : The soil in tropical rain forests is rich in nutrients. . Statement-II : The high temperature and moisture of tropical rain forests cause dead organic matter in the soil to decompose quickly. i Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-II . are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-Il are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-Il is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II . are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q064",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 64,
+   "text_ocr": "Consider the following statements : Statement-I : The temperature contrast between continents and oceans is greater during summer than in winter. Statement-II : ‘ The specific heat of water is more than that of land surface. ' Which one of the following is correct in > _ respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement-I : The temperature contrast between continents and oceans is greater during summer than in winter. Statement-II : ‘ The specific heat of water is more than that of land surface. ' Which one of the following is correct in > _ respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-II . are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-Il are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct XDTG-F-GST/62A |"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II . are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q065",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 65,
+   "text_ocr": "Consider the following statements : 1. In a seismograph, P waves are recorded earlier than S waves. ‘2. In P waves, the individual particles vibrate to and fro in the direction of wave propagation whereas in S waves, the particles vibrate up and down at right angles to the direction of wave propagation. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements : 1. In a seismograph, P waves are recorded earlier than S waves. ‘2. In P waves, the individual particles vibrate to and fro in the direction of wave propagation whereas in S waves, the particles vibrate up and down at right angles to the direction of wave propagation. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q066",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 66,
+   "text_ocr": "With reference to coal-based thermal _ power plants in India, consider the following statements : 1. None of them uses seawater. 2. None of them is set up in water-stressed district. : 3. None of them'is privately owned. How many of the above statements are correct?",
+   "text_normalized": "With reference to coal-based thermal _ power plants in India, consider the following statements : 1. None of them uses seawater. 2. None of them is set up in water-stressed district. : 3. None of them'is privately owned. How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": ") Only two",
+    "c": "All three",
+    "d": "None ,"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": ") Only two",
+    "c": "All three",
+    "d": "None ,"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q067",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 67,
+   "text_ocr": "‘Wolbachia method’ is sometimes talked about with reference to which one of the following?",
+   "text_normalized": "‘Wolbachia method’ is sometimes talked about with reference to which one of the following?",
+   "options_ocr": {
+    "a": "Controlling the viral diseases spread by mosquitoes",
+    "b": "Converting crop residues into packing material",
+    "c": "Producing biodegradable plastics",
+    "d": "Producing biochar from thermo- ’ chemical conversion of biomass [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Controlling the viral diseases spread by mosquitoes",
+    "b": "Converting crop residues into packing material",
+    "c": "Producing biodegradable plastics",
+    "d": "Producing biochar from thermo- ’ chemical conversion of biomass"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 27,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q068",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 68,
+   "text_ocr": "Consider the following activities : 1. Spreading finely ground basalt rock on farmlands extensively ‘ 2. Increasing the alkalinity of oceans , by adding lime . 3. Capturing carbon dioxide released by various industries and pumping | it into abandoned subterranean mines in the form of carbonated waters . How many of the above activities are | often considered and discussed for | 3 carbon capture and sequestration?",
+   "text_normalized": "Consider the following activities : 1. Spreading finely ground basalt rock on farmlands extensively ‘ 2. Increasing the alkalinity of oceans , by adding lime . 3. Capturing carbon dioxide released by various industries and pumping | it into abandoned subterranean mines in the form of carbonated waters . How many of the above activities are | often considered and discussed for | 3 carbon capture and sequestration?",
+   "options_ocr": {
+    "a": "Only one in a habitat at one go areas to collect plant and animal ‘ samples from land surfaces and water bodies",
+    "b": "Only two of avian species of a habitat",
+    "c": "All three blood samples from moving animals",
+    "d": "None _ 69. ‘Aerial metagenomics’ best refers to ; which one of the following situations?"
+   },
+   "options_normalized": {
+    "a": "Only one in a habitat at one go areas to collect plant and animal ‘ samples from land surfaces and water bodies",
+    "b": "Only two of avian species of a habitat",
+    "c": "All three blood samples from moving animals",
+    "d": "None _ 69. ‘Aerial metagenomics’ best refers to ; which one of the following situations?"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "table_in_stem_ocr_scrambled"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q069",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 69,
+   "text_ocr": "‘Aerial metagenomics’ best refers to which one of the following situations?",
+   "text_normalized": "‘Aerial metagenomics’ best refers to which one of the following situations?",
+   "options_ocr": {
+    "a": "Collecting DNA samples from air in a habitat at one go",
+    "b": "Understanding the genetic makeup of avian species of a habitat",
+    "c": "Using air-borne devices to collect blood samples from moving animals",
+    "d": "Sending drones to inaccessible areas to collect plant and animal samples from land surfaces and water bodies"
+   },
+   "options_normalized": {
+    "a": "Collecting DNA samples from air in a habitat at one go",
+    "b": "Understanding the genetic makeup of avian species of a habitat",
+    "c": "Using air-borne devices to collect blood samples from moving animals",
+    "d": "Sending drones to inaccessible areas to collect plant and animal samples from land surfaces and water bodies"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "single_ocr_pass",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q070",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 70,
+   "text_ocr": "‘Microsatellite DNA’ is used in the case of which one of the following?",
+   "text_normalized": "‘Microsatellite DNA’ is used in the case of which one of the following?",
+   "options_ocr": {
+    "a": "Studying the evolutionary relationships among various species of fauna",
+    "b": "Stimulating ‘stem cells’ to transform into diverse functional tissues",
+    "c": "Promoting clonal propagation of horticultural plants",
+    "d": "Assessing the efficacy of drugs by conducting series of drug trials in a population XDTG-F-GST/62A 29"
+   },
+   "options_normalized": {
+    "a": "Studying the evolutionary relationships among various species of fauna",
+    "b": "Stimulating ‘stem cells’ to transform into diverse functional tissues",
+    "c": "Promoting clonal propagation of horticultural plants",
+    "d": "Assessing the efficacy of drugs by conducting series of drug trials in a population"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q071",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 71,
+   "text_ocr": "Consider the following statements with reference to India : . 1. According to the ‘Micro, Small and Medium Enterprises Development (MSMED) Act, 2006’, the ‘medium enterprises’ are those’ with investments in plant and machinery between 715 crore and ? 25 crore. 2. All bank loans to the Micro, Small and Medium Enterprises qualify ‘under the priority sector. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements with reference to India : . 1. According to the ‘Micro, Small and Medium Enterprises Development (MSMED) Act, 2006’, the ‘medium enterprises’ are those’ with investments in plant and machinery between 715 crore and ? 25 crore. 2. All bank loans to the Micro, Small and Medium Enterprises qualify ‘under the priority sector. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q072",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 72,
+   "text_ocr": "With reference to Central Bank digital currencies, consider the following statements : 1. It is possible to make payments in a digital currency without using US dollar or SWIFT system. . 2. A_ digital currency can _ be distributed with a _ condition ; programmed into it such as a time- frame for spending it. Which of the statements given above is/are correct?",
+   "text_normalized": "With reference to Central Bank digital currencies, consider the following statements : 1. It is possible to make payments in a digital currency without using US dollar or SWIFT system. . 2. A_ digital currency can _ be distributed with a _ condition ; programmed into it such as a time- frame for spending it. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "roman_numeral_suspect",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q073",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 73,
+   "text_ocr": "In the context of finance, the term ‘beta’ refers to",
+   "text_normalized": "In the context of finance, the term ‘beta’ refers to",
+   "options_ocr": {
+    "a": "the process of simultaneous buying and selling of an asset from different platforms",
+    "b": "an investment strategy of a portfolio manager to balance risk versus reward",
+    "c": "a type of systemic risk that arises where perfect hedging is not possible",
+    "d": "amnumeric value that measures the fluctuations of a stock to changes in the overall stock market [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "the process of simultaneous buying and selling of an asset from different platforms",
+    "b": "an investment strategy of a portfolio manager to balance risk versus reward",
+    "c": "a type of systemic risk that arises where perfect hedging is not possible",
+    "d": "amnumeric value that measures the fluctuations of a stock to changes in the overall stock market"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 29,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q074",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 74,
+   "text_ocr": "Consider the following statements : 1. The Self-Help Group (SHG) programme was originally initiated by the State Bank of India by providing microcredit to the financially deprived. 2. In an SHG, all members of a group take responsibility for a loan that an individual member takes. . 3. The Regional Rural Banks and Scheduled Commercial Banks support SHGs. ‘ How many of the above statements are correct?",
+   "text_normalized": "Consider the following statements : 1. The Self-Help Group (SHG) programme was originally initiated by the State Bank of India by providing microcredit to the financially deprived. 2. In an SHG, all members of a group take responsibility for a loan that an individual member takes. . 3. The Regional Rural Banks and Scheduled Commercial Banks support SHGs. ‘ How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two are correct and Statement-II is not the correct explanation for Statement-I .",
+    "c": "All three (dq) None 2 75. Consider the following statements : Statement-I : | India’s public sector health care system largely focuses on curative care with limited preventive, promotive and rehabilitative care. Statement-Il : | Under India’s decentralized approach to health care delivery, the States are primarily responsible for organizing : health services. Which one of the following is correct in s respect of the above statements? Statement-II is incorrect",
+    "d": "Both Statement-I and Statement-Il are correct and Statement-II is the correct explanation for Statement-I Statement-II is correct XDTG-F-GST/62A i"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two are correct and Statement-II is not the correct explanation for Statement-I .",
+    "c": "All three (dq) None 2 75. Consider the following statements : Statement-I : | India’s public sector health care system largely focuses on curative care with limited preventive, promotive and rehabilitative care. Statement-II : | Under India’s decentralized approach to health care delivery, the States are primarily responsible for organizing : health services. Which one of the following is correct in s respect of the above statements? Statement-II is incorrect",
+    "d": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "footer_residue_removed",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q075",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 75,
+   "text_ocr": "Consider the following statements : Statement-I : India’s public sector health care system largely focuses on curative care with limited preventive, promotive and rehabilitative care. Statement-Il : Under India’s decentralized approach to health care delivery, the States are primarily responsible for organizing health services. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement-I : India’s public sector health care system largely focuses on curative care with limited preventive, promotive and rehabilitative care. Statement-II : Under India’s decentralized approach to health care delivery, the States are primarily responsible for organizing health services. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-Il are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-Il are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct XDTG-F-GST/62A 31"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Il->II",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "single_ocr_pass"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q076",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 76,
+   "text_ocr": "Consider the following statements: . Statement-I : According to the United Nations’ World Water Development Report, 2022’, India extracts more than a quarter of the world’s groundwater withdrawal each year. Statement-II : India needs to extract more than a quarter of the world’s groundwater each year to satisfy the drinking water and sanitation needs of almost 18% of world’s population living in its territory. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements: . Statement-I : According to the United Nations’ World Water Development Report, 2022’, India extracts more than a quarter of the world’s groundwater withdrawal each year. Statement-II : India needs to extract more than a quarter of the world’s groundwater each year to satisfy the drinking water and sanitation needs of almost 18% of world’s population living in its territory. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-lI",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but . Statement-II is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-II",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but . Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:lI->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q077",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 77,
+   "text_ocr": "Consider the following statements : 1. According to the Constitution of India, the Central Government has a duty to protect States from internal disturbances. 2. The Constitution of India exempts the States from providing legal counsel to a person being held for preventive detention. ; 3. According to the Prevention of Terrorism Act, 2002, confession of the accused before the police cannot be used as evidence. How many of the above statements are correct?",
+   "text_normalized": "Consider the following statements : 1. According to the Constitution of India, the Central Government has a duty to protect States from internal disturbances. 2. The Constitution of India exempts the States from providing legal counsel to a person being held for preventive detention. ; 3. According to the Prevention of Terrorism Act, 2002, confession of the accused before the police cannot be used as evidence. How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three (dq) None 31 ) [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three (dq) None 31 )"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 31,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q078",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 78,
+   "text_ocr": "Which one of the following countries has been suffering from decades of civil strife and food shortages and was in news in the recent past for its very severe famine?",
+   "text_normalized": "Which one of the following countries has been suffering from decades of civil strife and food shortages and was in news in the recent past for its very severe famine?",
+   "options_ocr": {
+    "a": "Angola",
+    "b": "Costa Rica",
+    "c": "Ecuador",
+    "d": "Somalia"
+   },
+   "options_normalized": {
+    "a": "Angola",
+    "b": "Costa Rica",
+    "c": "Ecuador",
+    "d": "Somalia"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q079",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 79,
+   "text_ocr": "Consider the following statements : i. un India, the Biodiversity Management Committees are key to the realization of the objectives of the Nagoya Protocol. 2. The Biodiversity Management Committees have important functions in determining access and benefit sharing, including the power to levy collection fees on the access of biological resources ‘ within its jurisdiction. é Which of the statements given above is/are correct? , (a) 1 only",
+   "text_normalized": "Consider the following statements : i. un India, the Biodiversity Management Committees are key to the realization of the objectives of the Nagoya Protocol. 2. The Biodiversity Management Committees have important functions in determining access and benefit sharing, including the power to levy collection fees on the access of biological resources ‘ within its jurisdiction. é Which of the statements given above is/are correct? , (a) 1 only",
+   "options_ocr": {
+    "a": "2 only",
+    "b": "Both 1 and 2",
+    "c": "Neither 1 nor 2 XDTG-F-GST/62A G"
+   },
+   "options_normalized": {
+    "a": "2 only",
+    "b": "Both 1 and 2",
+    "c": "Neither 1 nor 2"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect",
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q080",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 80,
+   "text_ocr": "Consider the following statements in ' respect of election to the President of India : 1. The members nominated to either House of the Parliament or the Legislative Assemblies of States are also eligible to be included in the Electoral College. 2. Higher the number of elective Assembly seats, higher is the value of vote of each MLA of that State. 3. The value of vote of each MLA : of Madhya Pradesh is greater than that of Kerala. 4. The value of vote of each MLA of Puducherry is higher than that of Arunachal Pradesh because the ratio of total population to total number of elective seats in Puducherry is greater as compared to Arunachal Pradesh. How many of the above statements are correct? .",
+   "text_normalized": "Consider the following statements in ' respect of election to the President of India : 1. The members nominated to either House of the Parliament or the Legislative Assemblies of States are also eligible to be included in the Electoral College. 2. Higher the number of elective Assembly seats, higher is the value of vote of each MLA of that State. 3. The value of vote of each MLA : of Madhya Pradesh is greater than that of Kerala. 4. The value of vote of each MLA of Puducherry is higher than that of Arunachal Pradesh because the ratio of total population to total number of elective seats in Puducherry is greater as compared to Arunachal Pradesh. How many of the above statements are correct? .",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four 33 ‘ [ P.T.O. ."
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four 33 ‘"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 33,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q081",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 81,
+   "text_ocr": "With reference to the Indian History, Alexander Rea, A. H. Longhurst, Robert Sewell, James Burgess and Walter Elliot ° were associated with",
+   "text_normalized": "With reference to the Indian History, Alexander Rea, A. H. Longhurst, Robert Sewell, James Burgess and Walter Elliot ° were associated with",
+   "options_ocr": {
+    "a": "archaeological excavations",
+    "b": "establishment of English Press in Colonial India",
+    "c": "establishment of Churches in . Princely States",
+    "d": "construction of railways in Colonial India"
+   },
+   "options_normalized": {
+    "a": "archaeological excavations",
+    "b": "establishment of English Press in Colonial India",
+    "c": "establishment of Churches in . Princely States",
+    "d": "construction of railways in Colonial India"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q082",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 82,
+   "text_ocr": "Consider the following pairs : Site Well known for 1. Besnagar : Shaivite cave shrine 2. Bhaja ’ Buddhist cave shrine 3. Sittanavasal : Jain cave shrine How many of the above pairs are correctly matched?",
+   "text_normalized": "Consider the following pairs : Site Well known for 1. Besnagar : Shaivite cave shrine 2. Bhaja ’ Buddhist cave shrine 3. Sittanavasal : Jain cave shrine How many of the above pairs are correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None XDTG-F-GST/62A 35"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q083",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 83,
+   "text_ocr": "Consider the following statements : Statement-I : 7th August is declared as the National ‘Handloom Day. Statement-II : It was in 1905 that the Swadeshi Movement was launched on the same day. Which one of the following is correct in respect of the above statements? ..",
+   "text_normalized": "Consider the following statements : Statement-I : 7th August is declared as the National ‘Handloom Day. Statement-II : It was in 1905 that the Swadeshi Movement was launched on the same day. Which one of the following is correct in respect of the above statements? ..",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-Il are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct’ but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct’ but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q084",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 84,
+   "text_ocr": "Consider the following statements in respect of the National Flag of India according to the Flag Code of India, . 2002 : Statement-I : ; One of the standard sizes of the National Flag of India is . 600 mm x 400 mm. - Statement-Il : ‘ The ratio of the length to the height : (width) of the Flag shall be 3:2. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements in respect of the National Flag of India according to the Flag Code of India, . 2002 : Statement-I : ; One of the standard sizes of the National Flag of India is . 600 mm x 400 mm. - Statement-II : ‘ The ratio of the length to the height : (width) of the Flag shall be 3:2. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-Il are correct and Statement-II is ; not the correct explanation for Statement-I",
+    "c": "Statement-I is correct’ but Statement-II is incorrect",
+    "d": "Statement-I is  imcorrect but Statement-II is correct 35 PRTO:"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is ; not the correct explanation for Statement-I",
+    "c": "Statement-I is correct’ but Statement-II is incorrect",
+    "d": "Statement-I is  imcorrect but Statement-II is correct 35 PRTO:"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 35,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q085",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 85,
+   "text_ocr": "Consider the following statements in respect of the Constitution Day : Statement-I : The Constitution Day is celebrated on 26th November every year to promote constitutional values among citizens. Statement-II : . On 26th November, 1949, the Constituent Assembly of India: set up a Drafting Committee under the Chairmanship of Dr. B. R. Ambedkar , to prepare a Draft Constitution of India. Which one of the following is correct : in respect of the above statements?",
+   "text_normalized": "Consider the following statements in respect of the Constitution Day : Statement-I : The Constitution Day is celebrated on 26th November every year to promote constitutional values among citizens. Statement-II : . On 26th November, 1949, the Constituent Assembly of India: set up a Drafting Committee under the Chairmanship of Dr. B. R. Ambedkar , to prepare a Draft Constitution of India. Which one of the following is correct : in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-Il are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "’ Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "’ Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q086",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 86,
+   "text_ocr": "Consider the following statements : Statement-I : Switzerland is one of the leading exporters of gold in terms of value. Statement-II : ; Switzerland has the second largest gold reserves in the world. Which one of the following is correct . in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement-I : Switzerland is one of the leading exporters of gold in terms of value. Statement-II : ; Switzerland has the second largest gold reserves in the world. Which one of the following is correct . in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-Il is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-Il , are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct’ but Statement-Il is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct XDTG-F-GST/62A ‘"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II , are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct’ but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Il->II",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q087",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 87,
+   "text_ocr": "Consider the following statements : Statement-I : : Recently, the United States of America (USA) and the European Union (EU) have launched the ‘Trade and Technology Council’. Statement-Il : , The USA and the EU claim that through this they are trying to bring technological progress and physical productivity under their control. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement-I : : Recently, the United States of America (USA) and the European Union (EU) have launched the ‘Trade and Technology Council’. Statement-II : , The USA and the EU claim that through this they are trying to bring technological progress and physical productivity under their control. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-Il are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-Il are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct’ but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but ~— Statement-II is correct"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct’ but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but ~— Statement-II is correct"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "roman:Il->II",
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q088",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 88,
+   "text_ocr": "Consider the following statements : Statement-I : India accounts for 3:2% of global export of goods. ‘ Statement-II : Many local companies and some foreign companies operating in India have taken advantage of India’s ‘Production-linked Incentive’ scheme. Which one of the following is correct in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement-I : India accounts for 3:2% of global export of goods. ‘ Statement-II : Many local companies and some foreign companies operating in India have taken advantage of India’s ‘Production-linked Incentive’ scheme. Which one of the following is correct in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-—II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II . are correct and Statement-Il is not the correct explanation. for . Statement-I",
+    "c": "Statement-I is correct’ but ' Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct 37 , [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-—II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II . are correct and Statement-II is not the correct explanation. for . Statement-I",
+    "c": "Statement-I is correct’ but ' Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct 37 ,"
+   },
+   "normalizations": [
+    "roman:Il->II",
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 37,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q089",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 89,
+   "text_ocr": "Consider the following statements : The ‘Stability and Growth Pact’ of the European Union is a treaty that : 1. limits the levels of the budgetary deficit of the countries of the European Union 2. makes the countries of the European Union to share their infrastructure facilities ' 3. enables the countries of the European Union to share their technologies ‘ How many of the above statements are correct?",
+   "text_normalized": "Consider the following statements : The ‘Stability and Growth Pact’ of the European Union is a treaty that : 1. limits the levels of the budgetary deficit of the countries of the European Union 2. makes the countries of the European Union to share their infrastructure facilities ' 3. enables the countries of the European Union to share their technologies ‘ How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one .",
+    "b": "Only: two .",
+    "c": "All three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one .",
+    "b": "Only: two .",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q090",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 90,
+   "text_ocr": "Consider the following statements : 1. Recently, all the countries of the United Nations have adopted the first-ever compact for international migration, the ‘Global Compact for Safe, Orderly and Regular Migration (GCM)’. 2. The objectives and commitments - ‘ stated in the GCM are binding on the UN member countries. 3. The GCM _ addresses _ internal - migration or internally displaced people also in its objectives and commitments. How many of the above statements are correct?",
+   "text_normalized": "Consider the following statements : 1. Recently, all the countries of the United Nations have adopted the first-ever compact for international migration, the ‘Global Compact for Safe, Orderly and Regular Migration (GCM)’. 2. The objectives and commitments - ‘ stated in the GCM are binding on the UN member countries. 3. The GCM _ addresses _ internal - migration or internally displaced people also in its objectives and commitments. How many of the above statements are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None XDTG-F-GST/62A |"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q091",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 91,
+   "text_ocr": "With reference to Home Guards, consider the following statements : 1. Home Guards are raised under the Home Guards Act and Rules of the Central Government. 2. The role of the Home Guards is to serve as an auxiliary force to the police in maintenance of internal security. 3. To prevent infiltration on the international border/coastal areas, the Border Wing Home Guards Battalions have been raised in some States. How many of the above statements are correct? :",
+   "text_normalized": "With reference to Home Guards, consider the following statements : 1. Home Guards are raised under the Home Guards Act and Rules of the Central Government. 2. The role of the Home Guards is to serve as an auxiliary force to the police in maintenance of internal security. 3. To prevent infiltration on the international border/coastal areas, the Border Wing Home Guards Battalions have been raised in some States. How many of the above statements are correct? :",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three (dq) None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three (dq) None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q092",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 92,
+   "text_ocr": "With reference to India, consider the following pairs : The Act under Action which it is covered 1. Unauthorized wearing : The Official Secrets of police or military Act, 1923 - uniforms 2. Knowingly misleading : The Indian Evi- or otherwise inter- dence Act, 1872 fering with a police officer or military ' officer when engaged in their duties 3. Celebratory gunfire : The Arms (Amend- which can endanger ment) Act, 2019 _ the personal safety of others How many of the above pairs are correctly matched?",
+   "text_normalized": "With reference to India, consider the following pairs : The Act under Action which it is covered 1. Unauthorized wearing : The Official Secrets of police or military Act, 1923 - uniforms 2. Knowingly misleading : The Indian Evi- or otherwise inter- dence Act, 1872 fering with a police officer or military ' officer when engaged in their duties 3. Celebratory gunfire : The Arms (Amend- which can endanger ment) Act, 2019 _ the personal safety of others How many of the above pairs are correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None 39 [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None 39"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 39,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q093",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 93,
+   "text_ocr": "Consider the following pairs : Regions often Reason for being mentioned in news in news 1. North Kivu and Ituri : War between Armenia and Azerbaijan 2. Nagorno-Karabakh : Insurgency in Mozambique ‘ 3. Kherson and : Dispute between Zaporizhzhia Israel and Lebanon ' How many of the above pairs are correctly matched?",
+   "text_normalized": "Consider the following pairs : Regions often Reason for being mentioned in news in news 1. North Kivu and Ituri : War between Armenia and Azerbaijan 2. Nagorno-Karabakh : Insurgency in Mozambique ‘ 3. Kherson and : Dispute between Zaporizhzhia Israel and Lebanon ' How many of the above pairs are correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q094",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 94,
+   "text_ocr": "Consider the following statements : Statement-I : Israel has established diplomatic relations with some Arab States. Statement-II : The ‘Arab Peace Initiative’ mediated by Saudi Arabia was signed by Israel / and Arab League. Which one of the following is correct ° in respect of the above statements?",
+   "text_normalized": "Consider the following statements : Statement-I : Israel has established diplomatic relations with some Arab States. Statement-II : The ‘Arab Peace Initiative’ mediated by Saudi Arabia was signed by Israel / and Arab League. Which one of the following is correct ° in respect of the above statements?",
+   "options_ocr": {
+    "a": "Both Statement-I and Statement-Il are correct and Statement-II is the . correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II ‘are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect (dq) Statement-I is incorrect but Statement-II is correct XDTG-—F-GST/62A"
+   },
+   "options_normalized": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the . correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II ‘are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect (dq) Statement-I is incorrect but Statement-II is correct XDTG-—F-GST/62A"
+   },
+   "normalizations": [
+    "roman:Il->II"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "options_incomplete"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q095",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 95,
+   "text_ocr": "Consider the following pairs with regard to sports awards : 1. Major Dhyan Chand : For the most Khel Ratna Award spectacular .and outstanding _—per- formance by a sportsperson over period of last four years 2. Arjuna Award : For the lifetime achievement by a sportsperson 3. Dronacharya Award : To honour eminent | coaches who have successfully trained sportspersons or teams 4. Rashtriya Khel : To recognize the Protsahan Puraskar contribution made by sportspersons even after their retirement How many of the above pairs are correctly matched?",
+   "text_normalized": "Consider the following pairs with regard to sports awards : 1. Major Dhyan Chand : For the most Khel Ratna Award spectacular .and outstanding _—per- formance by a sportsperson over period of last four years 2. Arjuna Award : For the lifetime achievement by a sportsperson 3. Dronacharya Award : To honour eminent | coaches who have successfully trained sportspersons or teams 4. Rashtriya Khel : To recognize the Protsahan Puraskar contribution made by sportspersons even after their retirement How many of the above pairs are correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q096",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 96,
+   "text_ocr": "Consider the following statements in respect of the 44th Chess Olympiad, 2022 : 1. It was the first time that Chess Olympiad was held in India. 2. The official mascot was named ‘Thambi’. 3. The trophy for the winning team in the open section is the Vera Menchik Cup. 4. The trophy for the winning team in the women’s section is the Hamilton-Russell Cup. How many of the statements given above are correct?",
+   "text_normalized": "Consider the following statements in respect of the 44th Chess Olympiad, 2022 : 1. It was the first time that Chess Olympiad was held in India. 2. The official mascot was named ‘Thambi’. 3. The trophy for the winning team in the open section is the Vera Menchik Cup. 4. The trophy for the winning team in the women’s section is the Hamilton-Russell Cup. How many of the statements given above are correct?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four [ P.T.O."
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 41,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q097",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 97,
+   "text_ocr": "Consider the following pairs : Area of conflict Country where mentioned in news it is located 1. Donbas : Syria 2. Kachin : Ethiopia 3. Tigray : North Yemen How many of the above pairs ar . correctly matched?",
+   "text_normalized": "Consider the following pairs : Area of conflict Country where mentioned in news it is located 1. Donbas : Syria 2. Kachin : Ethiopia 3. Tigray : North Yemen How many of the above pairs ar . correctly matched?",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q098",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 98,
+   "text_ocr": "In the recent years Chad, Guinea, Mal and Sudan caught the internationa attention for which one of the following reasons common to all of them?",
+   "text_normalized": "In the recent years Chad, Guinea, Mal and Sudan caught the internationa attention for which one of the following reasons common to all of them?",
+   "options_ocr": {
+    "a": "Discovery of rich deposits of rare earth elements",
+    "b": "Establishment of Chinese military bases",
+    "c": "Southward expansion of Sahara _ Desert",
+    "d": "Successful coups XDTG-F-GST/62A"
+   },
+   "options_normalized": {
+    "a": "Discovery of rich deposits of rare earth elements",
+    "b": "Establishment of Chinese military bases",
+    "c": "Southward expansion of Sahara _ Desert",
+    "d": "Successful coups"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q099",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 99,
+   "text_ocr": "Consider the following heavy industries : , 1. Fertilizer plants 2. Oil refineries 3. Steel plants Green hydrogen is expected to play a significant role in decarbonizing how many of the above industries? -",
+   "text_normalized": "Consider the following heavy industries : , 1. Fertilizer plants 2. Oil refineries 3. Steel plants Green hydrogen is expected to play a significant role in decarbonizing how many of the above industries? -",
+   "options_ocr": {
+    "a": "Only one",
+    "b": "Only two .",
+    "c": "All three",
+    "d": "None"
+   },
+   "options_normalized": {
+    "a": "Only one",
+    "b": "Only two .",
+    "c": "All three",
+    "d": "None"
+   },
+   "normalizations": [],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm6",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "option_label_ocr_a_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  },
+  {
+   "qid": "2023-P-GS1-Q100",
+   "year": 2023,
+   "stage": "Prelims",
+   "paper": "GS1",
+   "number": 100,
+   "text_ocr": "Consider the following statements about G-20 : 1. The G-20 group was originally established as a platform for the Finance _ Ministers and Central Bank Governors to discuss the international economic and financial issues. 2. Digital public infrastructure is one of India’s G-20 priorities. Which of the statements given above is/are correct?",
+   "text_normalized": "Consider the following statements about G-20 : 1. The G-20 group was originally established as a platform for the Finance _ Ministers and Central Bank Governors to discuss the international economic and financial issues. 2. Digital public infrastructure is one of India’s G-20 priorities. Which of the statements given above is/are correct?",
+   "options_ocr": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2 | P.T.O."
+   },
+   "options_normalized": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2 |"
+   },
+   "normalizations": [
+    "footer_residue_removed"
+   ],
+   "text_checked": null,
+   "marks": 2,
+   "marks_source": "scheme_constant",
+   "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+   "pdf_page": 43,
+   "best_ocr_pass": "psm4",
+   "found_in_passes": [
+    "psm4",
+    "psm6"
+   ],
+   "flags": [
+    "footer_residue_removed",
+    "roman_numeral_suspect",
+    "option_label_ocr_ad_read_as_d"
+   ],
+   "status": "ocr_unverified"
+  }
+ ]
+}

@@ -1,0 +1,1397 @@
+{
+ "source_pdf": "Previous Year Question Papers/Civil Services Examination, 2016/Preliminary/general-studies-paper-ii-19.pdf",
+ "expected": 80,
+ "found": 64,
+ "per_pass_found": {
+  "psm4": 61,
+  "psm6": 63
+ },
+ "manual_corrections": [],
+ "missing": [
+  2,
+  4,
+  9,
+  14,
+  22,
+  24,
+  33,
+  41,
+  42,
+  56,
+  57,
+  58,
+  62,
+  63,
+  76,
+  78
+ ],
+ "issue_counts": {
+  "missing": 16,
+  "options": 11,
+  "short_text": 4,
+  "duplicate": 3,
+  "pass_disagreement": 0,
+  "single_pass": 4
+ },
+ "passed": false,
+ "issues": [
+  {
+   "n": 2,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 4,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 9,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 14,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 22,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 24,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 33,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 41,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 42,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 56,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 57,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 58,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 62,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 63,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 76,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 78,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 7,
+   "kind": "single_pass",
+   "detail": "seen only in psm6",
+   "page": 6
+  },
+  {
+   "n": 8,
+   "kind": "single_pass",
+   "detail": "seen only in psm6",
+   "page": 6
+  },
+  {
+   "n": 12,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 6
+  },
+  {
+   "n": 15,
+   "kind": "short_text",
+   "detail": "only 19 chars",
+   "page": 8
+  },
+  {
+   "n": 16,
+   "kind": "short_text",
+   "detail": "only 19 chars",
+   "page": 8
+  },
+  {
+   "n": 17,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 8
+  },
+  {
+   "n": 18,
+   "kind": "short_text",
+   "detail": "only 19 chars",
+   "page": 8
+  },
+  {
+   "n": 26,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 14
+  },
+  {
+   "n": 30,
+   "kind": "single_pass",
+   "detail": "seen only in psm6",
+   "page": 14
+  },
+  {
+   "n": 32,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 16
+  },
+  {
+   "n": 39,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 18
+  },
+  {
+   "n": 52,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 24
+  },
+  {
+   "n": 54,
+   "kind": "short_text",
+   "detail": "only 21 chars",
+   "page": 26
+  },
+  {
+   "n": 55,
+   "kind": "options",
+   "detail": "missing option(s) []",
+   "page": 26
+  },
+  {
+   "n": 59,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 26
+  },
+  {
+   "n": 64,
+   "kind": "options",
+   "detail": "missing option(s) []",
+   "page": 28
+  },
+  {
+   "n": 68,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 32
+  },
+  {
+   "n": 70,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 34
+  },
+  {
+   "n": 74,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 34
+  },
+  {
+   "n": 65,
+   "kind": "duplicate",
+   "detail": "text nearly identical to Q25"
+  },
+  {
+   "n": 48,
+   "kind": "duplicate",
+   "detail": "text nearly identical to Q46"
+  },
+  {
+   "n": 65,
+   "kind": "duplicate",
+   "detail": "text nearly identical to Q48"
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "page": 2,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "According to the passage, which of the following factor/factors led to the adverse consequences for governance/public administration ? 1. Inability of civil services to strike a balance between internal and external accountabilities 2. Lack of sufficient professional training to the officers of All India Services 3. Lack of proper service benefits in “civil services 4, Lack of Constitutional! provisions to define the respective roles of professional civil services vis-a-vis political executive in this context Select the correct answer using the code piven below :",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1 and 4 only",
+    "d": "3, 3 and 4 im 2 ms that follow each passage. Your answers to 1 erally, and civil services, in particular, is a major public administration, Designing an effective of the reform agenda. A fundamental issue is itical executive of the day or to society at large. intability be reconciled ? Internal accountability iitoring, official supervision by bodies like the aditor General, and judicial review of executive tion provide job security and safeguards to the framers of the Constitution had envisaged that vice that is not totally subservient to the political fer public interest. The need to balance intemal ution. The issue is where to draw the line. Over r of greater internal accountability of the civil are expected to be externally accountable to the 2m for seeking accountability to society has not ces for governance. oving accountability in civil services. Provisions eguiations framed to ensure external accountability ks to address some of these requirements. The : political executive should be defined so that civil services are depoliticized. For this purpose, d at the centre and in the states. Decentralization decision making closer to the people also helps ’. With reference to the passage, the following assumptions have been made : 1. Political executive is an obstacle to the accountability of the civil services to the society 2, In the present framework of Indian polity, the political executive is no longer accountable to the society Which of these assumptions is/are valid ? (Contd,)"
+   },
+   "notes": []
+  },
+  {
+   "n": 3,
+   "page": 4,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following is the essential | message implied by this passage ?",
+   "options": {
+    "a": "Civil services are not accountable to the society they are serving",
+    "b": "Educated and enlightened persons are not taking up political leadership",
+    "c": "The framers of the Constitution did - not envisage the problems being encountered by the civil services",
+    "d": "There is a need and scope for reforms to improve the accountability of civil services Passagi In general, religious traditions stress our duty Qur duties to one another derive from these. The 1 from our relationship to this divinity or principle and This correspondence between rights and duties is : But, for justice to be practiced; virtue, rights and ¢ must be grounded in a community (common unity (communion). Even as a personal virtue, this solidar of justice. :"
+   },
+   "notes": []
+  },
+  {
+   "n": 5,
+   "page": 4,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the passage, the following assumptions have been made : 1. Human relationships are derived from * their religious traditions 2. Human beings can be duty bound only if they believe in god 3. Religious traditions are essential to practice and understand justice Which of these assumption(s) is/are valid ? ;",
+   "options": {
+    "a": "| only",
+    "b": "2 and 3 only Commission",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3 4 - 4. According to the passage, which one of the following is wef a means of enhancing internal accountability of civil services ? enhanced participation by people in decision making process = : to god, or to some universal ethical principle. eligious concept of rights is primarily derived the implication it has on our other relationships. titical to any further understanding of justice. luties cannot remain formal abstractions. They )} bound together by a sense of common union ity is essential to the practice and understanding"
+   },
+   "notes": []
+  },
+  {
+   "n": 6,
+   "page": 4,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following is the crux of this passage 7",
+   "options": {
+    "a": "Our duties to one another derive from our religious traditions increasing due to rural-urban migration",
+    "b": "Having relationship to the divine principle is a great virtue increasing due to decline in death rate only",
+    "c": "Balance between rights and duties is crucial to the delivery of justice ina society increasing due to increase in birth rate only",
+    "d": "Religious concept of rights Is primarily derived from our relationship to god (Contd.) A ate grapes and pineapple; B ate grapes and oranges; C ate oranges, pineapple and apple; D ate grapes, apple and pineapple. After taking fruits, B and C fell sick. In the light of the above facts, it can be said that the cause of sickness was : Consider the following statements : |. The rate of population growth is increasing in the country 2. The death rate is declining faster in the country compared to birth rate 3. The birth rate is declining faster in the country compared to death rate 4. Rural-urban migration is taking place regularly in the country Which one of the following conclusions may be true in the light of the above facts ? increasing due to faster decline in death rate than in birth rate A. person X was driving in a place where all roads ran either north-south or east- west, forming a grid. Roads are at a distance of 1 km from each other in a parallel. He started at the intersection of two roads, drove 3 km north, 3.km west and 4 km south. Which further route could bring him back to his starting point, if the same route is not repeated ?"
+   },
+   "notes": []
+  },
+  {
+   "n": 7,
+   "page": 6,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm6"
+   ],
+   "stem": "Aate grapes and pineapple; B ate grapes and oranges; C ate oranges, pineapple and apple; D ate grapes, apple and pineapple. After taking fruits, B and C fell sick. In the light of the above facts, it can be said that the cause of sickness was :",
+   "options": {
+    "a": "Apple",
+    "b": "Pineapple",
+    "c": "Grapes",
+    "d": "Oranges"
+   },
+   "notes": []
+  },
+  {
+   "n": 8,
+   "page": 6,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm6"
+   ],
+   "stem": "Consider the following statements : |. The rate of population growth is increasing in the country 2. The death rate is declining faster in the country compared to birth rate 3. The birth rate is declining faster in the country compared to death rate 4. Rural-urban migration is taking place regularly in the country Which one of the following conclusions may be true in the light of the above facts ?",
+   "options": {
+    "a": "The rate of population growth is increasing due to rural-urban migration",
+    "b": "The rate of population growth is increasing due to decline in death rate only",
+    "c": "The rate of population growth is increasing due to increase in birth rate only",
+    "d": "The rate of population growth is increasing due to faster decline in death rate than in birth rate 9, A person X was driving in a place where all roads ran either north-south or east- west, forming a grid. Roads are at a distance of 1 km from each other in a parallel. He started at the intersection of two roads, drove 3 km north, 3.km west and 4 km south. Which further route could bring him back to his starting point, if the same route is not repeated ?"
+   },
+   "notes": []
+  },
+  {
+   "n": 10,
+   "page": 6,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statement : . “We shall go either for a picnic or for trekking”. Which of the following, if true, would falsify this claim ? .",
+   "options": {
+    "a": "We go fora picnic but not for trekking",
+    "b": "Activities such as picnic and trekking are encouraged by the health authorities",
+    "c": "We go for trekking and not for picnic",
+    "d": "We do not go either for picnic or for trekking '"
+   },
+   "notes": []
+  },
+  {
+   "n": 11,
+   "page": 6,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "There were 50 faculty members comprising 30 males and the rest females. No male faculty member knew music, but many of the female faculty members did. The Head of the institution invited six faculty members to a tea party by draw of lots, At the party it was discovered that no member knew music. The conclusion is that :",
+   "options": {
+    "a": "the party comprised male faculty members only",
+    "b": "the party comprised only those female faculty members who could not give renderings in music",
+    "c": "the party comprised both male and female faculty members",
+    "d": "nothing can be said about the gender composition of the party"
+   },
+   "notes": []
+  },
+  {
+   "n": 12,
+   "page": 6,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Five people A, B, C, D and E are seated about a round table. Every chair is spaced equidistant from adjacent chairs. (i) Cis seated next to A (ii) A is seated two seats from D (ili) B is not seated next to A On the basis of above information, which of the following must be true 7 1. D is seated next to B 2. Eis seated next to A . 3. D and C are separated by two seats Select the correct answer using the code given below :",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only {¢) 3 only (dj) Neither | nor 2 nor 3 (Contd.)"
+   },
+   "notes": []
+  },
+  {
+   "n": 13,
+   "page": 8,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "There are five hobby clubs in a college — photography, yachting, chess, electronics and gardening. The gardening group meets every second day, the electronics group meets every third day, the chess group meets every fourth day, the yachting group meets every fifth day and the photography group meets every sixth day, How many times do all the five groups meet on the same day within 180 days",
+   "options": {
+    "a": "35",
+    "b": "18",
+    "c": "10",
+    "d": "3 Directions for the following 5 (five) items ; Con: five items that follow: — There are five persons in a group — P, Q, R, and one artist. P and § are unmarried students. T i Q is the brother of P and is neither doctor nor a"
+   },
+   "notes": []
+  },
+  {
+   "n": 15,
+   "page": 8,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Who is the doctor ?",
+   "options": {
+    "a": "T",
+    "b": "P",
+    "c": "Q",
+    "d": "R"
+   },
+   "notes": []
+  },
+  {
+   "n": 16,
+   "page": 8,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Who is the artist 7",
+   "options": {
+    "a": "P",
+    "b": "Q",
+    "c": "R",
+    "d": "T"
+   },
+   "notes": []
+  },
+  {
+   "n": 17,
+   "page": 8,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Who is the spouse of R ?-",
+   "options": {
+    "a": "P (by) T",
+    "b": "Q",
+    "c": "3S ."
+   },
+   "notes": []
+  },
+  {
+   "n": 18,
+   "page": 8,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Who is the lawyer ?",
+   "options": {
+    "a": "P",
+    "b": "Q (ic) RK",
+    "c": "5 14. There are some nectar-filled flowers on a tree and some bees are hovering on it. If one bee lands on each. flower, one bee will be left out. If two bees land on each flower, one flower will be left out. The number of flowers and bees respectively are :",
+    "d": "2 and 4 sider the following information and answer the | S and T. The group has one doctor, one lawyer s aman matried to one of the group members. rtist. R is not doctor."
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 19,
+   "page": 8,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Who of the following is definitely a man ?",
+   "options": {
+    "a": "P",
+    "b": "S$",
+    "c": "Q",
+    "d": "None of the above"
+   },
+   "notes": []
+  },
+  {
+   "n": 20,
+   "page": 8,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "There is an order of 19000 quantity of a particular product from a customer. The firm produces 1000 quantity of that product_ per day out of which 5% are unfit for sale. In how many days will the order be completed ? '",
+   "options": {
+    "a": "18",
+    "b": "19",
+    "c": "20.",
+    "d": "22 (Contd.) Directions for the following 5 (five ) ttems : Read th that follow each passage. Your answers to these items Passage Biomass as fuel for power, heat, and transpo renewable sources. It comes from agriculture and | The biggest challenge in using biomass residues is power plant at reasonable costs; the key problems ; collection. Energy crops, if not managed properly, undesirable impacts on food prices. Biomass produ of a changing climate. Projections of the future role of biomass are p sustainable biomass supply, unless breakthrough tet Climate-energy models project that biomass use 150 — 200 exajoules, almost a quarter of world pri sustainable technical potential of biomass resoure disruption of food and forest resources ranges from part of this is realistically and economically feasib biomass-based carbon capture and storage, an unpro and to buy some time during the first half of the Some liquid biofuels such as corn-based ethan than ameliorate carbon emissions on a life-cycle ligno-cellulosic feedstocks — such as straw, baga sustainable production that is high-yielding and en are still in the R & D stage."
+   },
+   "notes": []
+  },
+  {
+   "n": 21,
+   "page": 10,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is/are the present constraint/constraints in using biomass as fuel for power generation ? 1. Lack of sustainable supply of biomass 2, Biomass production competes with food production 3. Bio-energy may not always be low carbon on a life-cycle basis Select the correct answer using the code given below : ;",
+   "options": {
+    "a": "1 and 2 only ‘ {(b) 3 only",
+    "b": "2 and 3 only",
+    "c": "1, 2 and 3 10 e following two passages and answer the items ) should be based on the passages only. -l rt has the highest mitigation potential of all forest residues as well as from energy crops. ,a long-term reliable supply delivered to the ire logistical constraints and the costs of fuel compete with food production and may have ction is also sensitive to the physical impacts robably overestimated, given the limits to the shnologies substantially increase productivity. could increase nearly four-fold to around nary energy in 2050. However the maximum es (both residues and energy crops) without 80-170 exajoules a year by 2050, and only le. In addition, some climate models rely on ven technology, to achieve negative emissions century. ol, mainly for transport, may aggravate rather basis, Second generation biofuels, based on sse, grass and wood — hold the promise of nit low levels of greenhouse gases, but these 13. Which of the following can lead to food security problem ? 1. Using agricultural and forest residues as feedstock for power generation 2. Using biomass for carbon capture and storage 3. Promoting the cultivation of energy crops Select the correct answer using the code given below :",
+    "d": "1 and 2 only (Contd.)"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 23,
+   "page": 12,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the context of using biomass, which of the following is/are the characteristic/ characteristics of the sustainable production of biofuel 7 1. Biomass as a fuel for power generation could meet all the primary energy requirements of the world by 2050 2. Biomass as a fuel for power generation does not necessarily disrupt food and forest resources 3. Biomass as a fuel for power generation could help in achieving negative emissions, given certain nascent technologies Select the correct answer using the code given below ;",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "3 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3 Passag We are witnessing a dangerous dwindling « revolution is a mixed blessing. Over time farmers high yield crops to the exclusion of varieties adap fields. with the same genetically uniform seeds | needs, Yet high-yield varieties are also genetically fertilizers and toxic pesticides. In our focus on in we have accidentally put ourselves at risk for fo"
+   },
+   "notes": []
+  },
+  {
+   "n": 25,
+   "page": 12,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which among the following is the most logical above passage 7",
+   "options": {
+    "a": "In our agricultural practices, we have be fertilizers and toxic pesticides only due",
+    "b": "Monocropping vast fields with high-yie",
+    "c": "Monocropping with high-yield varietie millions |",
+    "d": "Green revolution can pose a threat to b the long run 12 * 24. With reference to the passage, following assumptions have been made : 1, Some climate-energy models suggest that the use of biomass as a fuel for power generation helps in mitigating greenhouse gas emissions 2, Itis not possible to use biomass as a fuel for power generation without disrupting food and forest resources Which of these assumptions is/are valid ? re= 2 if biodiversity in our food supply. The green have come to rely heavily on broadly adapted, ted to the local conditions. Monocropping vast velps boost yield and meet immediate hunger ‘weaker crops that require expensive chemical creasing the amount of food we produce today, od shortages in future. and critical inference that can be made from the come heavily dependent on expensive chemical ‘to green revolution ld varieties is possible due to green revolution s is the only way to ensure food security to iodiversity in food supply and food security in (Contd,)"
+   },
+   "notes": []
+  },
+  {
+   "n": 26,
+   "page": 14,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "A class starts at 11:00 am and lasts till 2:27 pm. Four periods of equal duration are held during this interval. After every period, a rest of 5 minutes is given to the students. The exact duration of each period 18 3",
+   "options": {
+    "a": "48 minutes",
+    "b": "50 minutes",
+    "c": "31 minutes",
+    "d": "53 minutes"
+   },
+   "notes": []
+  },
+  {
+   "n": 27,
+   "page": 14,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Four friends A, B, C and D need to cross a bridge. A maximum of two persons can cross it al a time. It is night and they just have one lamp. Persons that cross the bridge must carry the lamp to find the way. A pair must walk together at the speed of slower person. After crossing the bridge, the person having faster speed in the pair will return with the lamp each time to accompany another person in the group. Finally, the lamp has to be returned at the original place and the person who returns the lamp has to cross the bridge again without lamp. To cross the bridge, the time taken by them is as follows : A: 1 minute, B: 2 minutes, C: 7 minutes and D: 10 minutes. What is the total minimum time required by all the friends to cross the bridge ?",
+   "options": {
+    "a": "23 minutes",
+    "b": "22 minutes",
+    "c": "21 minutes",
+    "d": "20 minutes"
+   },
+   "notes": []
+  },
+  {
+   "n": 28,
+   "page": 14,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "30 g of sugar was mixed in 180 ml water in a vessel A, 40 g of sugar was mixed in 280 ml of water in vessel B and 20 g of sugar was mixed in 100 ml of water in vessel C. The solution in vessel B is :",
+   "options": {
+    "a": "sweeter than that in C",
+    "b": "sweeter than that in A",
+    "c": "as sweet as that in C",
+    "d": "less sweet than that in C if"
+   },
+   "notes": []
+  },
+  {
+   "n": 29,
+   "page": 14,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In aid of charity, every student in a class contributes as many rupees as the number of students in that class. With the additional contribution of Rs. 2 by one student only, the total collection is Rs. 443. Then how many students are there in the class ?",
+   "options": {
+    "a": "12",
+    "b": "21",
+    "c": "43",
+    "d": "45 |"
+   },
+   "notes": []
+  },
+  {
+   "n": 30,
+   "page": 14,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm6"
+   ],
+   "stem": "Anita’s mathematics test had 70 problems carrying equal marks 1.¢., 10 arithmetic, 30 algebra and 30 geometry. Although she answered 70% of the arithmetic, 40% of the algebra and 60% of the geometry problems correctly, she did not pass the test because she got less than 60% marks. The number of more questions she would have to answer correctly to earn a 60% passing marks is :",
+   "options": {
+    "a": "I",
+    "b": "5",
+    "c": "7",
+    "d": "9"
+   },
+   "notes": []
+  },
+  {
+   "n": 31,
+   "page": 14,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In a class, there are 18 very tall boys. If these constitute three-fourths of the boys and the total number of boys is two-thirds of the total number of students in the class, what is the number of girls in the class ?",
+   "options": {
+    "a": "6",
+    "b": "12",
+    "c": "18",
+    "d": "21 4 (Contd.) a"
+   },
+   "notes": []
+  },
+  {
+   "n": 32,
+   "page": 16,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements ; 1. Either A and B are of the same age or A is older than B 2, Either C and D are of the same age or D is older than C 3. B is older than C Which of the following conclusions can be drawn from the above statements ?",
+   "options": {
+    "a": "A is older than B",
+    "b": "B and D are of the same age",
+    "c": "D is older than C _(d) A is older than C Direction for the following 3 (three) items : Ci three items that follow, Six boxes A, B,C, D, E and F have been | indigo, blue, green, yellow and orange and arrange or painted with the colours in the same order). following six games: cricket, hockey, tennis, golf, same order). The golf ball is in violet box and is tennis ball is orange in colour and is at the extre nor in box E. The box C having cricket ball is ps box painted blue nor in the box painted yellow, * B. The box B contains volleyball. The box cont containing golf ball and volleyball."
+   },
+   "notes": []
+  },
+  {
+   "n": 34,
+   "page": 16,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following boxes contains the golf ball ?",
+   "options": {
+    "a": "F",
+    "b": "E",
+    "c": "D",
+    "d": "None of_the above"
+   },
+   "notes": []
+  },
+  {
+   "n": 35,
+   "page": 16,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following statements is/are correct ?",
+   "options": {
+    "a": "D is painted yellow",
+    "b": "F is painted indigo",
+    "c": "B is painted blue",
+    "d": "All of the above 16 33, The monthly average salary paid to all the employees of a company was Rs. 5000. The monthly average salary paid to male and female employees was Rs. 5200 and Rs. 4200 respectively. Then the percentage of males employed in the company is : mnsider the given information and answer the vainted with six different colours viz., violet, d from left to right (not necessarily either kept Each box contains a ball of any one of the football and volleyball (not necessarily in the not in the-box D. The box A which contains me right. The hockey ball is neither in box D inted green. The hockey ball is neither in the The box C is fifth from right and next to box aining the hockey ball is between the boxes"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_d"
+   ]
+  },
+  {
+   "n": 36,
+   "page": 16,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The football is in the box’ of which colour ?",
+   "options": {
+    "a": "Yellow",
+    "b": "Indigo",
+    "c": "“Cannot be determined as data are inadequate",
+    "d": "Blue (Contd. )"
+   },
+   "notes": []
+  },
+  {
+   "n": 37,
+   "page": 18,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Two numbers X and Y are respectively 20% and 28% less than a third number Z. By what percentage is the number Y less than the number X ?",
+   "options": {
+    "a": ". 12%",
+    "b": "10%",
+    "c": "9%",
+    "d": "8%"
+   },
+   "notes": []
+  },
+  {
+   "n": 38,
+   "page": 18,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "A daily train is to be introduced between station A and station B starting from each end at 6 AM and the journey is to be completed in 42 hours. What ts the number of trains needed in order to maintain the shuttle service ?",
+   "options": {
+    "a": "2 , are urgently needed",
+    "b": "3 licences to the poor",
+    "c": "4 inclusion are needed at present .",
+    "d": "7 Directions for the following § (eight) items : ‘Read the following eight passages and answer the these items should be based on the passages only. Passag By killing transparency and competition, c1 opportunity and economic growth. Crony capital: to have received land and natural resources and politicians, is now a major issue to be tackled. One economies like India is the middle-income trap + slow down the growth. 4]. Which among the following is the mrosi fog"
+   },
+   "notes": []
+  },
+  {
+   "n": 39,
+   "page": 18,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "A piece of tin is in the form of a rectangle having length 12 cm and width 8 cm. This is used to construct a closed cube. The side of the cube is : ,",
+   "options": {
+    "a": "2 cm",
+    "b": "3 cm",
+    "c": ") 4 em (dq) 6 cm"
+   },
+   "notes": []
+  },
+  {
+   "n": 40,
+   "page": 18,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Ina question paper there are five questions to be attempted and answer to cach question has two choices — True (T) or False (F). It is given that no two candidates have given the answers to the five questions in an identical sequence. For this to happen. the maximum number of candidates is :",
+   "options": {
+    "a": "10",
+    "b": "18",
+    "c": "26",
+    "d": "32 item that follows each passage. Your answers to re~] ony capitalism is harmful to free enterprise, sm, where rich and the influential are alleged various licences in return for payoffs to venal of the greatest dangers to growth of developing vhere crony capitalism creates oligarchies that ical corollary to the above passage ? - locating more finances for the current schemes onemic growth by other means and provide of the government and promoting the financial xing manufacturing sector than service sector (Contd.) a Passaj Climate adaptation may be rendered ineffec of other development concerns, For instance, a food security in the context of climate change ma to agricultural extension, crop diversification, integt information services. Some of these measures mi with economic development."
+   },
+   "notes": []
+  },
+  {
+   "n": 43,
+   "page": 20,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is the most logical and rational passage ?",
+   "options": {
+    "a": "It is difficult to pursue climate adaptat",
+    "b": "Improving food security is a far more",
+    "c": "Every developmental activity is direct",
+    "d": "Climate adaptation should be examines options Passa Understanding of the role of biodiversity ir making. The term biodiversity refers to the varie ecosystems in which they occur, Water and biodiver. eycle decides how biodiversity functions. In tur water. Every glass of water we drink has, at least and other organisms. Passing through these ecosyst The supply of water is a critical service that the 43, Which among the following is the most criti passage 7 Passa In the Jast decade, the banking sector has bee and products that mainly serve middle-class an need for a new agenda for the banking and non-t the common man."
+   },
+   "notes": []
+  },
+  {
+   "n": 44,
+   "page": 20,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following is the mess passage ?",
+   "options": {
+    "a": "Need for more automation and more fp",
+    "b": "Need for a radical restructuring of our",
+    "c": "Need to integrate banking and non-bar",
+    "d": "Need to promote financial inclusion af ——— re=2 ‘ive if policies are not designed in the context comprehensive strategy that seeks to improve y include a set of coordinated measures related ated water and pest management and agricultural ay have to do with climate changes and others iference that can be made from the above ion in the developing countries complex issue than climate adaptation y or indirectly linked to climate adaptation | in tandem with other economic development re-3 1 the hydrological cycle enables better policy- ty of plants, animals, microorganisms, and the sity are interdependent. In reality, the hydrological n, vegetation and soil drive the movement of in part, passed through fish, trees, bacteria, soil ems, it is cleansed and made fit for consumption. environment provides. cal inference that can be made from the above re to recycle water he existence of living organisms ntinuously interact among themselves _ into existence without hydrological cycle ge-4 n restructured with a high degree of automation 1 upper middle-class society. Today there is a anking financial services that does not exclude age that is essentially implied in the above roducts of banks entire public finance system king institutions (Contd.) Passaj Safe and sustainable sanitation in slums has terms of their health, safety, privacy and dignity. | schemes and policies on urban sanitation. The fac only goes to show that not enough has been done the use of dry latrines. A more sustained and rig the right to sanitation on a very large noms Th manual scavenging."
+   },
+   "notes": []
+  },
+  {
+   "n": 45,
+   "page": 22,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the above passage, consic 1. Urban sanitation problems can be fully only 2. There is a need to promote greater awan Which of the statements given above is/are",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both | and 2",
+    "d": ".Neither | nor 2 Passa: To understand the nature and quantity of € attend to his character. As nature created him fo intended, In all cases she made his natural wants is capable, without the aid of society, of supplyin every individual, impel the whole of them into |"
+   },
+   "notes": []
+  },
+  {
+   "n": 46,
+   "page": 22,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which among the following is the most lo; from the above passage 7?",
+   "options": {
+    "a": "Nature has created a great diversity in",
+    "b": "Any given human society is always sh",
+    "c": "Social life is a specific characteristic «",
+    "d": "Diverse natural wants forced man tow . Passa The nature of the legal imperatives in any g that state encounters, and that these, in their turn which economic power is distributed in the soc’"
+   },
+   "notes": []
+  },
+  {
+   "n": 47,
+   "page": 22,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The statement refers: to :",
+   "options": {
+    "a": "the antithesis of Politics and Econom»",
+    "b": "the interrelationship of Politics and Ec",
+    "c": "the predominance of Economics over |",
+    "d": "the predominance of Politics over Eco 7 ————— ae re-3 immeasurable benefits to women and girls in However, women do not feature in most of the t that even now the manual scavenging exists, : to promote pour-flush toilets and discontinue orous campaign needs to be launched towards is should primarily focus on the abolition of ler the following statements : solved by the abolition of manual scavenging sness on safe sanitation practices in urban areas correct? ze~th jovernment proper for man, it is necessary to r social life, she fitted him for the station she greater than his individual powers. No one man 2@ his own wants; and those wants, acting upon sactety. tical and rational inference that can be made human society ort of its wants yf man ards social system ge-7 iven state corresponds to the effective demands . depend, in a general way, upon the manner in lety which the state controls. ne nomics Politics nomics | (Contd). Passag ~ About 15 per cent of global greenhouse ga This includes nitrous oxide from fertilizers; metha storage; and carbon dioxide (CO,) from burning | soil management practices, savannah burning and change account for another 17 per cent of greenh which come from tropical deforestation, The re: tropical peatland. About the same amount of carbe in the Amazon rainforest."
+   },
+   "notes": []
+  },
+  {
+   "n": 48,
+   "page": 24,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which among the following is the most fog from the above passage ’",
+   "options": {
+    "a": "Organic farming should immediately agricultural practices all over the world",
+    "b": "It is imperative for us to modify our | change",
+    "c": "There are no technological solutions to",
+    "d": "Tropical areas are the chief sites of ca"
+   },
+   "notes": []
+  },
+  {
+   "n": 49,
+   "page": 24,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "A person climbs‘a hill in a straight path from point ‘OQ’ on the ground in the direction of north-east and reaches a point ‘A’ after travelling a distance of 5 km. Then, from the point ‘A’ he moves to point “B* in the direction of north-west. Let the distance AB be 12 km. Now, how far is the person away from the starting point ‘O° ?",
+   "options": {
+    "a": "7 km",
+    "b": "13 km",
+    "c": "17 km",
+    "d": "11 km"
+   },
+   "notes": []
+  },
+  {
+   "n": 50,
+   "page": 24,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "An agricultural field is in the form of a rectangle having length X, meters and breadth X, meters (X, and X, are variable). lf X, + X, = 40 meters, then the area of the agricultural field will not exceed which one of the following values ?",
+   "options": {
+    "a": "400 sq m",
+    "b": "300 sqm",
+    "c": "200 sq m",
+    "d": "80 sq m e-8 5 emissions come from agricultural practices. ne from livestock, rice production, and manure yiomass, but this excludes CO, emissions from deforestation. Forestry, land use, and land-use use gas emissions each year, three quarters of mainder is largely from draining and burning yn is stored in the world’s peatlands as is stored ical and rational inference that can be made replace mechanised and chemical dependant | and use practices in order to mitigate climate the problem of greenhouse gas emissions ‘bon sequestration"
+   },
+   "notes": []
+  },
+  {
+   "n": 51,
+   "page": 24,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The sum of the ages of 5 members comprising a family, 3 years ago was 80 years. The average age of the family today is the same as it was 3 years ago, because of an addition of a baby during the intervening period. How old is the baby ?",
+   "options": {
+    "a": "6 months",
+    "b": "1 year",
+    "c": "2 years",
+    "d": "2 years and 6 months"
+   },
+   "notes": []
+  },
+  {
+   "n": 52,
+   "page": 24,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The total emoluments of two persons are the same, but one gets allowances to the extent of 65% of his basic pay and the other gets allowances to the extent of 80% of his basic pay. The ratio of the basic pay of the former to the basic pay of the latter is :",
+   "options": {
+    "a": "16:13",
+    "b": "5:4 fe) 725",
+    "c": "12:11"
+   },
+   "notes": []
+  },
+  {
+   "n": 53,
+   "page": 24,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "A person is standing on the first step from the bottom of a ladder. If he has to climb 4 more steps to reach exactly the middle step, how many steps does the ladder have ?",
+   "options": {
+    "a": "8",
+    "b": "9",
+    "c": "10",
+    "d": "11 | (Contd.) Direction for the following 3 (three) items: C three items that follow. When three friends A, B and C met, it was f of a different colour. In random order, the garmer are: blue, white and black. Their surnames in r Further, we know that : 1. neither B nor Ribeiro wore a white sw 2. Cworeatie 3, Singh's garment was not white 4. Kumar does not wear a jacket 5. Ribeiro does not like to wear the black 6. Each of the friends wore only one oute"
+   },
+   "notes": []
+  },
+  {
+   "n": 54,
+   "page": 26,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is C's surname ?",
+   "options": {
+    "a": "Ribeiro",
+    "b": "Kumar",
+    "c": "Singh",
+    "d": "Cannot be determined"
+   },
+   "notes": []
+  },
+  {
+   "n": 55,
+   "page": 26,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is the colour of the tie ?",
+   "options": {
+    "a": "Black",
+    "b": "Blue",
+    "c": "White {(d) 35m 26 onsider the given information and answer the ound that each of them wore an outer garment its are: jacket, sweater and tie; and the colours andom order are: Ribeiro, Kumar and Singh. eater colour r garment of only one colour 356. Who wore the sweater 7 | fa) A",
+    "d": "Cannot be determined, 57, AB isa vertical trunk of a huge tree with A being the point where the base of the trunk touches the ground. Dwe to a cyclone, the trunk has been broken at C which is at a height of 12 meters, broken part is partially attached to the vertical portion of the trunk at C. If the end of the broken part B touches the ground at D which is at a distance of 5 meters from A, then the _ original height of the trunk is: 38. A person walks 12 km due north, then 15 km due east, after that 19 km due west and then 15 km due south. How far is he from the starting point ?",
+    "e": "37 km"
+   },
+   "notes": []
+  },
+  {
+   "n": 59,
+   "page": 26,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "A cube has all its faces painted with ~ different colours. It is cut into smaller cubes of equal sizes such that the side of the small cube is one-fourth the big cube. ~ The number of small cubes with only one of the sides painted is : fa) 32",
+   "options": {
+    "a": "24",
+    "b": "16",
+    "c": "8 (Contd.)"
+   },
+   "notes": []
+  },
+  {
+   "n": 60,
+   "page": 28,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Ram and Shyam work on a job together for four days and complete 60% of it. Ram takes leave then and Shyam works for eight more days to complete the job. How long would Ram take to complete the entire job alone ?",
+   "options": {
+    "a": "6 days",
+    "b": "8 days",
+    "c": "10 days",
+    "d": "11 days"
+   },
+   "notes": []
+  },
+  {
+   "n": 61,
+   "page": 28,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "A military code writes SYSTEM as SYSMET and NEARER as AENRER, Using the same code, FRACTION can be written as : '",
+   "options": {
+    "a": "CARFTION:",
+    "b": "FRACNOIT",
+    "c": "NOITCARF",
+    "d": "CARFNOIT Directions for the following 8 (eight) items : Re items that follow each passage. Your answers to only. . Passag As we-look to 2050, when we will need to | which diet is best has taken on new urgency. The will have dramatic ramifications for the planet. Si dairy, a way of eating that is on the rise throughou on the world’s resources than one that revolves arow"
+   },
+   "notes": []
+  },
+  {
+   "n": 64,
+   "page": 28,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is the critical message conveyed by tl",
+   "options": {
+    "a": "Our increasing demand for foods source —-— “natural resources",
+    "b": "Diets based on grains, nuts, fruits and vex countries",
+    "c": "Human beings change their food habits cOMCeMs",
+    "d": "From a global perspective, we still do 1 z 62. If R and & are different integers both divisible by 5, then which of the following is not necessarily true ? 63. How many numbers are there between 100 and 300 which either begin with or end with 2 ?.. fa) 110 ad the following five passages and answer the these items should be based on the passages e-] : feed two billion more people, the question of foods we choose to eat in the coming decades mply put, a diet that revolves around meat and t the developing world, will take a greater toll nd unrefined grains, nuts, fruits and vegetables. 1¢ above passage ? -d from animals puts a greater burden on our retables are best suited for health in developing from time to time irrespective of the health 1ot know which type of diet is best for us (Contd.) Passag All humans digest mother’s milk as infant: 10,000 years ago, children once weaned no lon; stopped making the enzyme lactase, which break After humans began herding cattle, it became tre lactose tolerance evolved independently among c Africa. Groups not dependant on cattle, such as th",
+    "e": "112"
+   },
+   "notes": []
+  },
+  {
+   "n": 65,
+   "page": 30,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which among the following is the most fog above passage ?",
+   "options": {
+    "a": "About 10,000 years ago, the domesticati world",
+    "b": ". A permanent change in the food habit: change in 1ts members",
+    "c": "Lactose tolerant people only are capable",
+    "d": "People who are not lactose tolerant cam Passag “The conceptual difficulties in National Inco: industrialised countries are particularly serious be underdeveloped countries is produced without pa"
+   },
+   "notes": []
+  },
+  {
+   "n": 66,
+   "page": 30,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the above statement, the author implies th",
+   "options": {
+    "a": "the entire national output produced and through commercial channels",
+    "b": "the existence of a non-commercialized renders the national income comparison",
+    "c": "no part of national output should be pro commercial channels",
+    "d": "a part of the national output being proc commercial channels is a sign of under 30 . e-2 ;, but until cattle began being domesticated zer needed to digest milk. As a result, they s down the sugar lactose into simple sugars. mendously advantageous to digest milk, and attle herders in Europe, the middle East and e Chinese and Thai, remain lactose intolerant. ical assumption that can be made from the on of animals took place in some parts of the | of a community can bring about a genetic - of getting simple sugars in their bodies not digest any dairy product e-3 me comparisons between underdeveloped and cause a part of the national output in various ssing through the commercial channels.” lat : consumed in industrialized countries passes sector in different underdeveloped countries s over countries difficult =~ duced and consumed without passing through uced and consumed without passing through Jevelopment (Contd.) Neen ee eee Passag An increase in human-made carbon dioxide ir between plants and microorganisms that would w the planet — soil. In a study, it was found that the s present in all plants and Earth’s atmosphere com people add more carbon dioxide to the atmosphe growth. Although a greenhouse gas and a polluta As trees and other vegetation flourish in a carbon microbial activity in soil that may in tum accele release into the atmosphere as carbon dioxide."
+   },
+   "notes": []
+  },
+  {
+   "n": 67,
+   "page": 32,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which among the following is the most log:",
+   "options": {
+    "a": "Carbon dioxide is essential for the surv",
+    "b": "Humans are solely responsible for the r",
+    "c": "Mieroorganisms and soil carbon are mai",
+    "d": "Increasing green cover could trigger the Passag Historically, the biggest challenge to world ag demand for and supply of food. At the level of in can be a critical policy issue for a closed econor its domestic agriculture is not growing sufficiently basis; it is not so much and not always, of a constr has adequate exchange surpluses to buy food abre balance is always an inescapable prerequisite for global availability of adequate supply does not ne move from countries of surplus to countries of def uneven distribution of hunger, starvation, under- o owes itself to the presence of empty-pocket hun underdeveloped economies. Inasmuch as ‘a two- basic human existence, the issue of worldwide su recent times, both because the quantum and the co changes, and because, in recent years, the capabilities chain of food supplies have come under strain. Foc price-affordability by the poor in the developing global thinking and global solutions."
+   },
+   "notes": []
+  },
+  {
+   "n": 68,
+   "page": 32,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "According to the above passage, which of th the world food security problem ? 1, Setting up more agro-based industries 2. Improving the price affordability by the 3. Regulating the conditions of marketing 4. Providing food subsidy to one and all Select the correct answer using the code giv",
+   "options": {
+    "a": "1 and ? only",
+    "b": "2 and 3 only",
+    "c": "1, 3 and 4 only (dj) 1,2, 3 and 4 32 a e-4 1 the atmosphere could initiate a chain reaction nsettle one of the largest carbon reservoirs on oil, which contains twice.the amount of carbon ibined, could become increasingly volatile as te. This is largely because of increased plant nt, carbon dioxide also supports plant growth. dioxide-rich future, their roots could stimulate rate the decomposition of soil carbon and its ical corollary to the above passage 7 ival of microorganisms and plants elease of carbon dioxide into the atmosphere nly responsible for the increased plant growth release of carbon trapped in soil e-5 riculture has been to achieve a balance between jividual countries, the demand-supply balance 1y, especially if it is a populous economy and enough to ensure food supplies, on an enduring aint for an open, and growing economy, which ad. For the world as a whole, supply-demand warding off hunger and starvation, However, cessarily mean that food would automatically icit if the latter lack in purchasing power. The r malnourishment, ete., at the world-level, thus gry mouths, overwhelmingly confined to the square meal’ is of elemental significance to pply of food has been gaining significance, in mposition of demand has been undergoing big of individual countries to generate uninterrupted id production, marketing and prices, especially world, have become global issues that need ¢ following are the fundamental solutions for en below: (Contd. )"
+   },
+   "notes": []
+  },
+  {
+   "n": 69,
+   "page": 34,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "According to the above passage, the biggest challenge to world agriculture is :",
+   "options": {
+    "a": "to find sufficient land for agriculture and to expand food processing industries",
+    "b": "to eradicate hunger in underdeveloped countries",
+    "c": ") to achieve a balance between the production of food and non-food items",
+    "d": "to achieve a balance between demand for and supply of food"
+   },
+   "notes": []
+  },
+  {
+   "n": 70,
+   "page": 34,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "According to the above passage, which of the following helps‘help in reducing hunger and starvation in the developing economies ? i. Balancing demand and supply of food 2. Increasing imports of food 3. Increasing purchasing power of the poor 4. Changing the food consumption patterns and practices Select the correct answer using the code given below : fa) 1! only ‘",
+   "options": {
+    "a": "2, 3 and 4 only",
+    "b": "1 and 3 only",
+    "c": "1, 2,.3 and 4"
+   },
+   "notes": []
+  },
+  {
+   "n": 71,
+   "page": 34,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The issue of worldwide supply of food has gained importance mainly because of : 1. overgrowth of the population worldwide 2, sharp decline in the area of food production soa 3, limitation in the capabilities for sustained supply of food Select the correct answer using the code given below :",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "3 only —",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3 ——————=——"
+   },
+   "notes": []
+  },
+  {
+   "n": 72,
+   "page": 34,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Four-digit numbers are to be formed using * the digits 1, 2, 3 and 4; and none of these four digits are repeated in any manner. Further, . | . 2. Dand 3 are not to immediately follow each other 2. 1 is not to be immediately followed by 3 3, 4.is not to appear at the last place 4. 1 is not to appear at the first place ' How many different numbers can be formed ?",
+   "options": {
+    "a": ", 6",
+    "b": "8",
+    "c": "9",
+    "d": "None of the above"
+   },
+   "notes": []
+  },
+  {
+   "n": 73,
+   "page": 34,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "A cylindrical overhead tank of radius 2 m and height 7 m is to be filled from an underground tank of size 5.5 m «4m «6m, How much portion of the underground tank is still filled with water after filling the overhead tank completely ?",
+   "options": {
+    "a": "13",
+    "b": "12",
+    "c": "1/4",
+    "d": "1/6"
+   },
+   "notes": []
+  },
+  {
+   "n": 74,
+   "page": 34,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Inaclass of 60 students, where the number ___of girls is twice that of boys, Kamal, _a_. boy, ranked seventeenth from the top. If there are 9 girls ahead of. Kamal, the number of boys in rank after him is :",
+   "options": {
+    "a": "13 *",
+    "b": "12",
+    "c": "7 (dj 3 (Contd.) ea a a"
+   },
+   "notes": []
+  },
+  {
+   "n": 75,
+   "page": 36,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Aand B walk around a circular park. They start at 8 a.m. from the samie point in the, opposite directions. A and B walk at a speed of 2 rounds per hour and 3 rounds per hour 3 respectively, How many times shall they cross each other after 8.00 a.m. and before 9.30. a.m. ?",
+   "options": {
+    "a": "7",
+    "b": "6",
+    "c": "5",
+    "d": "8 76, W can do 25% of a work in 30 days, X can do 1/4 of the work in 10 days, Y can do 40% of the work in 40 days and Z can ~ do 1/3 of the work in 13 days. Who will ‘complete the work first ?"
+   },
+   "notes": []
+  },
+  {
+   "n": 77,
+   "page": 36,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The average monthly income of a person in a certain family of 5 is Rs. 10,000. What will be the average monthly income of a person in the same family if the income of one person increased by Rs. 1,20,000 per ice _- _-",
+   "options": {
+    "a": "Rs. 12,000",
+    "b": "Rs. 16,000",
+    "c": "Rs. 20,000",
+    "d": "Rs. 34,000 78,"
+   },
+   "notes": []
+  },
+  {
+   "n": 79,
+   "page": 36,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Around archery target of diameter 1 m is marked with four scoring regions from the centre outwards as red, blue, yellow and white. The radius of the red band is 0.20 m. The width of all the remaining bands is equal. If archers throw arrows towards the target, what is the probability that the arrows fall in the red region of = the archery target ’?",
+   "options": {
+    "a": "0.40",
+    "b": "0.20",
+    "c": "O16 |",
+    "d": "0.04"
+   },
+   "notes": []
+  },
+  {
+   "n": 80,
+   "page": 36,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "A person allows a 10% discount for cash payment from the marked price of a toy and still he makes a 10% gain. What is —— the cost price of the toy which is Marked” , Rs, 770°?",
+   "options": {
+    "a": "Rs. 610",
+    "b": "Rs, 620",
+    "c": "Rs. 630",
+    "d": "Rs. 640"
+   },
+   "notes": []
+  }
+ ],
+ "note": "OCR candidates only. Not a verified question bank: every flagged item needs a check against the page image."
+}

@@ -35,13 +35,22 @@ Writes <prefix>.json (candidate questions + issues) and <prefix>.md (readable re
 """
 import argparse, difflib, glob, json, os, re, sys
 
-QSTART = re.compile(r"^\s*([0-9OoIl|]{1,3})\s*[.)]\s*(\S.*)?$")
-OPT = re.compile(r"^\s*[\(\[\{]\s*([a-dA-D])\s*[\)\]\}]\s*(.*)$")
+QSTART = re.compile(r"^\s*[-\u2013\u2014\u00ac\u00a2|]?\s*([0-9OoIl|]{1,3})\s*[.)]\s*(\S.*)?$")
+OPT = re.compile(r"^\s*[\(\[\{]\s*([a-eA-E]{1,2})\s*[\)\]\}]\s*(.*)$")
 PAGE_RE = re.compile(r"page_(\d+)\.([A-Za-z0-9_]+)\.txt$")
 STATEMENT_MAX = 6  # numbers up to this are treated as sub-statements until option (a)
 
 
+# "14, What is ..." (comma misread for the full stop): accepted only for two-digit numbers followed by a capitalised word that is not
+# "and"/"or", so wrapped option lines such as "12, 13 and 14 only" are not mistaken for questions.
+QSTART_COMMA = re.compile(r"^\s*[-\u2013\u2014\u00ac\u00a2|]?\s*(\d{2,3})\s*,\s+((?!And\b|Or\b)[A-Z][a-z]{2,}.*)$")
+INLINE_OPT = re.compile(r"[\(\[\{]\s*([a-eA-E]{1,2})\s*[\)\]\}]")
+ROMAN_LIKE = re.compile(r"^[Il|]{2,}$")  # "II." / "Il." are Roman numerals of a statement, not question 11
+
+
 def norm_number(tok):
+    if ROMAN_LIKE.match(tok):
+        return None
     tok = tok.translate(str.maketrans({"O": "0", "o": "0", "I": "1", "l": "1", "|": "1"}))
     return int(tok) if tok.isdigit() else None
 
@@ -61,6 +70,8 @@ def parse_pass(lines, expected, max_jump=5):
     qs, cur, nxt, jumps, last_opt = {}, None, 1, [], None
     for page, line in lines:
         m = QSTART.match(line)
+        if not m:
+            m = QSTART_COMMA.match(line)
         if m and not OPT.match(line):
             n = norm_number(m.group(1))
             if n is not None and nxt <= n <= min(expected, nxt + max_jump):
@@ -78,8 +89,19 @@ def parse_pass(lines, expected, max_jump=5):
             continue
         o = OPT.match(line)
         if o:
-            last_opt = o.group(1).lower()
-            cur["options"].setdefault(last_opt, o.group(2).strip())
+            # Options may share a line: "(a) Only one (b) Only two".  Split on every marker; assign letters in sequence because
+            # OCR confuses (d) with (a)/(da); a mismatch with the OCR'd letter is recorded in cur["notes"].
+            marks = list(INLINE_OPT.finditer(line))
+            for k, mk in enumerate(marks):
+                end = marks[k + 1].start() if k + 1 < len(marks) else len(line)
+                seq = "abcd"[len(cur["options"])] if len(cur["options"]) < 4 else None
+                ocr_letter = mk.group(1).lower()[0]
+                letter = seq if (seq and ocr_letter != seq and ocr_letter in "abcd") else ocr_letter
+                if seq and ocr_letter != seq and (ocr_letter == "a" or len(mk.group(1)) == 2):
+                    letter = seq
+                    cur.setdefault("notes", []).append(f"option_label_ocr_{mk.group(1)}_read_as_{seq}")
+                last_opt = letter
+                cur["options"].setdefault(letter, line[mk.end():end].strip())
         elif line.strip():
             if last_opt is not None:
                 # wrapped option text belongs to the option, not to the stem
@@ -143,6 +165,7 @@ def main():
             "found_in": sorted(v for v, _ in cands),
             "stem": " ".join(best["text"]).strip(),
             "options": dict(sorted(best["options"].items())),
+            "notes": best.get("notes", []),
         }
 
     manual = set()

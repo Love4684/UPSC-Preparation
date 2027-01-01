@@ -1,0 +1,2081 @@
+{
+ "source_pdf": "Previous Year Question Papers/Civil Services Examination, 2016/Preliminary/general-studies-paper-i-19.pdf",
+ "expected": 100,
+ "found": 91,
+ "per_pass_found": {
+  "psm4": 88,
+  "psm6": 88
+ },
+ "manual_corrections": [],
+ "missing": [
+  8,
+  33,
+  37,
+  38,
+  50,
+  51,
+  53,
+  58,
+  74
+ ],
+ "issue_counts": {
+  "missing": 9,
+  "options": 89,
+  "short_text": 0,
+  "duplicate": 0,
+  "pass_disagreement": 0,
+  "single_pass": 6
+ },
+ "passed": false,
+ "issues": [
+  {
+   "n": 8,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 33,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 37,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 38,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 50,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 51,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 53,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 58,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 74,
+   "kind": "missing",
+   "detail": "question number not found in any pass"
+  },
+  {
+   "n": 1,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 3
+  },
+  {
+   "n": 2,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 3
+  },
+  {
+   "n": 3,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 3
+  },
+  {
+   "n": 4,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 3
+  },
+  {
+   "n": 4,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 3
+  },
+  {
+   "n": 5,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 3
+  },
+  {
+   "n": 6,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 5
+  },
+  {
+   "n": 7,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 5
+  },
+  {
+   "n": 9,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 5
+  },
+  {
+   "n": 10,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 5
+  },
+  {
+   "n": 11,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 5
+  },
+  {
+   "n": 12,
+   "kind": "options",
+   "detail": "missing option(s) ['a', 'b', 'c', 'd']",
+   "page": 7
+  },
+  {
+   "n": 13,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 7
+  },
+  {
+   "n": 14,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 7
+  },
+  {
+   "n": 15,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 7
+  },
+  {
+   "n": 16,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 7
+  },
+  {
+   "n": 17,
+   "kind": "options",
+   "detail": "missing option(s) ['a', 'b', 'c', 'd']",
+   "page": 9
+  },
+  {
+   "n": 18,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 9
+  },
+  {
+   "n": 19,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 9
+  },
+  {
+   "n": 20,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 9
+  },
+  {
+   "n": 21,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 9
+  },
+  {
+   "n": 22,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 9
+  },
+  {
+   "n": 23,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 11
+  },
+  {
+   "n": 24,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 11
+  },
+  {
+   "n": 25,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 11
+  },
+  {
+   "n": 26,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 11
+  },
+  {
+   "n": 27,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 11
+  },
+  {
+   "n": 28,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 13
+  },
+  {
+   "n": 29,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 13
+  },
+  {
+   "n": 30,
+   "kind": "options",
+   "detail": "missing option(s) ['a', 'b', 'c', 'd']",
+   "page": 13
+  },
+  {
+   "n": 31,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 13
+  },
+  {
+   "n": 34,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 15
+  },
+  {
+   "n": 35,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 15
+  },
+  {
+   "n": 36,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 15
+  },
+  {
+   "n": 39,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 15
+  },
+  {
+   "n": 40,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 17
+  },
+  {
+   "n": 41,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 17
+  },
+  {
+   "n": 42,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 17
+  },
+  {
+   "n": 43,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 17
+  },
+  {
+   "n": 44,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 17
+  },
+  {
+   "n": 45,
+   "kind": "options",
+   "detail": "missing option(s) ['a', 'b', 'c', 'd']",
+   "page": 17
+  },
+  {
+   "n": 46,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 19
+  },
+  {
+   "n": 47,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 19
+  },
+  {
+   "n": 48,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 19
+  },
+  {
+   "n": 52,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 21
+  },
+  {
+   "n": 54,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 21
+  },
+  {
+   "n": 55,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 21
+  },
+  {
+   "n": 56,
+   "kind": "options",
+   "detail": "missing option(s) ['a', 'b', 'c', 'd']",
+   "page": 21
+  },
+  {
+   "n": 57,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 23
+  },
+  {
+   "n": 59,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 23
+  },
+  {
+   "n": 60,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 23
+  },
+  {
+   "n": 61,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 23
+  },
+  {
+   "n": 62,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 23
+  },
+  {
+   "n": 63,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 25
+  },
+  {
+   "n": 64,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 25
+  },
+  {
+   "n": 65,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 25
+  },
+  {
+   "n": 65,
+   "kind": "single_pass",
+   "detail": "seen only in psm6",
+   "page": 25
+  },
+  {
+   "n": 66,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 25
+  },
+  {
+   "n": 67,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 25
+  },
+  {
+   "n": 68,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 25
+  },
+  {
+   "n": 69,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 25
+  },
+  {
+   "n": 70,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 27
+  },
+  {
+   "n": 71,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 27
+  },
+  {
+   "n": 72,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 27
+  },
+  {
+   "n": 73,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 27
+  },
+  {
+   "n": 75,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 27
+  },
+  {
+   "n": 76,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 29
+  },
+  {
+   "n": 77,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 29
+  },
+  {
+   "n": 78,
+   "kind": "options",
+   "detail": "missing option(s) ['a', 'b', 'c', 'd']",
+   "page": 29
+  },
+  {
+   "n": 78,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 29
+  },
+  {
+   "n": 79,
+   "kind": "options",
+   "detail": "missing option(s) ['a', 'b', 'c', 'd']",
+   "page": 29
+  },
+  {
+   "n": 80,
+   "kind": "options",
+   "detail": "missing option(s) ['a', 'b', 'c', 'd']",
+   "page": 29
+  },
+  {
+   "n": 80,
+   "kind": "single_pass",
+   "detail": "seen only in psm6",
+   "page": 29
+  },
+  {
+   "n": 81,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 31
+  },
+  {
+   "n": 82,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 31
+  },
+  {
+   "n": 82,
+   "kind": "single_pass",
+   "detail": "seen only in psm6",
+   "page": 31
+  },
+  {
+   "n": 83,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 31
+  },
+  {
+   "n": 84,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 31
+  },
+  {
+   "n": 85,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 31
+  },
+  {
+   "n": 86,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 33
+  },
+  {
+   "n": 87,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 33
+  },
+  {
+   "n": 87,
+   "kind": "single_pass",
+   "detail": "seen only in psm4",
+   "page": 33
+  },
+  {
+   "n": 88,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 33
+  },
+  {
+   "n": 89,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 33
+  },
+  {
+   "n": 90,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 33
+  },
+  {
+   "n": 91,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 35
+  },
+  {
+   "n": 92,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 35
+  },
+  {
+   "n": 93,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 35
+  },
+  {
+   "n": 94,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 35
+  },
+  {
+   "n": 95,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 35
+  },
+  {
+   "n": 96,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 37
+  },
+  {
+   "n": 97,
+   "kind": "options",
+   "detail": "missing option(s) ['d']",
+   "page": 37
+  },
+  {
+   "n": 98,
+   "kind": "options",
+   "detail": "missing option(s) ['c', 'd']",
+   "page": 37
+  },
+  {
+   "n": 99,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 37
+  },
+  {
+   "n": 100,
+   "kind": "options",
+   "detail": "missing option(s) ['b', 'c', 'd']",
+   "page": 37
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "page": 3,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following statements is/are correct? 1. A Bill pending in the Lok Sabha lapses on its prorogation. 2. A Bill pending in the Rajya Sabha, which has not been passed by the Lok Sabha, shall not lapse on dissolution of the Lok Sabha. Select the correct answer using the code given below. fa) 1 only",
+   "options": {
+    "a": ") 2 only",
+    "b": ") Both 1 and 2 (dq) Neither 1 nor 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 2,
+   "page": 3,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following is/are the indicator/indicators used by IFPRI to compute the Global Hunger Index Report? 1, Undernourishment 2. Child stunting 3. Child mortality Select the correct answer using the code given below.",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only fc) 1, 2 and 3 fd) 1 and 3 only"
+   },
+   "notes": []
+  },
+  {
+   "n": 3,
+   "page": 3,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "There has been a persistent deficit budget year after year. Which action/actions of the following can—be—— taken by the Government to reduce the deficit? 1. Reducing revenue expenditure 2. Introducing new welfare schemes 3. Rationalizing subsidies 4. Reducing import duty : B-APM-P-CKB/65A | 2 Select the correct answer using the code piven below. fa} 1 only fb) 2 and 3 only fc) 1 and 3 only fd) 1, 2, 3 and 4 4. The establishment of ‘Payment Banks’ is being allowed in India to promote financial inclusion. Which of the , following statements isfarc correct in this context? . 1, Mobile telephone companies and supermarket chains that are owned and controlled,by residents ‘ are eligible to be promoters of Payment Banks, 2. Payment Banks can issue both credit cards and debit cards. 3. Payment Banks cannot undertake lending activities. ; Select the correct answer using the code given below. fa} 1 and 2 only",
+   "options": {
+    "a": "1 and 3 only fe} 2 only (dj) 1, 2 and 3 “a"
+   },
+   "notes": []
+  },
+  {
+   "n": 4,
+   "page": 3,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "The establishment of ‘Payment Banks’ is being allowed in India to promote financial inclusion. Which of the following statements isfarc correct in this context? . 1, Mobile telephone companies and supermarket chains that are owned and controlled,by residents ‘ are eligible to be promoters of Payment Banks, 2. Payment Banks can issue both credit cards and debit cards. 3. Payment Banks cannot undertake lending activities. Select the correct answer using the code given below. fa} 1 and 2 only",
+   "options": {
+    "a": "1 and 3 only ic} 2 only (dj) 1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 5,
+   "page": 3,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to ‘LiFi’, recently in the news, which of the following statements* is/are correct? 1. It uses light as the medium for high- , speed data transmission. 2. It is a wireless technology and is te wor several times faster than “WiFi. - Select the correct answer using the code “given below. \". | \\ fa) 1 only ‘ fb) 2 only~ -\"fe) Both 1 and 2",
+   "options": {
+    "a": "Neither 1 nor 2 ,"
+   },
+   "notes": []
+  },
+  {
+   "n": 6,
+   "page": 5,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The term ‘Intended Nationally Deter- mined Contnbutions’ is sometimes seen in the news in the context of",
+   "options": {
+    "a": "pledges made by the European counties to rehabilitate refugees from the war-affected Middle East fb} plan of action outlined by the countries of the world to combat climate change",
+    "b": "capital contributed by the member countnes in the establishment of ~ Asian Infrastructure Investment Bank",
+    "c": "plan of action outlined by the countries of .the world regarding Sustainable Development Goals"
+   },
+   "notes": []
+  },
+  {
+   "n": 7,
+   "page": 5,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following is a purpose of UDAY\", a scheme of the Government? fa) Providing technical and financial assistance to start-up  entre- preneurs in the field of renewable sources of encrgy : fb) Providing electricity to every houscheld in the country by 2018 fc) Replacing the coal-based power plants with natural gas, nuclear, solar, wind and tidal power plants over a period of time fd) Providing for financial turnaround and revival of power distribution companies ; §. With reference to IFC Masala Bonds’, f sometimes seen in the news, which of the statements given below is/are a correct? SS 1. The International Finance Corpora- tion, which offers these bonds, is an arm of the World Bank. 2. They are the rupee-denominated bonds and are a source of debt financing for the public and private sector. B-APM-P-CKB/65A 4 Select the correct answer using the code given below. fa) 1 only",
+   "options": {
+    "a": "2 only jc) Both 1 and 2 {@) Neither 1 nor 2 ."
+   },
+   "notes": []
+  },
+  {
+   "n": 9,
+   "page": 5,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Regarding the taxation systern of Krishna Deva, the ruler of Vijayanagar, consider the following statements : 1. The tax rate on land was fixed - depending on the quality of the land. 2. Private owners of workshops paid an industnes tax, Which of the statements given above is/are correct? . faf 1 only wal",
+   "options": {
+    "a": "2 only { fc} Both 1 and 2 fa) Neither 1 nor 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 10,
+   "page": 5,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which one of the following books of ancient India has the love story of the son of the founder of Sunga dynasty? ' fa) Swapnavasavadatta",
+   "options": {
+    "a": "Malavikagnimitra",
+    "b": "Meghadoota :",
+    "c": ") Ratnavali"
+   },
+   "notes": [
+    "option_label_ocr_ce_read_as_b"
+   ]
+  },
+  {
+   "n": 11,
+   "page": 5,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the context of which of the following ‘ —_——-do—you--sometimes—find the . terms ‘amber box, blue box and green box’ in the news? fa} WTO affairs",
+   "options": {
+    "a": "SAARC affairs ‘os * fe} UNFCCC affairs fd) India-EU negotiations on FTA"
+   },
+   "notes": []
+  },
+  {
+   "n": 12,
+   "page": 7,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following is/are included \" in the capital budget of the Government of India? 1. Expenditure on acquisition of | asscts like roads, buildings, machinery, ¢tc. 2. Loans received from foreign governments 3. Loans and advances granted to the States and Union Territories Select the correct answer using the code given below. fa) 1 only ib) 2 and 3 only fc} 1 and 3 only (dq) 1,2 and 3",
+   "options": {},
+   "notes": []
+  },
+  {
+   "n": 13,
+   "page": 7,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is/are the importance/importances of the United Nations Convention to _ Combat Desertification’? 1. Tt aims to promote effective action through innovative national programmes and supportive inter- national partnerships. 2. It has a special/particular focus on South Asia and North Africa regions, and its Secretariat - facilitates the allocation of major : _. portion of financial ‘resources to . these regions. 3. It is committed to bottom-up . approach, encouraging the partici- pation of local people in combating the desertification... —_ ~: Select the correct answer using the code given below, {aj 1 only",
+   "options": {
+    "a": "2 and 3 only : {c} 1 and 3 only | fd} 1, 2 and 3 ; B-APM-P-CKB/65A 6"
+   },
+   "notes": []
+  },
+  {
+   "n": 14,
+   "page": 7,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Recently, which one of the following eurrencics has been proposed to be added to the basket of IMF’s SDR? fal Rouble",
+   "options": {
+    "a": "Rand",
+    "b": "Indian Rupee . fa} Renminbi"
+   },
+   "notes": []
+  },
+  {
+   "n": 15,
+   "page": 7,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the International Monetary and Financial Committee (IMFC}, consider the following statements : 1. IMFC discusses matters of concern affecting the global cconomy, and . advises the International Monetary Fund (IMF) on the direction of its work, 2. The World Bank participates as observer in IMFC's meetings. Which of the statements given above is/are correct? (al 1 only ‘{b} -2-only ' fe} Both 1 and 2",
+   "options": {
+    "a": "Neither I nor 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 16,
+   "page": 7,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "‘Rashtriya Garima Abhiyaan’ is a national campaign to",
+   "options": {
+    "a": "rehabilitate the homeless and destitute persons and provide them 2m with suitable sources of livelihood ~",
+    "b": "release the sex workers from their , practice and provide them with : alternative sources of livelihood fc) eradicate the practice of manual scavenging and rehabilitate the manual scavengers (dj) release the bonded labourers from their bondage and rehabilitate them"
+   },
+   "notes": []
+  },
+  {
+   "n": 17,
+   "page": 9,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the cultural history of medieval India, consider the following statements : 1. Siddhas (Sittars} of Tamil region were monotheistic and condemned idolatry. 2. Lingayats of Kannada _ region questioned the theory of rebirth and rejected the caste hierarchy. Which of the statements given above is/are correct? fa) 1 only fb} 2 only fc} Both 1 and 2 ' fd) ‘Neither 1 nor 2",
+   "options": {},
+   "notes": []
+  },
+  {
+   "n": 18,
+   "page": 9,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following best describes the term ‘import cover’, sometimes seen in the news?.",
+   "options": {
+    "a": "itis the ratio of value of imports to the Gross Domestic Product of a country",
+    "b": "It is the total value of imports of a country in a year fc} It is the ratio between the value of exports and that of imports between two countries (dq) Tt is the mumber of months of imports that could be paid for by a country’s international reserves"
+   },
+   "notes": []
+  },
+  {
+   "n": 19,
+   "page": 9,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : Community sometimes in the affairs af mentioned in the news 1. Kurd : Bangladesh 2. Madhesi : Nepal . 3. Rohingva : Myanmar- -— - _ Which of the pairs given above is/are correctly matched? fa) 1 and 2 .",
+   "options": {
+    "a": "2 only . fc} 2 and 3 ‘ (@) 3 only B-APM-—P-CKB/65A a: '"
+   },
+   "notes": []
+  },
+  {
+   "n": 20,
+   "page": 9,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to ‘Organization for the Prohibition of Chemical Weapons (OPCW), consider the following statements ; l. It ts an orgamzation of European Union in working relation with NATO and WHO, 2. It monitors chemical industry ] to prevent new weapons from emerging. 3. %[t provides assistance and protection to States (Parties) against chemical weapons threats. ‘ Which of the statements given above is/are correct? ° fa} 1 only .",
+   "options": {
+    "a": "2 and 3 only fe) 1 and 3 only H ' fd} 1,2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 21,
+   "page": 9,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to ‘Pradhan Maniri Fasal Bima Yojana’, consider the following statements = 1. Under this scheme, farmers will have to pay a uniform premium of two percent for any crop they cultivate in any season of the year. _2. This scheme covers post-harvest ; losses arising out of cyclones and | unséasonal rains, Which of the statements given above is/are correct? fa) 1 only",
+   "options": {
+    "a": "2 only fc) Both 1 and 2 ; fd) Neither 1 nor 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 22,
+   "page": 9,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In which of the following regions of India : “are you most likely to come across the ‘Great Indian Hornbill’ in its natural habitat? fa} Sand deserts of northwest India ; {bj Higher Himalayas of Jammu and Kashmir",
+   "options": {
+    "a": "Salt marshes of western Gujarat . (dq) Western Ghats ;"
+   },
+   "notes": [
+    "option_label_ocr_ce_read_as_a"
+   ]
+  },
+  {
+   "n": 23,
+   "page": 11,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following are the key features of ‘National Ganga River Basin Authority (NGRBA)’? 1, River basin is the unit of planning and management. 2. It spearheads the river conser- vation efforts at the national level. 3. Ome of the Chief Ministers of the States through which the Ganga flows becomes the Chairman of NGRBA on rotation basis. Select the correct answer using the code given below, fa) 1 and 2 only",
+   "options": {
+    "a": "2 and 3 only fc} 1 and 3 only (dq) 1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 24,
+   "page": 11,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Why does the Government of India promote the use of ‘Neem-coated Urea’ : in apriculture?",
+   "options": {
+    "a": "Release of Neem oil in the soil increases nitrogen fixation by the — soil microorganisms",
+    "b": "Neem coating slows down the rate of dissolution of urea in the soil fc} Nitrous oxide, which is a greenhouse gas, is not at all released into atmosphere by crop ; fields (dq) It is a combination of a weedicide and a fertilizer for particular crops"
+   },
+   "notes": []
+  },
+  {
+   "n": 25,
+   "page": 11,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1. The Chief Secretary in a State is appointed by the Governor of that State. 2. The Chief Secretary in a State has a fixed tenure. re Which of the statements given above . is/are correct? ; fa) 1 only",
+   "options": {
+    "a": "2 only fc) Both | and 2 {dj} Neither 1 nor 2 B-APM-P-CKB/65A"
+   },
+   "notes": []
+  },
+  {
+   "n": 26,
+   "page": 11,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to ‘Stand Up India Scheme’, which of the following statements is/are correct? l, Its purpose is to promote enirepreneurship among SC/ST and women entrepreneurs. 2. It provides for refinance through SIDBI. Select the correct answer using the code given below, fa) 1 only ,",
+   "options": {
+    "a": "2 only : jc} Both 1 and 2 (aq) Neither 1 nor 2 s"
+   },
+   "notes": []
+  },
+  {
+   "n": 27,
+   "page": 11,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The FAQ accords the status of ‘Globally Important Agricultural Heritage System (GIAHS)]’ to traditional agricultural systems. What is the overall goal of this initiative? 1. To provide modern technology, training in modern farming methods and financial support to local communities of identified GIAHS so as to greatly enhance their agricultural productivity 2.' “To identify and safeguard eco-friendly traditional farm practices and their associated landscapes, agricultural biodiversity and knowledge systems of the local communities 3. To provide Geographical Indication status to all the varieties of apncultural produce im such identified GIAHS SS = = Select the correct answer using the code given below. fa) 1 and 3 only",
+   "options": {
+    "a": "2 only fc} 2 and 3 only (dq) 1, 2 and 3 0"
+   },
+   "notes": []
+  },
+  {
+   "n": 28,
+   "page": 13,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following is/are tributary / tributaries of Brahmaputra? 1. Dibang 2, Kameng 3.  Lohit Select the correct answer using the code piven below, fa} 1 only",
+   "options": {
+    "a": "2 and 3 only",
+    "b": "1 and 3 only (dq) 1,2 and3"
+   },
+   "notes": [
+    "option_label_ocr_ce_read_as_b"
+   ]
+  },
+  {
+   "n": 29,
+   "page": 13,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The term ‘Core Banking Solutions’ is sometimes seen in the news, Which of the following statements best describes / describe this term? - 1, It ts a networking of a bank's . branches which enables customers to operate their accounts from any branch of the bank on its network regardless of where they open their accounts. 2. It is an effort to increase RBI's control over commercial banks through computerization. 3. It is a detailed procedure by which a bank with huge non-performing assets is taken over by another bank. Select the correct answer using the code eee gyen bio, Oe",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only fc} 1 and 3 only (dq) 1, 2 and 3 G-APM-P-CKB/ 65A 12"
+   },
+   "notes": []
+  },
+  {
+   "n": 30,
+   "page": 13,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : Terms sometimes Their origin seen in the news 1. Annex-I Countries : Cartavena Protocol 2. Certified Emissions Reductions : Nagoya Protocol 3. Clean Development Mechanism >: Kyoto Protocol Which of the pairs given above is/are correctly matched? fa} 1 and 2 only {fb} 2 and 3 only fc} 3 only (dq) 1,2 and 3",
+   "options": {},
+   "notes": []
+  },
+  {
+   "n": 31,
+   "page": 13,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the context of the developments in Bioinformatics, the term ‘transcriptome’, sometimes seen in the news, refers to ' fa) arange of enzymes used in genome editing",
+   "options": {
+    "a": "the full range of mRNA molecules expressed by an organism fc) the description of the mechanism of gene expression (dq) a mechanism of genetic mutations ; : taking place in cells"
+   },
+   "notes": []
+  },
+  {
+   "n": 32,
+   "page": 13,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "‘Mission Indradhanush’ launched by the Government of India pertains to",
+   "options": {
+    "a": "immunization. of children _and_ Py pregnant women (",
+    "b": ") construction of smart cities across the country f fc) India’s own search for the F Earth-like planets in outer space ',",
+    "c": "New Educational Policy 33, ‘Which of the following best describes/ describe the aim of ‘Green India Mission’ of the Government of India? l. Incorporating environmental benefits and costs into the Union and State Budgets thereby implementing the ‘green accounting’ 2. Launching the second green revolution to enhance agricultural output so as to ensure food security to one and all in the future 3. Restoring and enhancing forest cover and responding to climate change by a combination of adaptation and mitigation measures select the correct answer using the code given below. ja) 1 only",
+    "d": "2 and 3 only je} 3 only fd) 1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 34,
+   "page": 15,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to pre-packaged items in India, it is mandatory to the manufacturer to put which of the following information on the main label, as per the Food Safety and Standards (Packaging and Labelling) Regulations, 20117 . 1. List of ingredients including additives 2. Nutrition information 2. Recommendations, if any, made by the medical profession about the possibility of any allergic reactions 4, Wegetarian/non-vegctarian Select the correct answer using the code given below. fa} 1, 2 and 3",
+   "options": {
+    "a": "2, 3 and 4 fc) 1, 2 and 4 (dj) 1 and 4 only B-APM-P-CKB/65A 1:"
+   },
+   "notes": []
+  },
+  {
+   "n": 35,
+   "page": 15,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "‘Project Loon’, sometimes seen in the news, is related to",
+   "options": {
+    "a": "waste management technology",
+    "b": "wireless communication technology",
+    "c": "solar power production technology fd) water conservation technclogy"
+   },
+   "notes": []
+  },
+  {
+   "n": 36,
+   "page": 15,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "‘Net metering’ is sometimes seen in the news in the context of promoting the fa) production and use of solar energy by the households/consumers (6) use of piped natural gas in the kitchens of households fc) installation of CNG kits in motor- cars (dq) installation of water meters in urban households 27. India’s ranking in the ‘Ease of Doing Business Index’ is sometimes seen in the news, Which of the following has declared that ranking? fa) Organization for Economic Cooperation and Development (OECD)",
+   "options": {
+    "a": "World Economic Forum fc) World Bank",
+    "b": "World Trade Organization (WTO) a6. Banjaras during the medieval period of Indian history were generaliy fa) apgriculturists",
+    "c": "warriors jc} weavers f@) traders ae rr a a,"
+   },
+   "notes": []
+  },
+  {
+   "n": 39,
+   "page": 15,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Who of the following had first deciphered | the edicts of Emperor Ashoka? fa) Georg Bihler",
+   "options": {
+    "a": "James Prinsep fe) Max Miller (dq) William Jones \\ ' 4"
+   },
+   "notes": []
+  },
+  {
+   "n": 40,
+   "page": 17,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the ‘Gram Nyayalaya Act’, which of the following statements is/are correct? i. As per the Act, Gram Nyayalayas can hear only civil cases and not criminal cases. 2. The Act allows local social activists as mediators/reconciliators. Sclect the correct answer Mae the code given below. fa} 1 only",
+   "options": {
+    "a": "2 only fe} Both 1 and 2",
+    "b": "Neither 1 nor 2"
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_b"
+   ]
+  },
+  {
+   "n": 41,
+   "page": 17,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the ‘Trans-Pacific Partnership’, consider the foliowing statements : 1. It is an agreement among all the Pacific Rim countries except China and Russia. 2. It is a strategic alliance for the purpose of maritime security only. Which of the statements given above is/are correct? 5",
+   "options": {
+    "a": "1 only (6) 2 only fc} Both 1 and 2",
+    "b": "Neither 1 nor 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 42,
+   "page": 17,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : The India-Afnica Summit 1. held in 2015 was the third such Sumit 2. Was actually initiated by j Jawaharlal Nehru in 1951 -— Which of the statements given above is/are correct? faj 1 only",
+   "options": {
+    "a": "2 only",
+    "b": "Both 1 and 2 fd) Neither 1 nor 2 B-APM-P-CKB/65A li ="
+   },
+   "notes": []
+  },
+  {
+   "n": 43,
+   "page": 17,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is/are the purpose/ purposes of the -~_ = ‘Marginal Cost of Funds based Lending Rate (MCLR}' announced by RBI? 1, These guidelines help improve the transparency in the methodology followed by banks for determining the interest rates on advances. 2. These guidelines help ensure i. availability of bank credit at interest rates which are fair to the borrowers as well as the banks. Select the correct answer using the code given below. . fa) 1 only",
+   "options": {
+    "a": "2 only i fc) Both | and 2 fd) Neither’ 1 nor 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 44,
+   "page": 17,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is/are unique about ‘Kharai camel’, a breed found in India? l. It is capable of swimming up to three kilometres in scawater. 2. It survives by grazing on manproves. 3. It lives in the wild and cannot be domesticated. Select the correct answer using the code given below.",
+   "options": {
+    "a": "1 and 2 only :",
+    "b": "3 only fc} 1 and 3 only {dj 1,2 and3 :"
+   },
+   "notes": []
+  },
+  {
+   "n": 45,
+   "page": 17,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Recently, our scientists have discovered a new and distinct specics of banana . plant which attains a height of about: ' _ - 11] metres and has orange-coloured fruit pulp. In which part of India has it been discovered? . fa) Andaman Islands (bj Anaimalai Forests fc) Maikala Hills (dq) Tropical rain forests of northeast | .",
+   "options": {},
+   "notes": []
+  },
+  {
+   "n": 46,
+   "page": 19,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which onc of the following is the best description of ‘INS Astradharini’, that was in the news recently? fa) Amphibious wartare ship",
+   "options": {
+    "a": "Nuclear-powered submarine",
+    "b": "Torpedo launch and recovery vessel",
+    "c": "Nuclear-powered aircraft carrier"
+   },
+   "notes": [
+    "option_label_ocr_ce_read_as_b"
+   ]
+  },
+  {
+   "n": 47,
+   "page": 19,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is “Greased Lightning-10 (GL-10)’, recently in the news? fa} Electric plane tested by NASA",
+   "options": {
+    "a": "Solar-powered two-seater aircraft designed by Japan",
+    "b": "Space observatory launched by China (fd) Reusable rocket designed by ISRO"
+   },
+   "notes": []
+  },
+  {
+   "n": 48,
+   "page": 19,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to ‘Initiative for Nutri- tional Security through Intensive Millets Promotion’, which of the following statements is/are correct? 1, This initiative aims to demonstrate the improved production and post- harvest technologies, and to demonstrate value addition techniques, in an integrated manner, with cluster approach. 2. Poor, small, marginal and tribal farmers have larger stake in this 7 ehpempes® CTs Sas 3. An important objective of the scheme is to encourage farmers of commercial crops to shift to millet cultivation by offering them free kits of critical inputs of nutrients and microirrigation equipment. B-APM-P-CKB/65A lf = 2 ' Select the correct answer using the code Hg given below. | fa} 1 only",
+   "options": {
+    "a": "2 and 3 only fe) 1 and 2 only . ‘ {dq} 1, 2 and 3 ’"
+   },
+   "notes": []
+  },
+  {
+   "n": 49,
+   "page": 19,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The ‘Swadeshi’ and ‘Boycott’ were } adopted as methods of struggle for the first time during the ; | fa) agitation against the Partition of Bengal",
+   "options": {
+    "a": "Home Rule Movement",
+    "b": "Non-Cooperation Movement",
+    "c": "visit of the Simon Commission to India ‘50. With reference to the religious history of India, consider the following i statements : l. The concept of Bodhisattva is central to Hinayana sect of Buddhism. 2. Bodhisattva is a compassionate one on his way to enlightenment. 3. Bodhisattva delays achieving his own salvation to help all sentient ae beings on their path to it. Which of the statements given above P is/are correct? ee fa) 1 only fb) 2 and 3 only fc) 2 only (dq) 1,2 and 3 ! } | 61. ‘Doctors Without Borders {Medecins Sans Frontieres)’, often in the news, is . fa) a division of World Health Organization",
+    "d": "a non-governmental international Organization fc} an  inter-governmental apency sponsored by European Union (qj a specialized agency of the United Nations"
+   },
+   "notes": [
+    "option_label_ocr_ce_read_as_b"
+   ]
+  },
+  {
+   "n": 52,
+   "page": 21,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to an initiative called The Economics of Ecosystems and Biodiversity {TEEB)’, which of the following statements is/are correct? 1. It is an initiative hosted by UNEP, IMF and World Economic Forum. 2. [tis a global initiative that focuses on drawing attention to the cconomic benefits of biodiversity. 3. It presents an approach that can ! help decision-makers recognize, demonstrate and capture the value of ecosystems and biodiversity. select the correct answer using the code . given below. - fa) 1 and 2 only",
+   "options": {
+    "a": "3 only _ fe) 2 and 3 only {dq} 1,2 and 3 s3. With reference to ‘Red Sanders’, sometimes seen in the news, consider the following statements : 1. Itisa tree species found in a part of ' South India. 2. Itis one of the most important trees in the tropical rain forest arcas of south India. oo Shee: Which of the statements given above is/are correct? fa) 1 only t {bj} 2 only , fe} Both 1 and 2",
+    "b": "Neither 1 nor 2 B-APM-P-CKB/65A 2 ad = |"
+   },
+   "notes": [
+    "option_label_ocr_da_read_as_b"
+   ]
+  },
+  {
+   "n": 54,
+   "page": 21,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following statements is/are | correct? ‘ Proper design and effective implemen- tation of UN-REDD+ Programme can L significantly contribute to 1. protection of biodiversity i 2. resilience of forest ecosystems 3. poverty reduction Select the correct answer using the code : given below. | ; fa) 1 and 2 only ;",
+   "options": {
+    "a": "3 only fc} 2 and 3 only ‘ fd) 1,2 and 3 |"
+   },
+   "notes": []
+  },
+  {
+   "n": 55,
+   "page": 21,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is ‘Greenhouse Gas Protocol’? 7: fa} It is an international accounting tool for government and business leaders to understand, quantify and Manage greenhouse gas emissions",
+   "options": {
+    "a": "It is an initiative of the United Nations to offer financial incentives to developing countrics to reduce greenhouse gas emissions and to adopt eco-friendly technologies fe} It is an  inter-governmental agreement ratified by all the member countries of the United Nations to reduce greenhouse gas emissions to specified levels by the year 2022 fd) It is one of the multilateral REIDI+ initiatives hosted by the World Bank"
+   },
+   "notes": []
+  },
+  {
+   "n": 56,
+   "page": 21,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to ‘Financial Stability and Development Council’, consider the ~ following statements : eos 1. It is an organ of NITI Aayog. 2. It is headed by the Union Finance | Minister. _._%.__ Tt monitors macroprudential super-_ vision of the economy. - 2 | Which of the statements given above isjare correct? fa) 1 and 2 only - {6) 3 only (jc) 2 and 3 only (dq) 1, 2 and 3 ;'",
+   "options": {},
+   "notes": []
+  },
+  {
+   "n": 57,
+   "page": 23,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to ‘Agenda 21’, sometimes seen in the news, consider the following statements : 1. It is a global action plan for sustainable development. 2. It originated in the World Summit on Sustainable Development held . in Johannesburg in 2002. Which of the statements given above is/are correct? fa} 1 only ‘(b) 2 only",
+   "options": {
+    "a": "Both 1 and 2 (dj) Neither 1 nor 2 ‘58. Satya Shodhak Samaj organized (aj) a movement for upliftment of tribals in Bihar",
+    "b": "a  temple-entry movement in Gujarat fc} an  anti-caste movement in Maharashtra ja) a peasant movement in Punjab"
+   },
+   "notes": []
+  },
+  {
+   "n": 59,
+   "page": 23,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following statements is/are correct? Viruses can infect 1. bacteria 2. fungi 3. plants “Select the correct answer using the code given below.",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "3 only fc) 1 and 3 only (dq) 1, 2 and 3 B-APM-—P-CKB/65A 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 60,
+   "page": 23,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The term ‘Base Erosion and Profit Shifting’ is sometimes seen in the news in the context of",
+   "options": {
+    "a": "mining operation by multinational companies in resource-rich but backward areas",
+    "b": "curbing of the tax evasion by multinational companies . jc) exploitation of genetic resources. of a country by multinational companies",
+    "c": "lack of consideration of ; environmental costs in the planning and implementation of developmental projects Fi"
+   },
+   "notes": []
+  },
+  {
+   "n": 61,
+   "page": 23,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Recently, India’s first ‘National Investment and Manufacturing Zone’ was proposed to be set up in fa) Andhra Pradesh",
+   "options": {
+    "a": "Gujarat fc) Maharashtra fd) Uttar Pradesh"
+   },
+   "notes": []
+  },
+  {
+   "n": 62,
+   "page": 23,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is/are the purpose/purposes of ‘District Mineral Foundations’ in India? 1. Promoting mineral exploration activities in mineral-rich districts 2. Protecting the interests of the persons affected by mining operations : 3. Authorizing State ‘Governments to issuc licences for mineral exploration ; ‘Select the correct answer using the code x given below, fa) 1 and 2 only . fb) 2 only :",
+   "options": {
+    "a": "1 and 3 only (dq) 1, 2 and 3 Z : = ue"
+   },
+   "notes": []
+  },
+  {
+   "n": 63,
+   "page": 25,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "‘SWAYAM’, an initiative of the Government of India, aims at",
+   "options": {
+    "a": "promoting the Self Help Groups in rural areas",
+    "b": "providing financial and technical assistance to young = start-up entrepreneurs",
+    "c": ") promoting the education and health of adolescent girls (dj providing affordable and quality education to the citizens for free"
+   },
+   "notes": []
+  },
+  {
+   "n": 64,
+   "page": 25,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The Montague-Chelmsford Proposals were related to fa) social reforms",
+   "options": {
+    "a": "educational reforms",
+    "b": "reforms in police admimstration jd) constitutional reforms 6s. What is/are common to the two historical places known as Ajanta = and Mahabalipuram? 1. Both were built in the same period. 2. Both belong to the same religious denomination. 3. Both have rock-cut monuments. Select the correct answer using the code given below. ja) 1 and 2 only",
+    "c": "3 only fc} 1 and 3 only jd) None of the statements given above is correct"
+   },
+   "notes": []
+  },
+  {
+   "n": 65,
+   "page": 25,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm6"
+   ],
+   "stem": "What is/are common to the two historical places known as Ajanta = and Mahabalipuram? 1. Both were built in the same period. 2. Both belong to the same rehgious denomination. 3. Both have rock-cut monuments. . Select the correct answer using the code given below. ja) 1 and 2 only",
+   "options": {
+    "a": "3 only ‘ fc} 1 and 3 only jd) None of the statements given above is correct"
+   },
+   "notes": []
+  },
+  {
+   "n": 66,
+   "page": 25,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to ‘Bitcoins’, sometimes seen in the news, Which of the following statements is/are correct? 5 _ 1. Biteoins are tracked by the Central Banks of the countries. 2. Anyone with a Bitcoin address can send and receive Bitcoins from anyone else with a Bitcoin address. 3. Online payments can be sent without cither side knowing the identity of the other. B-APM-P-CKB/65A Ce ee eee ee | Select the correct answer using the code given below.",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "9 and 3 only fc} 3 only fd) .1, 2 and 3 ."
+   },
+   "notes": []
+  },
+  {
+   "n": 67,
+   "page": 25,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements ; 1. New Development Bank has been set up by APEC. 2. The headquarters of New Development Bank is in Shanghai. ; Which of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2 (dj) Neither 1 nor 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 68,
+   "page": 25,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "‘Gadgil Committee Report’ and ‘Kasturirangan Commitice Report’, . ‘sometimes scen in the news, are related to ja) constitutional reforms (bj) Ganga Action Plan",
+   "options": {
+    "a": "linking of rivers fd) protection of Western Ghats"
+   },
+   "notes": []
+  },
+  {
+   "n": 69,
+   "page": 25,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following : 1. Calcutta Unitarian Committee 2, ‘Tabernacle of New Dispensation 3. Indian Reform Association Keshab Chandra Sen is associated with the establishment of which of ‘the above? fa) 1 and 3 only",
+   "options": {
+    "a": ") 2 and 3 only",
+    "b": "3 only fd} 1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 70,
+   "page": 27,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following is not a member of ‘Gulf Cooperation Council’?",
+   "options": {
+    "a": "Iran",
+    "b": "Saudi Arabia jc) Oman",
+    "c": "Kuwait"
+   },
+   "notes": [
+    "option_label_ocr_ad_read_as_c"
+   ]
+  },
+  {
+   "n": 71,
+   "page": 27,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What is/are the purpose/purposes of Government’s ‘Sovereign Gold Bond Scheme’ and ‘Gold Monetization Scheme’? 1. To bring the idle gold lying with Indian households into the economy 9, To promote FDI in the gold and jewellery sector 3. To reduce India's dependence on gold imports Select the correct answer using the code given below. ja) 1 only",
+   "options": {
+    "a": "2 and 3 only fc} 1 and 3 only fd) 1,2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 72,
+   "page": 27,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "‘Belt and Road Initiative’ is sometimes mentioned in the news in the context of the affairs of = ——— ja) African Union",
+   "options": {
+    "a": "Brazil ‘",
+    "e": "European Union (dj China B-APM-P-CKB/65A 26"
+   },
+   "notes": []
+  },
+  {
+   "n": 73,
+   "page": 27,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Pradhan Mantri MUDRA Yojana is aimed at ja) bringing the small entrepreneurs | into formal financial system",
+   "options": {
+    "a": "providing loans to poor farmers for cultivating particular crops (jc) providing pensions to old and destitute persons (jd) funding the voluntary organizations involved in the promotion of . skill development and employment peneraton 74, In which of the following regions of India are shale gas resources found? 1. Cambay Basin 2. Cauvery Basin 3. Krishna-Godavari Basin Select the correct answer using the code given below. fa) 1 and 2 only",
+    "b": "3 only",
+    "c": "2 and 3 only (dq) 1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 75,
+   "page": 27,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "‘Global Financial Stability. Report’ is prepared by the i fa} European Central Bank -",
+   "options": {
+    "a": "International Monetary Fund (jc) International Bank for Reconstruction and Development",
+    "b": "Organization for Economic Cooperation and Development 6 i SS —"
+   },
+   "notes": [
+    "option_label_ocr_da_read_as_b"
+   ]
+  },
+  {
+   "n": 76,
+   "page": 29,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Regarding ‘Atal Pension Yojana’, which of the following statements is/are correct? l, It is a minimum == guaranteed pension scheme mainly targeted at unorganized sector workers. ; 2. Only one member of a family can join the scheme. 3. Same amount of pension is : guaranteed for the spouse for life after subscriber's death. Select the correct answer using the code given below. fa) 1 only",
+   "options": {
+    "a": "2 and 3 only fc} 1 and 3 only id) 1,2 and 3 ."
+   },
+   "notes": []
+  },
+  {
+   "n": 77,
+   "page": 29,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The term ‘Regional Comprehensive Economic Partnership’ often appears in the news in the context of the affairs of a group of countries known as",
+   "options": {
+    "a": "G20",
+    "b": "ASEAN ic} SCO {dj SAARC “FB. On which of the following can you find - the Bureau of Energy Efficiency Star Label? 1. Ceiling fans 2, Electric geysers 3. Tubular fluorescent lamps R-APM-P-CKB/65A 2 1 — Select the correct answer using the code given below, fa} 1 and 2 only",
+    "c": "3 only fc} 2 and 3 only fd) 1, 2 and 3 ‘"
+   },
+   "notes": []
+  },
+  {
+   "n": 78,
+   "page": 29,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "On which of the following can you find - the Bureau of Energy Efficiency Star Label? 1. Ceiling fans 2, Electric geysers 3. Tubular fluorescent lamps R-APM-P-CKB/65A ts",
+   "options": {},
+   "notes": []
+  },
+  {
+   "n": 79,
+   "page": 29,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "India is an important member of the ‘International Thermonuclear Experimental Reactor’. If this “wi experiment succeeds, what is the “ immediate advantage for India? fa) It can use thonum in place of uranium for power generation ‘ (fb) It can attain a global role in ' satellite navigation fc) It can drastically improve the efficiency of its fission reactors in power generation fd) It can build fusion reactors for power peneration",
+   "options": {},
+   "notes": []
+  },
+  {
+   "n": 80,
+   "page": 29,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm6"
+   ],
+   "stem": "In the context of the history of India, consider the following pairs : Term Descnption 1. Eripatti : Land, revenue from which was set apart for the main- tenance of the village tank 2. Taniyurs : Villages donated to a single Brahmin or a group of : Brahmins 3. Ghatikas : Collepes generally attached to the temples ‘, Which of the pairs given above is/are correctly matched? fa} J and 2 ib} 3 only fc) 2 and 3 fd) 1 and 3 i",
+   "options": {},
+   "notes": []
+  },
+  {
+   "n": 81,
+   "page": 31,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements - 1. The International Solar Alhance was launched at the United Nations Climate Change Conference in 2015. ® The Alliance’ includes all the member countries of the United Nations. Which of the statements piven above is/are correct? fa) 1 only",
+   "options": {
+    "a": "2 only fc} Both 1 and 2 fq) Neither 1 nor 2 $2. European Stability Mechanism’, sometimes seen in the news, is an",
+    "b": "agency created by EU to deal with . the impact of millions of refugees arriving from Middle East",
+    "c": "agency of EU that provides financial assistance to eurozone countries (jc) agency of EU to deal with ail the bilateral and multilateral apreements on trade jd) agency of EU to deal with the conflicts arising among the member countries =e ="
+   },
+   "notes": [
+    "option_label_ocr_a_read_as_b"
+   ]
+  },
+  {
+   "n": 82,
+   "page": 31,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm6"
+   ],
+   "stem": "‘European Stability Mechanism’, soinctimes seen in the news, is an",
+   "options": {
+    "a": "agency created by EU to deal with the impact of millions of refugees arriving from Middle East",
+    "b": "agency of EU that provides financial assistance to eurozone countries (jc) agency of EU to deal with ail the bilateral and multilateral apreements on trade jd) agency of EU to deal with the conflicts arising among the member countries"
+   },
+   "notes": []
+  },
+  {
+   "n": 83,
+   "page": 31,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Which of the following is/are the advantage/advantages of practising drip irrigation? 1. Reduction in weed 2. Reduction in soil salinity 3. Reduction in soil erosion B-APM-P-CKB/65A ———— at oP Select the correct answer using the code given below. fa) 1 and 2 only",
+   "options": {
+    "a": "3 only fc} 1 and 2 anly (dj None of the above is an advantage of practising drip irrigation"
+   },
+   "notes": []
+  },
+  {
+   "n": 84,
+   "page": 31,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Regarding ‘DigiLocker’, sometimes seen in the news, which of the following statements is/are correct? 5 1. Jt is a digital locker system offered by the Government under Digital ; India Programme. 2. It allows you to access your e-documents irrespective of your physical location, . Select the correct answer using the code given below. . fa) 1 only",
+   "options": {
+    "a": "2 only — fe) Beth 1 and 2 fd) Neither 1 nor 2 ="
+   },
+   "notes": []
+  },
+  {
+   "n": 85,
+   "page": 31,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Recently, linking of which of the following rivers was undertaken? “ i}",
+   "options": {
+    "a": "Cauvery and Tungabhadra",
+    "b": "Godavari and Krishna fe) Mahanadi and Sone {dq} Narmada and Tapt"
+   },
+   "notes": []
+  },
+  {
+   "n": 86,
+   "page": 33,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "In the cities of our country, which among the following atmospheric gases are normally considered in calculating the. value of Air Quality Index? 1. Carbon dioxide 2. Carbon monoxide 3. Nitrogen dioxide 4. Sulfur dioxide 5, Methane Select the correct answer using the code given below. ; . fa) 1, 2 and 3 only",
+   "options": {
+    "a": "2, 3 and 4 only fc) 1, 4 and 5 only (fd) 1, 2,3, 4 and 5 _ 87. With reference to ‘Astrosat’, the astronomical observatory launched by India, which of the following statements is/are correct? 1. Other than USA and Russia, India ; is the only country to have launched a similar observatory inte space. : 9. <Astrosat is a 2000 kg satellite placed in an orbit at 1650 km above the surface of the Earth. Select the correct answer using the code $$$ ——siven below. ——_——_—— —— ‘aj 1 only ib} 2 only",
+    "b": "Both 1 and 2 fd) Neither 1 nor 2 . B-APM-P-CKB/65A 3 }"
+   },
+   "notes": []
+  },
+  {
+   "n": 87,
+   "page": 33,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4"
+   ],
+   "stem": "With reference to ‘Astrosat’, the astronomical observatory launched by India, which of the following statements is/are correct? 1. Other than USA and Russia, India is the only country to have launched a similar observatory inte space. 9. <Astrosat is a 2000 kg satellite placed in an orbit at 1650 km above the surface of the Earth. Select the correct answer using the code ——_—_—_—_—_————iven below. ‘aj 1 only ib} 2 only",
+   "options": {
+    "a": "Both 1 and 2 ‘aj Neither 1 nor 2 B-APM-P-CKB/65A es ®"
+   },
+   "notes": []
+  },
+  {
+   "n": 88,
+   "page": 33,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the economic history of medieval India, the term ‘Araghatta’ refers to fa) bonded labour",
+   "options": {
+    "a": "land grants made to military officers",
+    "b": "waterwheel used in the irrigation of land",
+    "c": "wasteland converted to cultivated land"
+   },
+   "notes": []
+  },
+  {
+   "n": 89,
+   "page": 33,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the cultural history of India, the memorizing of chronicles, dynastic histories and epic tales was the profession of who of the following?",
+   "options": {
+    "a": "Shramana",
+    "b": "Parivraajaka fc) Agrahaarika -",
+    "c": "Maagadha"
+   },
+   "notes": []
+  },
+  {
+   "n": 90,
+   "page": 33,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Recently, for the first time in our country, which of the following States has ‘ declared a particular butterfly as ‘State Butterfly’? \\' : fa} Arunachal Pradesh- —— ee Pas",
+   "options": {
+    "a": "Himachal Pradesh",
+    "b": "Karnataka (dq) Maharashtra ) 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 91,
+   "page": 35,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : The Mangalyaan launched by ISRO 1. is also called the Mars Orbiter Mission 2. made India the second country to have a spacecraft orbit the Mars after USA 3. made India the. only country to be successful in making its spacecraft orbit the Mars in its very first ‘ attempt Which of the statements given above is/are correct? fa) 1 only",
+   "options": {
+    "a": "2 and 3 only {fc} 1 and 3 only",
+    "b": "1, 2 and 3"
+   },
+   "notes": []
+  },
+  {
+   "n": 92,
+   "page": 35,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "What was the main reason for the split in the Indian National Congress at Surat in 1907? fa) Introduction of communalism into Indian politics by Lord Minto",
+   "options": {
+    "a": "Extremists’ lack of faith in the capacity of the moderates to negotiate with the British Government fe} Foundation of Muslim League fd) Aurobindo Ghosh’s inability to be elected as the President of the Indian National Congress"
+   },
+   "notes": []
+  },
+  {
+   "n": 93,
+   "page": 35,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The plan of Sir Stafford Cripps envisaged that after the Second World War",
+   "options": {
+    "a": "India should be granted complete oe oe Independence (bj) India should be partitioned into two before granting independence fc} India should be made a republic - with the condition that she wall join the Commonwealth fd} India should be given Dominion status # B-APM-P-CKB/65A 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 94,
+   "page": 35,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following pairs : eg Famous place Region 1. Bodhgaya : Baghelkhand 2. Khajuraho : Bundelkhand 3. Shirdi :  Widarbha 4. Nasik (Nashik) : Malwa 3. Tirupati- : Rayalaseema i 4 Which of the pairs given above are correctly matched? ; fa} 1, 2 and 4 :",
+   "options": {
+    "a": "2, 3, 4 and 5 fc) 2 and 5 only * fd) 1, 3, 4 and 5"
+   },
+   "notes": []
+  },
+  {
+   "n": 95,
+   "page": 35,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "The Parliament of India acquires the power to legislate on any item in the State List in the national interest if a resolution to that effect is passed by the",
+   "options": {
+    "a": "Lok Sabha by a simple majority of its total membership",
+    "b": "‘Lok Sabha by a majority of not less than two-thirds of its total + . »« membership a - (c) Rajya Sabha by a simple majority of its total membership",
+    "c": "Rajya Sabha by a majority of not less than two-thirds of its members present and voting"
+   },
+   "notes": []
+  },
+  {
+   "n": 96,
+   "page": 37,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Recently, which of the following States has explored the possibility of constructing an artificial inland port to be connected to sea by a, long navigational channel?",
+   "options": {
+    "a": "Andhra Pradesh",
+    "b": "Chhattisgarh . (co) Kamataka",
+    "c": "Rajasthan"
+   },
+   "notes": []
+  },
+  {
+   "n": 97,
+   "page": 37,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "With reference to the Agreement at the : UNFCCC Meeting in Paris in 2015, which of the following statements is/are correct? ‘1. The Agreement was signed by all the member countries of the UN and it will go into effect in 2017. 2. The Agreement aims to hmuit the greenhouse gas emissions 80 that the rise in average global temperature by the end of this eentury does not exceed 2°C or even 1:5°C -above pre-industrial levels. 3. Developed countries acknowledged their historical responsibility in ; global warming and committed to donate $ 1000 billion a year from 2020 to help developing countries to cope with climate change. Select the correct answer using the code given below. _",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2 only:",
+    "c": "2 and 3 only f@) 1, 2 and 3 B-APM-P-CKB/65A a ' : eee"
+   },
+   "notes": []
+  },
+  {
+   "n": 98,
+   "page": 37,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements - 1. The Sustainable Development Goals were first proposed in 1972 by a global think tank called the ‘Club of Rome’. 2. The Sustainable Development Goals have to be achieved by 2030. Which of the statements given above is/are correct? (aj 1 only",
+   "options": {
+    "a": "2 only fc} Both 1 and 2",
+    "b": "Neither 1 nor 2"
+   },
+   "notes": []
+  },
+  {
+   "n": 99,
+   "page": 37,
+   "best_pass": "psm4",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "A recent movie titled The Man Who Knew Infinity is based on the biography of ja) 3S. Ramanujan",
+   "options": {
+    "a": "3S. Chandrasekhar jc) 5S. N. Bose fd) C. V. Raman"
+   },
+   "notes": []
+  },
+  {
+   "n": 100,
+   "page": 37,
+   "best_pass": "psm6",
+   "passes_disagree": false,
+   "found_in": [
+    "psm4",
+    "psm6"
+   ],
+   "stem": "Consider the following statements : 1, The minimum age prescribed for any person to be a member of Panchayat is 25 years. 2. A Panchayat reconstituted after _ premature dissolution continues only for the remainder period. Which of the statements given above . is/are correct? fa} 1 only",
+   "options": {
+    "a": "2 only : fc) Both 1 and 2 faq) Neither 1 nor 2 6"
+   },
+   "notes": []
+  }
+ ],
+ "note": "OCR candidates only. Not a verified question bank: every flagged item needs a check against the page image."
+}
