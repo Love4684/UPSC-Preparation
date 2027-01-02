@@ -21,8 +21,10 @@ import os
 import re
 import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "common"))
+import ocr_config as cfg  # noqa: E402
 
-DEFAULT_CACHE = Path(os.environ.get("PYQ_CACHE", r"C:\Users\Love.Kumar\AppData\Local\Temp\claude\s\258141872321\scratchpad\ocr_cache"))
+DEFAULT_CACHE = cfg.cache_dir()
 
 MARKS_ONLY = re.compile(r"^\d{1,2}(?:\.5|\u00bd)?$")
 QNUM = re.compile(r"^\(?(\d{1,2})\s*[.,)]\s*(.*)$")
@@ -419,6 +421,9 @@ def main(argv=None) -> int:
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--cache", type=Path, default=DEFAULT_CACHE)
     a = ap.parse_args(argv)
+    if not load_lines(a.cache, a.paper_id, "eng"):
+        print(f"error: no OCR line cache for {a.paper_id} under {a.cache}; run ocr_lines.py first", file=sys.stderr)
+        return 2
     recs = finish(extract(a.paper_id, a.pdf_rel, a.year, a.code, a.cache), a.paper_id, a.pdf_rel, a.year, a.code)
     problems = validate(recs, a.code)
     if problems:

@@ -23,15 +23,15 @@ from pathlib import Path
 
 import pymupdf
 from PIL import Image
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "common"))
+import ocr_config as cfg  # noqa: E402
 
-TESS = os.environ.get("TESSERACT", r"C:\Users\Love.Kumar\AppData\Local\Programs\Tesseract-OCR\tesseract.exe")
-TESSDATA = os.environ.get("TESSDATA_PREFIX", r"C:\Users\Love.Kumar\tessdata")
 SPLIT = 0.49
 INSTR_PAGE = re.compile(r"Penalty\s+for\s+wrong\s+answers|DO\s+NOT\s+OPEN\s+THIS\s+TEST\s+BOOKLET|ROUGH\s+WORK", re.I)
 
 
 def tess(img_path: Path, langs: str, psm: str) -> str:
-    r = subprocess.run([TESS, str(img_path), "stdout", "--tessdata-dir", TESSDATA, "-l", langs, "--psm", psm], capture_output=True, check=True)
+    r = subprocess.run([cfg.tesseract_cmd(), str(img_path), "stdout", *cfg.tessdata_args(), "-l", langs, "--psm", psm], capture_output=True, check=True)
     return r.stdout.decode("utf-8", "replace")
 
 
@@ -97,6 +97,12 @@ def main(argv=None) -> int:
     ap.add_argument("--psms", default="6,4")
     ap.add_argument("--pages", default=None, help="e.g. 1-10")
     a = ap.parse_args(argv)
+    try:
+        cfg.tesseract_cmd()
+        cfg.tessdata_args()
+    except cfg.ConfigError as e:
+        print(f"error: {e}", file=sys.stderr)
+        return 2
     a.work.mkdir(parents=True, exist_ok=True)
     n_pages = len(pymupdf.open(a.pdf))
     first, last = (1, n_pages)

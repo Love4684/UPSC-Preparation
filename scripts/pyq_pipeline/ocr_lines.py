@@ -22,10 +22,10 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import pymupdf
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "common"))
+import ocr_config as cfg  # noqa: E402
 
-TESS = os.environ.get("TESSERACT", r"C:\Users\Love.Kumar\AppData\Local\Programs\Tesseract-OCR\tesseract.exe")
-TESSDATA = os.environ.get("TESSDATA_PREFIX", r"C:\Users\Love.Kumar\tessdata")
-DEFAULT_CACHE = Path(os.environ.get("PYQ_CACHE", r"C:\Users\Love.Kumar\AppData\Local\Temp\claude\s\258141872321\scratchpad\ocr_cache"))
+DEFAULT_CACHE = cfg.cache_dir()
 DEV = re.compile(r"[\u0900-\u097F]")
 
 
@@ -70,7 +70,7 @@ def ocr_page(pdf: Path, n: int, outdir: Path, langs: str, psm: int, tag: str, dp
         doc[n - 1].get_pixmap(dpi=dpi, colorspace=pymupdf.csGRAY).save(str(png))
     env = dict(os.environ, OMP_THREAD_LIMIT="1")
     base = outdir / f"page_{n:03d}.{tag}"
-    r = subprocess.run([TESS, str(png), str(base), "--tessdata-dir", TESSDATA, "-l", langs, "--psm", str(psm), "tsv"],
+    r = subprocess.run([cfg.tesseract_cmd(), str(png), str(base), *cfg.tessdata_args(), "-l", langs, "--psm", str(psm), "tsv"],
                        capture_output=True, env=env)
     tsvf = Path(str(base) + ".tsv")
     if r.returncode != 0 or not tsvf.exists():
@@ -107,6 +107,12 @@ def main(argv=None) -> int:
     ap.add_argument("--cache", type=Path, default=DEFAULT_CACHE)
     ap.add_argument("--jobs", type=int, default=6)
     a = ap.parse_args(argv)
+    try:
+        cfg.tesseract_cmd()
+        cfg.tessdata_args()
+    except cfg.ConfigError as e:
+        print(f"error: {e}", file=sys.stderr)
+        return 2
     outdir = a.cache / a.paper_id
     outdir.mkdir(parents=True, exist_ok=True)
     total = len(pymupdf.open(str(a.pdf)))

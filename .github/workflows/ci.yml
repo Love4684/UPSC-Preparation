@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the no-downgrade check compares verification statuses with the base branch
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Unit tests (all suites; fails on failed, errored or empty suites)
+        run: python -X utf8 scripts/quality/run_all_tests.py
+      - name: Syllabus validator
+        run: python -X utf8 scripts/syllabus_tools/validate_syllabus.py
+      - name: Repository consistency (data, mapping, links, portability, trackers)
+        run: |
+          BASE="origin/${GITHUB_BASE_REF:-main}"
+          python -X utf8 scripts/quality/run_quality_checks.py --links --quiet --base-ref "$BASE"
+      - name: Trackers and Master Book (validate, lint, generated files current)
+        run: |
+          python -X utf8 scripts/tracker_tools/validate_trackers.py
+          python -X utf8 scripts/tracker_tools/build_trackers.py --check
+          python -X utf8 scripts/master_book_tools/lint_chapter.py
+          python -X utf8 scripts/master_book_tools/build_index.py --check
+      - name: Generated reports are current
+        run: |
+          python -X utf8 scripts/quality/paper_quality_report.py --check
+          python -X utf8 scripts/pyq_pipeline/subject_distribution.py --check

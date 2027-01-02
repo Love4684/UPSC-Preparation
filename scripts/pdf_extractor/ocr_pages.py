@@ -4,11 +4,16 @@
 Usage: python ocr_pages.py <pdf> <out_dir> <langs e.g. eng or hin+eng> [first_page last_page]
 Writes <out_dir>/page_NNN.png (300 dpi) and page_NNN.txt (1-based page numbers).
 """
-import os, subprocess, sys
+import os
+import subprocess
+import sys
+from pathlib import Path
+
 import pymupdf
 
-TESS = os.environ.get("TESSERACT", r"C:\Users\Love.Kumar\AppData\Local\Programs\Tesseract-OCR\tesseract.exe")
-TESSDATA = os.environ.get("TESSDATA_PREFIX", r"C:\Users\Love.Kumar\tessdata")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "common"))
+import ocr_config as cfg  # noqa: E402
+
 
 pdf, out, langs = sys.argv[1], sys.argv[2], sys.argv[3]
 os.makedirs(out, exist_ok=True)
@@ -20,6 +25,6 @@ for n in range(a, b + 1):
     base = os.path.join(out, f"page_{n:03d}")
     if not os.path.exists(base + ".txt"):
         doc[n - 1].get_pixmap(dpi=300, colorspace=pymupdf.csGRAY).save(png)
-        subprocess.run([TESS, png, base, "--tessdata-dir", TESSDATA, "-l", langs, "--psm", "4"],
+        subprocess.run([cfg.tesseract_cmd(), png, base, *cfg.tessdata_args(), "-l", langs, "--psm", "4"],
                        check=True, capture_output=True)
     print("done page", n, flush=True)
