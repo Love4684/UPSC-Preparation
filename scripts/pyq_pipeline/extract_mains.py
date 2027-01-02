@@ -421,16 +421,24 @@ def main(argv=None) -> int:
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--cache", type=Path, default=DEFAULT_CACHE)
     a = ap.parse_args(argv)
+    if a.code != "ESSAY" and a.code not in EXPECTED:
+        print(f"error: unknown paper code {a.code!r}", file=sys.stderr)
+        return 2
     if not load_lines(a.cache, a.paper_id, "eng"):
         print(f"error: no OCR line cache for {a.paper_id} under {a.cache}; run ocr_lines.py first", file=sys.stderr)
         return 2
     recs = finish(extract(a.paper_id, a.pdf_rel, a.year, a.code, a.cache), a.paper_id, a.pdf_rel, a.year, a.code)
+    if not recs:
+        print(f"error: {a.paper_id}: no question records extracted; nothing written", file=sys.stderr)
+        return 1
     problems = validate(recs, a.code)
     if problems:
         for r in recs:
             r["flags"].append("paper_level_validation_failed")  # numbering/marks of this paper could not be fully cross-checked
     a.out.parent.mkdir(parents=True, exist_ok=True)
-    a.out.write_text(json.dumps({"paper_id": a.paper_id, "problems": problems, "questions": recs}, ensure_ascii=False, indent=1), encoding="utf-8")
+    tmp = a.out.with_name(a.out.name + ".tmp")
+    tmp.write_text(json.dumps({"paper_id": a.paper_id, "problems": problems, "questions": recs}, ensure_ascii=False, indent=1), encoding="utf-8")
+    os.replace(tmp, a.out)  # never leaves a half-written output behind
     print(f"{a.paper_id}: {len(recs)} records; problems: {problems or 'none'}")
     return 0
 

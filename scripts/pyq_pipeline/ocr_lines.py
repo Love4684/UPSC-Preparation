@@ -13,6 +13,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -113,15 +114,56 @@ def main(argv=None) -> int:
     except cfg.ConfigError as e:
         print(f"error: {e}", file=sys.stderr)
         return 2
+    if not a.pdf.is_file():
+        print(f"error: PDF not found: {a.pdf}", file=sys.stderr)
+        return 1
+    try:
+        doc = pymupdf.open(str(a.pdf))
+        total = len(doc)
+        doc.close()
+    except Exception as e:  # noqa: BLE001 - a PDF that cannot be opened must fail the run with a clear message
+        print(f"error: cannot open {a.pdf}: {type(e).__name__}: {e}", file=sys.stderr)
+        return 1
+    if total == 0:
+        print(f"error: {a.pdf} has no pages", file=sys.stderr)
+        return 1
+    sha = hashlib.sha256(a.pdf.read_bytes()).hexdigest()
     outdir = a.cache / a.paper_id
+    side = outdir / "source.json"
+    if side.is_file():
+        try:
+            prev = json.loads(side.read_text(encoding="utf-8")).get("sha256")
+        except (OSError, ValueError):
+            prev = None
+        if prev != sha:
+            print(f"error: OCR cache {outdir} belongs to a different PDF (or its source.json is unreadable); delete it and re-run", file=sys.stderr)
+            return 1
     outdir.mkdir(parents=True, exist_ok=True)
-    total = len(pymupdf.open(str(a.pdf)))
     pages = page_range(a.pages, total)
+    if not pages:
+        print(f"error: --pages {a.pages!r} selects no page of a {total}-page PDF", file=sys.stderr)
+        return 2
     with ThreadPoolExecutor(a.jobs) as ex:
         res = list(ex.map(lambda n: ocr_page(a.pdf, n, outdir, a.langs, a.psm, a.tag), pages))
     bad = [r for r in res if r[1].startswith("error")]
-    print(f"{a.paper_id}: {len(res)} pages, {len(bad)} errors", *bad[:3])
-    return 1 if bad else 0
+    missing = [n for n, st in res if not st.startswith("error") and not (outdir / f"page_{n:03d}.{a.tag}.json").is_file()]
+    nlines = 0
+    for n, st in res:
+        f = outdir / f"page_{n:03d}.{a.tag}.json"
+        if f.is_file():
+            nlines += len(json.loads(f.read_text(encoding="utf-8")).get("lines", []))
+    print(f"{a.paper_id}: {len(res)} pages, {len(bad)} errors, {nlines} lines", *bad[:3])
+    if missing:
+        print(f"error: no OCR output for page(s) {missing}", file=sys.stderr)
+    if nlines == 0:
+        print(f"error: OCR produced no text for {a.paper_id}", file=sys.stderr)
+    if bad or missing or nlines == 0:
+        return 1
+    if not side.is_file():
+        reused = any(st == "cached" for _, st in res)
+        side.write_text(json.dumps({"paper_id": a.paper_id, "pdf": a.pdf.name, "sha256": sha, "pages": total,
+                                    "provenance": "adopted_existing_cache" if reused else "created_by_run"}, indent=1), encoding="utf-8")
+    return 0
 
 
 if __name__ == "__main__":
