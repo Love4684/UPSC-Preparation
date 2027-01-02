@@ -26,6 +26,6 @@ python -X utf8 scripts/quality/run_quality_checks.py --links --base-ref origin/m
 | `PYQ_CACHE` | OCR line cache | inside the work directory |
 
 ## Exit codes
-`run_corpus.py`: 0 all stages succeeded · 1 at least one stage failed (listed in the summary) · 2 bad arguments or input. `validate_prelims.py`: 0 pass · 1 content findings (treated as data by `run_corpus.py`) · 2 bad input. `run_quality_checks.py` and `compare_notices.py`: 0 ok · 1 findings/differences · 2 bad input.
+`run_corpus.py`: 0 all required stages succeeded · 1 a stage or validation failed · 2 invalid arguments/configuration · 3 required input or dependency unavailable · 4 internal runner error or unwritable report. Full contract, validation rules, report schema and troubleshooting: [docs/pyq/MAINS_PIPELINE.md](../docs/pyq/MAINS_PIPELINE.md). `mains_validation.py`: 0 no errors · 1 errors · 2 bad arguments · 3 audit unreadable. `run_quality_checks.py` and `compare_notices.py`: 0 ok · 1 findings/differences · 2 bad input. `validate_prelims.py`: 0 pass · 1 content findings (data, not a failed stage) · 2 bad input.
 
 `docs/pyq/OCR_PILOT_REPORT.md` is a historical record and still shows the pilot machine's original paths; the scripts no longer contain any personal path.

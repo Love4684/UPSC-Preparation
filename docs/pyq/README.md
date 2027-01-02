@@ -64,3 +64,4 @@ python -m unittest discover -s scripts/pyq_pipeline/tests
 - [extracted/qualifying/](extracted/qualifying/): page-level OCR of the 22 qualifying papers (not split into questions).
 - [analysis/subject_wise_distribution.md](analysis/subject_wise_distribution.md): Prelims subject-wise, Anthropology topic-wise, cross-paper mapping check.
 - Paper-wise counts: [docs/quality/PYQ_PAPER_QUALITY_REPORT.md](../quality/PYQ_PAPER_QUALITY_REPORT.md).
+- [MAINS_PIPELINE.md](MAINS_PIPELINE.md): running the Mains pipeline, exit codes, validation rules, run-report schema, troubleshooting.

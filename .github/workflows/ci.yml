@@ -34,6 +34,8 @@ jobs:
           python -X utf8 scripts/tracker_tools/build_trackers.py --check
           python -X utf8 scripts/master_book_tools/lint_chapter.py
           python -X utf8 scripts/master_book_tools/build_index.py --check
+      - name: Mains extracted data (records, IDs, metadata; PDFs are not in the repository so PDF checks are skipped)
+        run: python -X utf8 scripts/pyq_pipeline/mains_validation.py --no-pdf-checks
       - name: Generated reports are current
         run: |
           python -X utf8 scripts/quality/paper_quality_report.py --check
