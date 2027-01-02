@@ -68,3 +68,61 @@ class ExtractorTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CompareNoticesTests(unittest.TestCase):
+    def setUp(self):
+        import compare_notices  # noqa: F401  (scripts/syllabus_tools is on sys.path for this suite)
+
+    def doc(self, *clauses, notice="N"):
+        return {"notice": notice, "clauses": [{"id": i, "paper": "P", "text": t} for i, t in clauses]}
+
+    def test_identical_documents_have_no_differences(self):
+        import compare_notices as cn
+        a = self.doc(("A", "Indian  Polity\n and Governance"), ("B", "History"))
+        b = self.doc(("A", "Indian Polity and Governance"), ("B", "History"))
+        r = cn.compare(a, b)
+        self.assertEqual((r["added"], r["removed"], r["changed"]), ([], [], []))
+
+    def test_added_removed_and_changed_clauses(self):
+        import compare_notices as cn
+        old = self.doc(("A", "Indian Polity"), ("B", "History of India"), ("C", "Geography"))
+        new = self.doc(("A", "Indian Polity and Governance"), ("C", "Geography"), ("D", "Ethics"))
+        r = cn.compare(old, new)
+        self.assertEqual([x["id"] for x in r["added"]], ["D"])
+        self.assertEqual([x["id"] for x in r["removed"]], ["B"])
+        self.assertEqual([x["id"] for x in r["changed"]], ["A"])
+        self.assertIn("Governance", cn.render(r))
+
+    def test_cli_exit_codes(self):
+        import compare_notices as cn
+        import json
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as d:
+            same, other, bad = Path(d, "a.json"), Path(d, "b.json"), Path(d, "bad.json")
+            same.write_text(json.dumps(self.doc(("A", "x"))), encoding="utf-8")
+            other.write_text(json.dumps(self.doc(("A", "y"))), encoding="utf-8")
+            bad.write_text("{}", encoding="utf-8")
+            self.assertEqual(cn.main([str(same), str(same), "--out", str(Path(d, "r.md"))]), 0)
+            self.assertEqual(cn.main([str(same), str(other), "--out", str(Path(d, "r.md"))]), 1)
+            self.assertEqual(cn.main([str(same), str(bad)]), 2)
+            self.assertEqual(cn.main([str(same), str(Path(d, "missing.json"))]), 2)
+
+    def test_duplicate_ids_rejected(self):
+        import compare_notices as cn
+        import json
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d, "dup.json")
+            p.write_text(json.dumps(self.doc(("A", "x"), ("A", "y"))), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                cn.load(p)
+
+    def test_committed_official_file_compares_equal_to_itself(self):
+        import compare_notices as cn
+        from pathlib import Path
+        f = Path(__file__).resolve().parents[3] / "Syllabus/Official_Syllabus/official_clauses.json"
+        d = cn.load(f)
+        self.assertEqual(cn.compare(d, d)["changed"], [])

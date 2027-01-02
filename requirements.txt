@@ -1,0 +1,3 @@
+# Python packages used by the scripts (tests need only PyMuPDF and Pillow; OCR additionally needs the Tesseract program, see scripts/README.md)
+PyMuPDF>=1.24
+Pillow>=10.0

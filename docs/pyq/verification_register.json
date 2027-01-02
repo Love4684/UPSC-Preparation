@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "purpose": "Evidence register for verification claims. Record-level statuses in docs/pyq/extracted and docs/pyq/topic_mapping are NOT changed by anything in this file.",
+ "definitions": {
+  "ai_review": "an AI compared stored OCR text with the rendered page image; this is not human verification",
+  "owner_attestation": "a statement by the repository owner; it is recorded, not verified by the AI, and it carries no record-level evidence"
+ },
+ "owner_attestation": {
+  "id": "OWN-2027-01-02-01",
+  "recorded_on": "2027-01-02",
+  "source": "owner's instruction to the AI assistant in the working session",
+  "statement": "The repository owner confirms that existing work and corrections have been human-verified and must be treated as protected.",
+  "scope": "all content merged to upstream main up to commit 9d031a6 (PYQ extraction, corrections, mapping, syllabus work)",
+  "record_level_evidence": false,
+  "verifier_identity": null,
+  "verification_dates": null,
+  "effect_on_statuses": "none - no record status was changed; per-record fields remain ocr_unverified / ai_mapped_unverified because no record-level metadata exists"
+ },
+ "ai_reviews": [
+  {
+   "review_id": "AIR-EARLIER-01",
+   "date": "before 2027-01-02 (exact date not recorded)",
+   "source_doc": "docs/pyq/quality_reports/PILOT_ASSESSMENT.md",
+   "method": "AI page-image comparison",
+   "items": [
+    {
+     "qid": "2024-M-GS2-Q01",
+     "pdf_page": 2,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q02",
+     "pdf_page": 2,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q03",
+     "pdf_page": 2,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q04",
+     "pdf_page": 2,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q05",
+     "pdf_page": 2,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q06",
+     "pdf_page": 2,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q07",
+     "pdf_page": 2,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q08",
+     "pdf_page": 2,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q09",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q10",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q11",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q12",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q13",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q14",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-GS2-Q15",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-AN1-Q07-a",
+     "pdf_page": 4,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-AN1-Q07-b",
+     "pdf_page": 4,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-AN1-Q07-c",
+     "pdf_page": 4,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-AN1-Q08-a",
+     "pdf_page": 4,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-AN1-Q08-b",
+     "pdf_page": 4,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-AN1-Q08-c",
+     "pdf_page": 4,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2017-M-GS3-Q07",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2017-M-GS3-Q08",
+     "pdf_page": 3,
+     "result": "ocr_defect_found",
+     "note": "truncated tail \"(Answer in\""
+    },
+    {
+     "qid": "2017-M-GS3-Q09",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2017-M-GS3-Q10",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2017-M-GS3-Q11",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2017-M-GS3-Q12",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2017-M-GS3-Q13",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2025-P-GS1-Q001",
+     "pdf_page": 3,
+     "result": "ocr_defect_found",
+     "note": "roman numerals, option label, scrambled table or footer residue; handled by normalisation and flags"
+    },
+    {
+     "qid": "2025-P-GS1-Q002",
+     "pdf_page": 3,
+     "result": "ocr_defect_found",
+     "note": "roman numerals, option label, scrambled table or footer residue; handled by normalisation and flags"
+    },
+    {
+     "qid": "2025-P-GS1-Q003",
+     "pdf_page": 3,
+     "result": "ocr_defect_found",
+     "note": "roman numerals, option label, scrambled table or footer residue; handled by normalisation and flags"
+    },
+    {
+     "qid": "2025-P-GS1-Q004",
+     "pdf_page": 3,
+     "result": "ocr_defect_found",
+     "note": "roman numerals, option label, scrambled table or footer residue; handled by normalisation and flags"
+    },
+    {
+     "qid": "2025-P-GS1-Q005",
+     "pdf_page": 3,
+     "result": "ocr_defect_found",
+     "note": "roman numerals, option label, scrambled table or footer residue; handled by normalisation and flags"
+    },
+    {
+     "qid": "2025-P-GS1-Q006",
+     "pdf_page": 3,
+     "result": "ocr_defect_found",
+     "note": "roman numerals, option label, scrambled table or footer residue; handled by normalisation and flags"
+    }
+   ]
+  },
+  {
+   "review_id": "AIR-2027-01-02-01",
+   "date": "2027-01-02",
+   "method": "AI (Claude) rendered the PDF page to an image and compared it with the stored OCR text",
+   "items": [
+    {
+     "qid": "2018-P-GS1-Q045",
+     "pdf_page": 21,
+     "result": "ocr_defect_found",
+     "note": "options merged with neighbouring question; corrected in ai_visual_corrections.json"
+    },
+    {
+     "qid": "2018-P-GS1-Q092",
+     "pdf_page": 39,
+     "result": "text_matches_page",
+     "note": "scan glitch in \"42nd\"; corrected"
+    },
+    {
+     "qid": "2021-P-GS1-Q091",
+     "pdf_page": 41,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2021-P-GS1-Q096",
+     "pdf_page": 41,
+     "result": "text_matches_page",
+     "note": "footer residue in option d; corrected"
+    },
+    {
+     "qid": "2023-P-GS1-Q040",
+     "pdf_page": 17,
+     "result": "text_matches_page",
+     "note": "table separators in stem; corrected"
+    },
+    {
+     "qid": "2021-M-GS2-Q13",
+     "pdf_page": 3,
+     "result": "text_matches_page",
+     "note": "noise prefix removed"
+    },
+    {
+     "qid": "2024-M-GS1-Q18",
+     "pdf_page": 4,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2021-M-AN1-Q06-c",
+     "pdf_page": 4,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2024-M-AN1-Q02-a",
+     "pdf_page": 2,
+     "result": "text_matches_page"
+    },
+    {
+     "qid": "2025-M-AN1-Q04-c",
+     "pdf_page": 3,
+     "result": "text_matches_page"
+    }
+   ]
+  }
+ ],
+ "ai_transcription": [
+  {
+   "id": "AIT-2026-GS1",
+   "paper": "2026 Prelims GS-I",
+   "qids": "2026-P-GS1-Q001..Q100",
+   "count": 100,
+   "source": "docs/pyq/corrections/2026_prelims_gs1_transcription.json",
+   "status": "ai_transcription_unverified_by_human",
+   "note": "AI read the page images; flagged manual_transcription in the records"
+  }
+ ]
+}

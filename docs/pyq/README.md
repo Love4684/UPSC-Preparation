@@ -57,3 +57,10 @@ python scripts/pyq_pipeline/merge_mapping.py <mapping work dir>
 python scripts/pyq_pipeline/analyze_mapping.py
 python -m unittest discover -s scripts/pyq_pipeline/tests
 ```
+
+## Added 2027-01-02
+- [verification_register.json](verification_register.json): owner attestation (blanket, no record-level evidence, changes no status), AI reviews, AI transcription.
+- [corrections/ai_visual_corrections.json](corrections/ai_visual_corrections.json): 11 AI page-image corrections, original OCR kept, `ai_reviewed`, not human-verified.
+- [extracted/qualifying/](extracted/qualifying/): page-level OCR of the 22 qualifying papers (not split into questions).
+- [analysis/subject_wise_distribution.md](analysis/subject_wise_distribution.md): Prelims subject-wise, Anthropology topic-wise, cross-paper mapping check.
+- Paper-wise counts: [docs/quality/PYQ_PAPER_QUALITY_REPORT.md](../quality/PYQ_PAPER_QUALITY_REPORT.md).

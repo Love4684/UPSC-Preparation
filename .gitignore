@@ -1,0 +1,13 @@
+# Source question papers are kept locally and never committed (663 MB); their hashes are in docs/pyq/audit_data/pdf_audit.json
+/Previous Year Question Papers/
+# Working data of the OCR pipeline (renders, OCR caches)
+/.pyq_work*
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

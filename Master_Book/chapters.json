@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "note": "Registry of chapter files. status is the DRAFT state of the file only (ai_draft | ai_draft_in_progress | planned). Learner review and verification live in Trackers/progress.json and need evidence.",
+  "chapters": [
+    {
+      "chapter_id": "P1-POL-01.2-S1",
+      "title": "Right to Equality (Articles 14 to 18)",
+      "file": "Master_Book/01_Prelims_GS1/Polity/P1-POL-01.2_right_to_equality_articles_14_18.md",
+      "subtopic_ids": ["P1-POL-01.2"],
+      "slice": "Articles 14-18 only; the rest of P1-POL-01.2 is not written",
+      "template": "core",
+      "status": "ai_draft"
+    },
+    {
+      "chapter_id": "AN1-C6.1-S1",
+      "title": "Classical evolutionism (Tylor, Morgan, Frazer) and its critics",
+      "file": "Master_Book/07_Anthropology/Paper_1/AN1-C6.1_classical_evolutionism.md",
+      "subtopic_ids": ["AN1-C6.1"],
+      "slice": "whole subtopic",
+      "template": "anthropology",
+      "status": "ai_draft"
+    }
+  ]
+}
