@@ -1,0 +1,195 @@
+{
+ "schema_version": 1,
+ "layer": "ai_visual_corrections",
+ "purpose": "Proposed corrections of OCR text read from the page images by an AI. The original OCR text in docs/pyq/extracted is never changed; this file sits beside it.",
+ "human_verified": false,
+ "corrections": [
+  {
+   "correction_id": "AIC-001",
+   "qid": "2018-P-GS1-Q045",
+   "field": "text",
+   "ocr_value": "Which of the following are regarded as th main features of the “Rule of Law” ? i, Limitation of powers 2. Equality before law a. People’s responsibility to th Government 4. Liberty and civil rights Select the correct answer using the code give below :",
+   "checked_value": "Which of the following are regarded as the main features of the “Rule of Law” ? 1. Limitation of powers 2. Equality before law 3. People’s responsibility to the Government 4. Liberty and civil rights Select the correct answer using the code given below :",
+   "evidence": {
+    "pdf": "Previous Year Question Papers/Civil Services Examination, 2018/Preliminary/QP-CSP-18-GS-I-C.pdf",
+    "pdf_page": 21,
+    "method": "AI (Claude) rendered the PDF page to an image and compared it with the stored OCR text"
+   },
+   "reviewer_kind": "ai",
+   "review_date": "2027-01-02",
+   "status": "ai_reviewed",
+   "human_verified": false,
+   "note": "Lost letters in \"the\", \"Government\", \"given\"."
+  },
+  {
+   "correction_id": "AIC-002",
+   "qid": "2018-P-GS1-Q045",
+   "field": "option:a",
+   "ocr_value": "land 3 only of law to defray the fee of legal cases",
+   "checked_value": "1 and 3 only",
+   "evidence": {
+    "pdf": "Previous Year Question Papers/Civil Services Examination, 2018/Preliminary/QP-CSP-18-GS-I-C.pdf",
+    "pdf_page": 21,
+    "method": "AI (Claude) rendered the PDF page to an image and compared it with the stored OCR text"
+   },
+   "reviewer_kind": "ai",
+   "review_date": "2027-01-02",
+   "status": "ai_reviewed",
+   "human_verified": false,
+   "note": "OCR merged the option with text of the neighbouring question 46."
+  },
+  {
+   "correction_id": "AIC-003",
+   "qid": "2018-P-GS1-Q045",
+   "field": "option:b",
+   "ocr_value": "2and4only e compulsion to accept in settlement of his claims i (c) The bank money in the form of cheques, drafts, bills of exchange, etc. e (d) The metallic money in circulation in a country",
+   "checked_value": "2 and 4 only",
+   "evidence": {
+    "pdf": "Previous Year Question Papers/Civil Services Examination, 2018/Preliminary/QP-CSP-18-GS-I-C.pdf",
+    "pdf_page": 21,
+    "method": "AI (Claude) rendered the PDF page to an image and compared it with the stored OCR text"
+   },
+   "reviewer_kind": "ai",
+   "review_date": "2027-01-02",
+   "status": "ai_reviewed",
+   "human_verified": false,
+   "note": "OCR merged the option with text of the neighbouring question 46."
+  },
+  {
+   "correction_id": "AIC-004",
+   "qid": "2018-P-GS1-Q045",
+   "field": "option:c",
+   "ocr_value": "1,2and4 only",
+   "checked_value": "1, 2 and 4 only",
+   "evidence": {
+    "pdf": "Previous Year Question Papers/Civil Services Examination, 2018/Preliminary/QP-CSP-18-GS-I-C.pdf",
+    "pdf_page": 21,
+    "method": "AI (Claude) rendered the PDF page to an image and compared it with the stored OCR text"
+   },
+   "reviewer_kind": "ai",
+   "review_date": "2027-01-02",
+   "status": "ai_reviewed",
+   "human_verified": false,
+   "note": "Spacing only."
+  },
+  {
+   "correction_id": "AIC-005",
+   "qid": "2018-P-GS1-Q045",
+   "field": "option:d",
+   "ocr_value": "1,2,3and4 CYRF-F-TXLI if »|46. Which one of the following statements correctly describes the meaning of legal 3 tender money ?",
+   "checked_value": "1, 2, 3 and 4",
+   "evidence": {
+    "pdf": "Previous Year Question Papers/Civil Services Examination, 2018/Preliminary/QP-CSP-18-GS-I-C.pdf",
+    "pdf_page": 21,
+    "method": "AI (Claude) rendered the PDF page to an image and compared it with the stored OCR text"
+   },
+   "reviewer_kind": "ai",
+   "review_date": "2027-01-02",
+   "status": "ai_reviewed",
+   "human_verified": false,
+   "note": "OCR merged the option with page footer and question 46."
+  },
+  {
+   "correction_id": "AIC-006",
+   "qid": "2018-P-GS1-Q092",
+   "field": "option:a",
+   "ocr_value": "Article 14 and the provisions under the 42>¢ Amendment to the Constitution",
+   "checked_value": "Article 14 and the provisions under the 42nd Amendment to the Constitution",
+   "evidence": {
+    "pdf": "Previous Year Question Papers/Civil Services Examination, 2018/Preliminary/QP-CSP-18-GS-I-C.pdf",
+    "pdf_page": 39,
+    "method": "AI (Claude) rendered the PDF page to an image and compared it with the stored OCR text"
+   },
+   "reviewer_kind": "ai",
+   "review_date": "2027-01-02",
+   "status": "ai_reviewed",
+   "human_verified": false,
+   "note": "Scan defect read as \"42>¢\"."
+  },
+  {
+   "correction_id": "AIC-007",
+   "qid": "2018-P-GS1-Q092",
+   "field": "option:d",
+   "ocr_value": "Article 24 and the provisions under the 44th Amendment to the Constitution =:",
+   "checked_value": "Article 24 and the provisions under the 44th Amendment to the Constitution",
+   "evidence": {
+    "pdf": "Previous Year Question Papers/Civil Services Examination, 2018/Preliminary/QP-CSP-18-GS-I-C.pdf",
+    "pdf_page": 39,
+    "method": "AI (Claude) rendered the PDF page to an image and compared it with the stored OCR text"
+   },
+   "reviewer_kind": "ai",
+   "review_date": "2027-01-02",
+   "status": "ai_reviewed",
+   "human_verified": false,
+   "note": "Trailing OCR residue removed."
+  },
+  {
+   "correction_id": "AIC-008",
+   "qid": "2021-P-GS1-Q096",
+   "field": "option:d",
+   "ocr_value": "1, 2 and 3 41 FET O;",
+   "checked_value": "1, 2 and 3",
+   "evidence": {
+    "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Preliminary/general-studies-paper-i-9-1.pdf",
+    "pdf_page": 41,
+    "method": "AI (Claude) rendered the PDF page to an image and compared it with the stored OCR text"
+   },
+   "reviewer_kind": "ai",
+   "review_date": "2027-01-02",
+   "status": "ai_reviewed",
+   "human_verified": false,
+   "note": "Footer residue removed."
+  },
+  {
+   "correction_id": "AIC-009",
+   "qid": "2023-P-GS1-Q040",
+   "field": "text",
+   "ocr_value": "Consider the following statements : | Statement-I : | The Supreme Court of India has held in some judgements that the | reservation policies made under Article 16(4) of the Constitution of India would be limited by Article 335 | for maintenance of efficiency of administration. . Statement-II : | ‘ Article 335 of the Constitution of India defines the term ‘efficiency of administration’. , Which one of the following is correct in respect of the above statements?",
+   "checked_value": "Consider the following statements : Statement–I : The Supreme Court of India has held in some judgements that the reservation policies made under Article 16(4) of the Constitution of India would be limited by Article 335 for maintenance of efficiency of administration. Statement–II : Article 335 of the Constitution of India defines the term ‘efficiency of administration’. Which one of the following is correct in respect of the above statements?",
+   "evidence": {
+    "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+    "pdf_page": 17,
+    "method": "AI (Claude) rendered the PDF page to an image and compared it with the stored OCR text"
+   },
+   "reviewer_kind": "ai",
+   "review_date": "2027-01-02",
+   "status": "ai_reviewed",
+   "human_verified": false,
+   "note": "Stem printed as indented statements; OCR inserted table separators."
+  },
+  {
+   "correction_id": "AIC-010",
+   "qid": "2023-P-GS1-Q040",
+   "field": "option:c",
+   "ocr_value": "Statement-I is correct but eS Statement-II is incorrect",
+   "checked_value": "Statement–I is correct but Statement–II is incorrect",
+   "evidence": {
+    "pdf": "Previous Year Question Papers/Civil Services Examination, 2023/Preliminary/general-studies-paper-i-6-1.pdf",
+    "pdf_page": 17,
+    "method": "AI (Claude) rendered the PDF page to an image and compared it with the stored OCR text"
+   },
+   "reviewer_kind": "ai",
+   "review_date": "2027-01-02",
+   "status": "ai_reviewed",
+   "human_verified": false,
+   "note": "Stray OCR characters removed."
+  },
+  {
+   "correction_id": "AIC-011",
+   "qid": "2021-M-GS2-Q13",
+   "field": "text",
+   "ocr_value": "(SR 250 weet 4 fsz) Analyze the distinguishing features of the notion of Right to Equality in the Constitutions of the USA and India. (Answer in 250 words) 15",
+   "checked_value": "Analyze the distinguishing features of the notion of Right to Equality in the Constitutions of the USA and India. (Answer in 250 words) 15",
+   "evidence": {
+    "pdf": "Previous Year Question Papers/Civil Services Examination, 2021/Main/General/general-studies-paper-ii-8-1.pdf",
+    "pdf_page": 3,
+    "method": "AI (Claude) rendered the PDF page to an image and compared it with the stored OCR text"
+   },
+   "reviewer_kind": "ai",
+   "review_date": "2027-01-02",
+   "status": "ai_reviewed",
+   "human_verified": false,
+   "note": "Hindi word-limit noise at the start removed; marks 15 and word limit 250 confirmed on the page."
+  }
+ ]
+}
